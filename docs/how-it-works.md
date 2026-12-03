@@ -79,8 +79,10 @@ In order:
 3. **`files/` is copied over the project.** This holds the build/settings script, the PC helpers,
    the shaders, the package list (`Packages/manifest.json`) and the Unity version
    (`ProjectSettings/ProjectVersion.txt`).
-4. **The intro video** `assets/retry_intro.mp4` is copied from the APK into
-   `Assets/StreamingAssets/`, so PC builds can play it.
+4. **Two files are copied out of your APK:** the intro video `assets/retry_intro.mp4` into
+   `Assets/StreamingAssets/` (for PC builds), and the original app icon
+   `res/drawable-xxxhdpi-v4/app_icon.png` (192×192) into `Assets/RetryPort/`. Its import settings
+   (`files/…/app_icon.png.meta`) keep the pixel art exact: uncompressed, point filtering, no resizing.
 5. **`tools/fix_assets.py`** fixes references that point at things Unity 2022 serves differently. It
    remaps about 7,000 built-in material/shader references and about 7,200 sprite references, and fixes
    one sprite pivot. See [What the port changes → Assets](changes.md#assets).
@@ -96,7 +98,7 @@ Then commit 2.
 The right result is:
 
 ```
-IDENTICAL to the reference project (6483 files)
+IDENTICAL to the reference project (6485 files)
 ```
 
 The same APK, AssetRipper version and kit always give a byte-identical project. If anything differs,

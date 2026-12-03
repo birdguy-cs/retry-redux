@@ -57,7 +57,7 @@ You can leave it running. It prints each of its 7 stages (details in [How it wor
 ==> 3/7 Creating the project (git-tracked; first commit = untouched export)
 ==> 4/7 Applying the port
 ==> 5/7 Reproducibility check
-    IDENTICAL to the reference project (6483 files)
+    IDENTICAL to the reference project (6485 files)
 ==> 6/7 Upgrading the project to Unity 2022.3.62f3 (headless; first import takes 10-30 minutes)
 ==> 7/7 Builds
 ```

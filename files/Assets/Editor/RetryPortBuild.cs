@@ -15,6 +15,8 @@ using UnityEngine;
 
 public static class RetryPortBuild
 {
+    public const string IconPath = "Assets/RetryPort/app_icon.png";
+
     [MenuItem("RETRY Redux/Apply Settings")]
     public static void ApplySettings()
     {
@@ -38,6 +40,22 @@ public static class RetryPortBuild
         PlayerSettings.allowedAutorotateToLandscapeLeft = true;
         PlayerSettings.allowedAutorotateToLandscapeRight = true;
         PlayerSettings.SetUseDefaultGraphicsAPIs(BuildTarget.Android, true);
+
+        // The original app icon (copied out of your APK by make-project.sh): default icon for every platform
+        // (PC window/exe), plus Android's legacy and round launcher icons, as the original had. No adaptive
+        // icon: the original predates them, so launchers show it the same way.
+        var icon = AssetDatabase.LoadAssetAtPath<Texture2D>(IconPath);
+        if (icon != null)
+        {
+            PlayerSettings.SetIconsForTargetGroup(BuildTargetGroup.Unknown, new[] { icon });
+            foreach (var kind in new[] { UnityEditor.Android.AndroidPlatformIconKind.Legacy, UnityEditor.Android.AndroidPlatformIconKind.Round })
+            {
+                var icons = PlayerSettings.GetPlatformIcons(BuildTargetGroup.Android, kind);
+                foreach (var pi in icons) pi.SetTexture(icon);
+                PlayerSettings.SetPlatformIcons(BuildTargetGroup.Android, kind, icons);
+            }
+        }
+        else Debug.LogWarning("[RetryPort] " + IconPath + " missing: building with Unity's default icon");
 
         // PC builds: windowed 1280x720, resizable.
         PlayerSettings.SetScriptingBackend(BuildTargetGroup.Standalone, ScriptingImplementation.Mono2x);

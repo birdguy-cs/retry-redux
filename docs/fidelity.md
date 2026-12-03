@@ -8,7 +8,7 @@ what differs, and how it was checked.
 - **All game logic.** Every change to the game's code is listed in [What the port changes](changes.md).
   Apart from the deliberate ones (ads, dead online services, re-RETRY's patches, PC input and video),
   each is a mechanical rename to the Unity 2022 equivalent of the same call.
-- **Levels, art, sound and music** come straight from your APK.
+- **Levels, art, sound and music** come straight from your APK, and so does the **app icon**.
 - **Physics settings:** gravity (0, −9.81), velocity/position iterations (8/3), every 2D solver
   setting, the layer collision matrix, the fixed timestep (0.02 s = 50 physics steps per second) and
   the maximum timestep (0.06 s) are the original's values.
@@ -64,5 +64,5 @@ Unity 4's 32-bit engine, which is the thing being replaced.
 - **On a phone:** the arm64 APK was installed on a 64-bit-only phone (Fairphone 6, Android 16). It
   starts, plays the intro video and draws the menus and stages correctly, with no crashes in the
   system log.
-- **Reproducibility:** two independent runs of `make-project.sh` gave byte-identical projects (6,483
+- **Reproducibility:** two independent runs of `make-project.sh` gave byte-identical projects (6,485
   files).

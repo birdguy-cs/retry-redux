@@ -69,6 +69,8 @@ settings are applied every time, so they can't drift:
 
 - **Identity:** product name "RETRY Redux", company "Rovio" (as in the original), version 1.5.0 / code 11,
   package `com.rovio.retry_mod`.
+- **Icon:** RETRY's original app icon (from your APK), as the Android launcher icon (legacy and round,
+  as the original had) and as the PC window/executable icon.
 - **Android:** IL2CPP, ARM64 + ARMv7, minimum Android 6.0 (API 23), landscape only, default graphics
   APIs. A post-build step marks the APK `debuggable` (as re-RETRY does) and **removes the INTERNET
   permission**.

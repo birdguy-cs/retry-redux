@@ -158,6 +158,7 @@ and are unchanged.
 | `Assets/RetryPort/RetryPortVideo.cs` | PC intro-video playback |
 | `Assets/RetryPort/RetryPortShots.cs` | developer screenshot tour, inactive unless started with `-retryport-shots` |
 | `Assets/StreamingAssets/retry_intro.mp4` | copied from your APK at build time (not in this repository) |
+| `Assets/RetryPort/app_icon.png` | RETRY's original app icon, copied from your APK at build time (not in this repository); its `.meta` (import settings) is in `files/` |
 
 ## Appendix: every edited source file
 

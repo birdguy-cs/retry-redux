@@ -82,6 +82,7 @@ rm -f Assets/Plugins/System.Runtime.CompilerServices.Unsafe.dll{,.meta} Assets/P
 python3 -I "$KIT/tools/apply_edits.py" "$OUT" "$KIT/edits.json" || die "source edits failed (export differs from the expected one?)"
 cp -a "$KIT/files/." "$OUT/"                  # files written for the port (build script, shaders, settings)
 unzip -q -j -o "$APK" assets/retry_intro.mp4 -d Assets/StreamingAssets   # intro video, for PC builds
+unzip -q -j -o "$APK" res/drawable-xxxhdpi-v4/app_icon.png -d Assets/RetryPort   # the original app icon (192x192)
 python3 -I "$KIT/tools/fix_assets.py" "$OUT"
 # Unity-4-only calls inside bundled plugin DLLs (Vectrosity, P2D, Facebook)
 T="$WORK/dllfix"; mkdir -p "$T"

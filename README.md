@@ -38,6 +38,7 @@ That one command does everything below, with no windows and no questions:
 2. Downloads **AssetRipper 2.0.0** (pinned by checksum) and uses it to export the APK as a Unity project.
 3. Puts the untouched export in a git repo.
 4. Applies the port, see [What the port changes](#what-the-port-changes).
+   Your APK also supplies the intro video and the original app icon.
 5. **Reproducibility check:** compares all ~6500 files with `expected-project.sha256` and should print
    `IDENTICAL`.
 6. **Upgrades the project to Unity 2022.3 for you,** headless (10–30 minutes the first time).
