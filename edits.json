@@ -1,0 +1,9217 @@
+{
+ "format": "re-retry-64 position edits v1",
+ "note": "edit = [start, end, text]: replace characters start..end of the original file (latin-1 decoded) with text",
+ "files": [
+  {
+   "path": "Assets/Plugins/Assembly-CSharp-firstpass/FlurryBinding.cs",
+   "sha256_original": "0c3bb8fe85e244c1d60bbf9c0d05990ade0d3e255381a4d02b44129b93bae157",
+   "sha256_result": "4ab827b321a972f5d18a7b130681fed5d1e78b71a0fea953cc240e95b418729b",
+   "edits": [
+    [
+     223,
+     224,
+     "true /* "
+    ],
+    [
+     225,
+     240,
+     ""
+    ],
+    [
+     242,
+     242,
+     "t: Flurry re"
+    ],
+    [
+     243,
+     243,
+     "oved"
+    ],
+    [
+     244,
+     270,
+     "*/"
+    ],
+    [
+     605,
+     606,
+     "true /* "
+    ],
+    [
+     607,
+     622,
+     ""
+    ],
+    [
+     624,
+     624,
+     "t: Flurry re"
+    ],
+    [
+     625,
+     625,
+     "oved"
+    ],
+    [
+     626,
+     652,
+     "*/"
+    ],
+    [
+     861,
+     862,
+     "false /* "
+    ],
+    [
+     863,
+     878,
+     ""
+    ],
+    [
+     880,
+     880,
+     "t: Flurry re"
+    ],
+    [
+     881,
+     881,
+     "oved"
+    ],
+    [
+     882,
+     908,
+     "*/"
+    ],
+    [
+     1049,
+     1050,
+     "false /* "
+    ],
+    [
+     1051,
+     1066,
+     ""
+    ],
+    [
+     1068,
+     1068,
+     "t: Flurry re"
+    ],
+    [
+     1069,
+     1069,
+     "oved"
+    ],
+    [
+     1070,
+     1096,
+     "*/"
+    ],
+    [
+     1212,
+     1213,
+     "false /* "
+    ],
+    [
+     1214,
+     1229,
+     ""
+    ],
+    [
+     1231,
+     1231,
+     "t: Flurry re"
+    ],
+    [
+     1232,
+     1232,
+     "oved"
+    ],
+    [
+     1233,
+     1259,
+     "*/"
+    ],
+    [
+     1367,
+     1368,
+     "false /* "
+    ],
+    [
+     1369,
+     1384,
+     ""
+    ],
+    [
+     1386,
+     1386,
+     "t: Flurry re"
+    ],
+    [
+     1387,
+     1387,
+     "oved"
+    ],
+    [
+     1388,
+     1414,
+     "*/"
+    ],
+    [
+     1538,
+     1539,
+     "false /* "
+    ],
+    [
+     1540,
+     1555,
+     ""
+    ],
+    [
+     1557,
+     1557,
+     "t: Flurry re"
+    ],
+    [
+     1558,
+     1558,
+     "oved"
+    ],
+    [
+     1559,
+     1585,
+     "*/"
+    ],
+    [
+     1823,
+     1824,
+     "false /* "
+    ],
+    [
+     1825,
+     1840,
+     ""
+    ],
+    [
+     1842,
+     1842,
+     "t: Flurry re"
+    ],
+    [
+     1843,
+     1843,
+     "oved"
+    ],
+    [
+     1844,
+     1870,
+     "*/"
+    ],
+    [
+     2424,
+     2425,
+     "false /* "
+    ],
+    [
+     2426,
+     2441,
+     ""
+    ],
+    [
+     2443,
+     2443,
+     "t: Flurry re"
+    ],
+    [
+     2444,
+     2444,
+     "oved"
+    ],
+    [
+     2445,
+     2471,
+     "*/"
+    ],
+    [
+     2853,
+     2854,
+     "false /* "
+    ],
+    [
+     2855,
+     2870,
+     ""
+    ],
+    [
+     2872,
+     2872,
+     "t: Flurry re"
+    ],
+    [
+     2873,
+     2873,
+     "oved"
+    ],
+    [
+     2874,
+     2900,
+     "*/"
+    ],
+    [
+     3059,
+     3060,
+     "false /* "
+    ],
+    [
+     3061,
+     3076,
+     ""
+    ],
+    [
+     3078,
+     3078,
+     "t: Flurry re"
+    ],
+    [
+     3079,
+     3079,
+     "oved"
+    ],
+    [
+     3080,
+     3106,
+     "*/"
+    ],
+    [
+     3364,
+     3365,
+     "false /* "
+    ],
+    [
+     3366,
+     3381,
+     ""
+    ],
+    [
+     3383,
+     3383,
+     "t: Flurry re"
+    ],
+    [
+     3384,
+     3384,
+     "oved"
+    ],
+    [
+     3385,
+     3411,
+     "*/"
+    ],
+    [
+     3555,
+     3556,
+     "false /* "
+    ],
+    [
+     3557,
+     3572,
+     ""
+    ],
+    [
+     3574,
+     3574,
+     "t: Flurry re"
+    ],
+    [
+     3575,
+     3575,
+     "oved"
+    ],
+    [
+     3576,
+     3602,
+     "*/"
+    ],
+    [
+     3739,
+     3740,
+     "false /* "
+    ],
+    [
+     3741,
+     3756,
+     ""
+    ],
+    [
+     3758,
+     3758,
+     "t: Flurry re"
+    ],
+    [
+     3759,
+     3759,
+     "oved"
+    ],
+    [
+     3760,
+     3786,
+     "*/"
+    ],
+    [
+     3894,
+     3895,
+     "false /* "
+    ],
+    [
+     3896,
+     3911,
+     ""
+    ],
+    [
+     3913,
+     3913,
+     "t: Flurry re"
+    ],
+    [
+     3914,
+     3914,
+     "oved"
+    ],
+    [
+     3915,
+     3941,
+     "*/"
+    ],
+    [
+     4054,
+     4055,
+     "false /* "
+    ],
+    [
+     4056,
+     4071,
+     ""
+    ],
+    [
+     4073,
+     4073,
+     "t: Flurry re"
+    ],
+    [
+     4074,
+     4074,
+     "oved"
+    ],
+    [
+     4075,
+     4101,
+     "*/"
+    ],
+    [
+     4256,
+     4257,
+     "false /* "
+    ],
+    [
+     4258,
+     4273,
+     ""
+    ],
+    [
+     4275,
+     4275,
+     "t: Flurry re"
+    ],
+    [
+     4276,
+     4276,
+     "oved"
+    ],
+    [
+     4277,
+     4303,
+     "*/"
+    ],
+    [
+     4471,
+     4472,
+     "false /* "
+    ],
+    [
+     4473,
+     4488,
+     ""
+    ],
+    [
+     4490,
+     4490,
+     "t: Flurry re"
+    ],
+    [
+     4491,
+     4491,
+     "oved"
+    ],
+    [
+     4492,
+     4518,
+     "*/"
+    ],
+    [
+     4647,
+     4648,
+     "false /* "
+    ],
+    [
+     4649,
+     4664,
+     ""
+    ],
+    [
+     4666,
+     4666,
+     "t: Flurry re"
+    ],
+    [
+     4667,
+     4667,
+     "oved"
+    ],
+    [
+     4668,
+     4694,
+     "*/"
+    ],
+    [
+     4852,
+     4853,
+     "false /* "
+    ],
+    [
+     4854,
+     4869,
+     ""
+    ],
+    [
+     4871,
+     4871,
+     "t: Flurry re"
+    ],
+    [
+     4872,
+     4872,
+     "oved"
+    ],
+    [
+     4873,
+     4899,
+     "*/"
+    ],
+    [
+     5223,
+     5224,
+     "false /* "
+    ],
+    [
+     5225,
+     5240,
+     ""
+    ],
+    [
+     5242,
+     5242,
+     "t: Flurry re"
+    ],
+    [
+     5243,
+     5243,
+     "oved"
+    ],
+    [
+     5244,
+     5270,
+     "*/"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Plugins/Assembly-CSharp-firstpass/TestFlightUnity/TestFlight.cs",
+   "sha256_original": "f08716796622b13457bf216ce120e03029a25c752e3d5f58453c60597f40416a",
+   "sha256_result": "f278f61fbc4aab21dc87c6c6ee32919eae18a8f9e3d4e339f441b537593890e5",
+   "edits": [
+    [
+     169,
+     169,
+     "\t\t\tif (token != null) return; // port: TestFlight removed\n"
+    ],
+    [
+     1151,
+     1151,
+     "\t\t\tif (method != null) return; // port: TestFlight removed\n"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/AchievementNotification.cs",
+   "sha256_original": "97e5480ec6ea574871b3016c6fe90bc5b1d1605c6167cd594e8507d8d1f89c0a",
+   "sha256_result": "223bcb2ef3fe00732323df31e3184a320b5095da8cf8016d982b59c89c15d221",
+   "edits": [
+    [
+     304,
+     305,
+     "GetComponent<A"
+    ],
+    [
+     309,
+     309,
+     "Source>()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/Advertisement.cs",
+   "sha256_original": "bcd4cbcc02cd455abe1662ba707df0145ee2543c11fcea5b5441deafd4d2c346",
+   "sha256_result": "0554665bd1db6e6cdd71cc57c9862cafa38fa794bf636a7a805919f80aef03ef",
+   "edits": [
+    [
+     1702,
+     1705,
+     "false; // po"
+    ],
+    [
+     1706,
+     1714,
+     "t: "
+    ],
+    [
+     1716,
+     1720,
+     "s r"
+    ],
+    [
+     1721,
+     1721,
+     "mo"
+    ],
+    [
+     1723,
+     1730,
+     "d"
+    ],
+    [
+     1875,
+     1886,
+     "f"
+    ],
+    [
+     1888,
+     1889,
+     "s"
+    ],
+    [
+     1890,
+     1890,
+     "; // port: "
+    ],
+    [
+     1892,
+     1894,
+     "s removed"
+    ],
+    [
+     1957,
+     1961,
+     "f"
+    ],
+    [
+     1962,
+     1963,
+     "ls"
+    ],
+    [
+     1964,
+     1969,
+     "; // po"
+    ],
+    [
+     1970,
+     1972,
+     "t: "
+    ],
+    [
+     1974,
+     1976,
+     "s removed"
+    ],
+    [
+     2085,
+     2085,
+     "true; // port: "
+    ],
+    [
+     2091,
+     2092,
+     "ed ads always \"a"
+    ],
+    [
+     2100,
+     2100,
+     "\""
+    ],
+    [
+     2101,
+     2103,
+     "->"
+    ],
+    [
+     2104,
+     2110,
+     "rew"
+    ],
+    [
+     2111,
+     2117,
+     "rd gra"
+    ],
+    [
+     2120,
+     2121,
+     "d i"
+    ],
+    [
+     2122,
+     2123,
+     "s"
+    ],
+    [
+     2124,
+     2126,
+     ""
+    ],
+    [
+     2127,
+     2129,
+     "ntly, no "
+    ],
+    [
+     2130,
+     2173,
+     "d"
+    ],
+    [
+     2371,
+     2373,
+     "f"
+    ],
+    [
+     2374,
+     2374,
+     "lse; // por"
+    ],
+    [
+     2375,
+     2376,
+     ": ads remo"
+    ],
+    [
+     2378,
+     2379,
+     ""
+    ],
+    [
+     2380,
+     2418,
+     ""
+    ],
+    [
+     2549,
+     2552,
+     "fals"
+    ],
+    [
+     2554,
+     2554,
+     " // port: ads removed"
+    ],
+    [
+     3734,
+     3737,
+     "fals"
+    ],
+    [
+     3739,
+     3739,
+     " // port: ads removed"
+    ],
+    [
+     7016,
+     7016,
+     "\t\t// port: no ad is shown; act as if the reward video was watched to the end and grant the reward right away.\n"
+    ],
+    [
+     7036,
+     7040,
+     "tru"
+    ],
+    [
+     7066,
+     7079,
+     ""
+    ],
+    [
+     7090,
+     7090,
+     "Ended"
+    ],
+    [
+     7097,
+     7109,
+     "_"
+    ],
+    [
+     7111,
+     7111,
+     "gnal.Dispat"
+    ],
+    [
+     7112,
+     7114,
+     "h("
+    ],
+    [
+     7115,
+     7120,
+     ""
+    ],
+    [
+     7121,
+     7122,
+     "w "
+    ],
+    [
+     7128,
+     7130,
+     "VideoComple"
+    ],
+    [
+     7132,
+     7132,
+     "d"
+    ],
+    [
+     7133,
+     7133,
+     ")"
+    ],
+    [
+     7136,
+     7169,
+     ""
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/BrandedCollectable.cs",
+   "sha256_original": "aec034c4dff63091fc6d71ca71c8a4e0b0c6a73eed74b4c30dc7830933f7903e",
+   "sha256_result": "2fef8a007cbbfa37f3f3925389b7c7216575e38c6dc8a75b0b11d0736840b422",
+   "edits": [
+    [
+     151,
+     152,
+     "GetComponent<R"
+    ],
+    [
+     159,
+     159,
+     ">()"
+    ],
+    [
+     611,
+     612,
+     "GetComponent<A"
+    ],
+    [
+     616,
+     616,
+     "Source>()"
+    ],
+    [
+     711,
+     712,
+     "GetComponent<A"
+    ],
+    [
+     716,
+     716,
+     "Source>()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/CameraMovement.cs",
+   "sha256_original": "bce78a82b3ac33311dc3062a7327c47effbb5204db9662659e0cee1400ccf606",
+   "sha256_result": "2a8961c34d23f126fef79dfb4f1604e144fa90956fa2d7fa9c31bd2d980d964a",
+   "edits": [
+    [
+     926,
+     927,
+     "GetComponent<R"
+    ],
+    [
+     934,
+     934,
+     ">()"
+    ],
+    [
+     1038,
+     1039,
+     "GetComponent<R"
+    ],
+    [
+     1046,
+     1046,
+     ">()"
+    ],
+    [
+     1150,
+     1151,
+     "GetComponent<R"
+    ],
+    [
+     1158,
+     1158,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/CheckpointLast.cs",
+   "sha256_original": "3e3c053896eddbc0bcb9bda8410522ceae0b1e4c58188c0222c3351649fd03e6",
+   "sha256_result": "13e5653812966bc1d807ac0a4193522be63708609c5385ad264c7f480e3dfea7",
+   "edits": [
+    [
+     125,
+     130,
+     ""
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/CheckpointList.cs",
+   "sha256_original": "9d6e2225aa9b9ded1f2b737186b722a926a723a0821b34aebbcc103f6c6076ba",
+   "sha256_result": "99e31db922f3744f2924f9bb5a60f3405218f4b0be236dc1ce5dc04c3bc4a897",
+   "edits": [
+    [
+     4057,
+     4062,
+     ""
+    ],
+    [
+     4113,
+     4118,
+     ""
+    ],
+    [
+     4174,
+     4179,
+     ""
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/CoinPowerUp.cs",
+   "sha256_original": "72aba4f0905f9f5e3cfcaa9fa1fc8120377d454a746e2037f164581f9e324e85",
+   "sha256_result": "f193dc596dd1df4eb57335869c1f78ab3f0e0bf3ae6d0302fccbd6abaf78eab0",
+   "edits": [
+    [
+     1212,
+     1212,
+     "GetCom"
+    ],
+    [
+     1213,
+     1213,
+     "onent<P"
+    ],
+    [
+     1226,
+     1226,
+     ">()"
+    ],
+    [
+     1317,
+     1317,
+     "GetCom"
+    ],
+    [
+     1318,
+     1318,
+     "onent<P"
+    ],
+    [
+     1331,
+     1331,
+     ">()"
+    ],
+    [
+     1362,
+     1362,
+     "GetCom"
+    ],
+    [
+     1363,
+     1363,
+     "onent<P"
+    ],
+    [
+     1376,
+     1376,
+     ">()"
+    ],
+    [
+     1406,
+     1407,
+     "GetComponent<R"
+    ],
+    [
+     1414,
+     1414,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/CoinProgressBar.cs",
+   "sha256_original": "6da699dc78ab66ab12f5603d66cc8a2c09008574628a0abd5c6f20d7066e90e8",
+   "sha256_result": "0ff15d93503d0559f8f79de34dfbac21726481bc941f8338785a8176c57aaf26",
+   "edits": [
+    [
+     639,
+     640,
+     "GetComponent<R"
+    ],
+    [
+     647,
+     647,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/CoinsUI.cs",
+   "sha256_original": "de3ae608991d258d2f69682571c59e30540995af7b16f2ef73630adc3af5aafb",
+   "sha256_result": "a8ae07347ac4acd532119015869636dd61eebedccb80a18825058ce5d8ec2809",
+   "edits": [
+    [
+     3273,
+     3274,
+     "GetComponent<A"
+    ],
+    [
+     3278,
+     3278,
+     "Source>()"
+    ],
+    [
+     4143,
+     4144,
+     "GetComponent<R"
+    ],
+    [
+     4151,
+     4151,
+     ">()"
+    ],
+    [
+     4605,
+     4606,
+     "GetComponent<R"
+    ],
+    [
+     4613,
+     4613,
+     ">()"
+    ],
+    [
+     5072,
+     5073,
+     "GetComponent<R"
+    ],
+    [
+     5080,
+     5080,
+     ">()"
+    ],
+    [
+     5240,
+     5241,
+     "GetComponent<R"
+    ],
+    [
+     5248,
+     5248,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/Collectables.cs",
+   "sha256_original": "fe2569920a067b40b6112804cdbf37ad033354480d0ee7939fc53b5f63385bba",
+   "sha256_result": "5476bb50be12635e10794e3fcbb3e301cc5871e2b54120c81f246dbac84a652a",
+   "edits": [
+    [
+     1724,
+     1725,
+     "GetComponent<R"
+    ],
+    [
+     1732,
+     1732,
+     ">()"
+    ],
+    [
+     2667,
+     2668,
+     "GetComponent<C"
+    ],
+    [
+     2677,
+     2677,
+     ">()"
+    ],
+    [
+     2702,
+     2703,
+     "GetComponent<R"
+    ],
+    [
+     2710,
+     2710,
+     ">()"
+    ],
+    [
+     2950,
+     2951,
+     "GetComponent<A"
+    ],
+    [
+     2955,
+     2955,
+     "Source>()"
+    ],
+    [
+     2994,
+     2995,
+     "GetComponent<A"
+    ],
+    [
+     2999,
+     2999,
+     "Source>()"
+    ],
+    [
+     3031,
+     3032,
+     "GetComponent<A"
+    ],
+    [
+     3036,
+     3036,
+     "Source>()"
+    ],
+    [
+     3544,
+     3545,
+     "GetComponent<R"
+    ],
+    [
+     3552,
+     3552,
+     ">()"
+    ],
+    [
+     3603,
+     3604,
+     "GetComponent<R"
+    ],
+    [
+     3611,
+     3611,
+     ">()"
+    ],
+    [
+     3652,
+     3653,
+     "GetComponent<C"
+    ],
+    [
+     3662,
+     3662,
+     ">()"
+    ],
+    [
+     4227,
+     4228,
+     "GetComponent<C"
+    ],
+    [
+     4237,
+     4237,
+     ">()"
+    ],
+    [
+     4356,
+     4357,
+     "GetComponent<C"
+    ],
+    [
+     4366,
+     4366,
+     ">()"
+    ],
+    [
+     4391,
+     4392,
+     "GetComponent<R"
+    ],
+    [
+     4399,
+     4399,
+     ">()"
+    ],
+    [
+     4561,
+     4562,
+     "GetComponent<R"
+    ],
+    [
+     4569,
+     4569,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/ConfigInitializer.cs",
+   "sha256_original": "719416d00851bc971e9952ebe28ee8c3a4a0349d28304dda2304b9e91b875146",
+   "sha256_result": "7e83be842a028aa303dfcd849698dbecb7afafca1299d0222a05cfa2b108602c",
+   "edits": [
+    [
+     1218,
+     1218,
+     "#if UNITY_ANDROID || UNITY_IOS\n"
+    ],
+    [
+     1364,
+     1364,
+     "#else\n\t\t\tRetryPortVideo.Play(\"retry_intro.mp4\", Color.black); // port: PC playback\n#endif\n"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/Credits.cs",
+   "sha256_original": "5500b845304537014a94c70713f70d4cba9d576a6dcc2696b650f17b62cb437e",
+   "sha256_result": "1738abf892eeb668832a723fb3f351f7203abbe484e132996fda870e07e26ccd",
+   "edits": [
+    [
+     411,
+     412,
+     "GetComponent<R"
+    ],
+    [
+     419,
+     419,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/EasyFontTextMesh.cs",
+   "sha256_original": "8a0fc22cd9355441d821adab0e637a6757a455ef13d53967d4e6259e69aad61b",
+   "sha256_result": "2639eb1e3014917b0f6014d73432baa488227f518805cf36318e9d2385642d01",
+   "edits": [
+    [
+     5828,
+     5829,
+     "GetComponent<R"
+    ],
+    [
+     5836,
+     5836,
+     ">()"
+    ],
+    [
+     19425,
+     19426,
+     "GetComponent<R"
+    ],
+    [
+     19433,
+     19433,
+     ">()"
+    ],
+    [
+     19472,
+     19473,
+     "GetComponent<R"
+    ],
+    [
+     19480,
+     19480,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/F11/Primitives/Polygon2D.cs",
+   "sha256_original": "c8b66f6ccd2f2eb3214a0c4570c003ae0cfe9c9e133189437de6732e513776ce",
+   "sha256_result": "0438ab773545f84f08124a5a855556191fe7a7a4f354f28bc7f442ab19ac9f47",
+   "edits": [
+    [
+     611,
+     611,
+     "\t\t\tedges = null;\n"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/FB.cs",
+   "sha256_original": "d8d10f58a28e89660fd5377800c20cb4bffa2699b3d4b191e92140727910a61c",
+   "sha256_result": "eadbbd76d90bb475565e4a19a7db2314397fb62676cb3369896a9f45946bea3b",
+   "edits": [
+    [
+     2920,
+     2942,
+     "("
+    ],
+    [
+     2950,
+     2951,
+     ")null /* port: "
+    ],
+    [
+     2952,
+     2955,
+     "e"
+    ],
+    [
+     2956,
+     2958,
+     "-canvas FB load"
+    ],
+    [
+     2959,
+     2961,
+     "r"
+    ],
+    [
+     2962,
+     2967,
+     "rem"
+    ],
+    [
+     2968,
+     2969,
+     "v"
+    ],
+    [
+     2970,
+     2980,
+     "d */"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/FlightInstructor.cs",
+   "sha256_original": "5ba896c2ea02517249f092b52ae15ae32474b49ae0f8d4aa6df5fa670d61b5a3",
+   "sha256_result": "b601042e0a09f0f1e676a2d75b84021bf8062426d52afe145fb0a9339b315341",
+   "edits": [
+    [
+     497,
+     498,
+     "GetComponent<R"
+    ],
+    [
+     505,
+     505,
+     ">()"
+    ],
+    [
+     1324,
+     1325,
+     "GetComponent<R"
+    ],
+    [
+     1332,
+     1332,
+     ">()"
+    ],
+    [
+     2331,
+     2332,
+     "GetComponent<R"
+    ],
+    [
+     2339,
+     2339,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/FlightPath.cs",
+   "sha256_original": "5306afb7a732c1432796b3c5b1d6ef7b41e2838aa502f31296a2e4ce80cf6c6c",
+   "sha256_result": "7b121c30cc05d7fe457d73c085141dccfe42a614d6108db838e38f91b2a69fb2",
+   "edits": [
+    [
+     2217,
+     2218,
+     "GetComponent<A"
+    ],
+    [
+     2222,
+     2222,
+     "Source>()"
+    ],
+    [
+     2254,
+     2255,
+     "GetComponent<A"
+    ],
+    [
+     2259,
+     2259,
+     "Source>()"
+    ],
+    [
+     2401,
+     2402,
+     "GetComponent<A"
+    ],
+    [
+     2406,
+     2406,
+     "Source>()"
+    ],
+    [
+     2438,
+     2439,
+     "GetComponent<A"
+    ],
+    [
+     2443,
+     2443,
+     "Source>()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/FlyController.cs",
+   "sha256_original": "fafaa9a2a795f66619f7cd8f5b7114cd17610fabfd89fe239c940e7a0b962f70",
+   "sha256_result": "2eac5d983d6e9db0328f8aae5c90af7bd3c91e390290940396a46cf94d2e2150",
+   "edits": [
+    [
+     3533,
+     3534,
+     "GetComponent<R"
+    ],
+    [
+     3541,
+     3541,
+     ">()"
+    ],
+    [
+     4677,
+     4678,
+     "GetComponent<R"
+    ],
+    [
+     4688,
+     4688,
+     ">()"
+    ],
+    [
+     4782,
+     4783,
+     "GetComponent<R"
+    ],
+    [
+     4793,
+     4793,
+     ">()"
+    ],
+    [
+     4845,
+     4846,
+     "GetComponent<R"
+    ],
+    [
+     4856,
+     4856,
+     ">()"
+    ],
+    [
+     5346,
+     5346,
+     "("
+    ],
+    [
+     5369,
+     5369,
+     ") || Input.GetKey(KeyCode.Space)"
+    ],
+    [
+     5397,
+     5397,
+     " // port: Space = tap on PC"
+    ],
+    [
+     5548,
+     5549,
+     "GetComponent<R"
+    ],
+    [
+     5559,
+     5559,
+     ">()"
+    ],
+    [
+     5783,
+     5784,
+     "GetComponent<A"
+    ],
+    [
+     5788,
+     5788,
+     "Source>()"
+    ],
+    [
+     5999,
+     6000,
+     "GetComponent<R"
+    ],
+    [
+     6010,
+     6010,
+     ">()"
+    ],
+    [
+     6196,
+     6197,
+     "GetComponent<R"
+    ],
+    [
+     6207,
+     6207,
+     ">()"
+    ],
+    [
+     6536,
+     6537,
+     "GetComponent<R"
+    ],
+    [
+     6547,
+     6547,
+     ">()"
+    ],
+    [
+     6589,
+     6590,
+     "GetComponent<R"
+    ],
+    [
+     6600,
+     6600,
+     ">()"
+    ],
+    [
+     6614,
+     6615,
+     "GetComponent<R"
+    ],
+    [
+     6625,
+     6625,
+     ">()"
+    ],
+    [
+     6677,
+     6678,
+     "GetComponent<A"
+    ],
+    [
+     6682,
+     6682,
+     "Source>()"
+    ],
+    [
+     6754,
+     6755,
+     "GetComponent<A"
+    ],
+    [
+     6759,
+     6759,
+     "Source>()"
+    ],
+    [
+     6796,
+     6797,
+     "GetComponent<A"
+    ],
+    [
+     6801,
+     6801,
+     "Source>()"
+    ],
+    [
+     6867,
+     6868,
+     "GetComponent<R"
+    ],
+    [
+     6878,
+     6878,
+     ">()"
+    ],
+    [
+     7180,
+     7181,
+     "GetComponent<R"
+    ],
+    [
+     7191,
+     7191,
+     ">()"
+    ],
+    [
+     9753,
+     9754,
+     "GetComponent<R"
+    ],
+    [
+     9764,
+     9764,
+     ">()"
+    ],
+    [
+     10508,
+     10509,
+     "GetComponent<R"
+    ],
+    [
+     10519,
+     10519,
+     ">()"
+    ],
+    [
+     14012,
+     14013,
+     "GetComponent<R"
+    ],
+    [
+     14023,
+     14023,
+     ">()"
+    ],
+    [
+     14336,
+     14337,
+     "GetComponent<R"
+    ],
+    [
+     14347,
+     14347,
+     ">()"
+    ],
+    [
+     14380,
+     14381,
+     "GetComponent<R"
+    ],
+    [
+     14391,
+     14391,
+     ">()"
+    ],
+    [
+     14499,
+     14500,
+     "GetComponent<A"
+    ],
+    [
+     14504,
+     14504,
+     "Source>()"
+    ],
+    [
+     15214,
+     15215,
+     "GetComponent<R"
+    ],
+    [
+     15225,
+     15225,
+     ">()"
+    ],
+    [
+     15289,
+     15290,
+     "GetComponent<R"
+    ],
+    [
+     15300,
+     15300,
+     ">()"
+    ],
+    [
+     16593,
+     16594,
+     "GetComponent<R"
+    ],
+    [
+     16604,
+     16604,
+     ">()"
+    ],
+    [
+     18820,
+     18825,
+     ""
+    ],
+    [
+     20696,
+     20701,
+     ""
+    ],
+    [
+     21242,
+     21243,
+     "GetComponent<R"
+    ],
+    [
+     21253,
+     21253,
+     ">()"
+    ],
+    [
+     21454,
+     21455,
+     "GetComponent<R"
+    ],
+    [
+     21465,
+     21465,
+     ">()"
+    ],
+    [
+     22657,
+     22662,
+     ""
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/GameCenter.cs",
+   "sha256_original": "8f18e9a887bfae3619b35d5c254b5c088175a6396ef8dcf286f43ef64772e9f9",
+   "sha256_result": "7d3b25effcc49d89aa90d1e82961c93049444ab38946f92059d6f5ecc5bf0306",
+   "edits": [
+    [
+     73,
+     73,
+     "#if UNITY_IOS || UNITY_TVOS || UNITY_STANDALONE_OSX || UNITY_EDITOR_OSX\n"
+    ],
+    [
+     118,
+     118,
+     "\n#endif"
+    ],
+    [
+     469,
+     469,
+     "\n#if UNITY_IOS || UNITY_TVOS || UNITY_STANDALONE_OSX || UNITY_EDITOR_OSX"
+    ],
+    [
+     537,
+     537,
+     " // port: Apple-only API\n#endif"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/GameConfig.cs",
+   "sha256_original": "a37463d0100c475edb710c2f4be4d814ed299d9e0a9cf49670adbc950668260e",
+   "sha256_result": "ff07b6698d3410f7c33b940aab4377f8ac3b37e2fb0bfc2d1e732bec611f2707",
+   "edits": [
+    [
+     2927,
+     2927,
+     "\t\t// port: Rovio's config server is gone and Skynest is stubbed; use built-in defaults instead of waiting forever.\n\t\tIsDownloading = false;\n\t\tif (ConfigFiles != null) return;\n"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/GooglePlayGames/Android/AchievementBank.cs",
+   "sha256_original": "5d62946eefa0bd715f202b3d3052b168f9d0d625c314240962cf413fc05365e3",
+   "sha256_result": "b38d627db30fd354c8b318b9a064c7dce4066fca55b8384aaa194f4ccfe7bd6f",
+   "edits": [
+    [
+     0,
+     0,
+     "using Logger = GooglePlayGames.OurUtils.Logger;\n"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/GooglePlayGames/Android/AndroidClient.cs",
+   "sha256_original": "5642f3bda20e5414b00fa7572e36344b39ad006659b7f83aa59ed562563aeec4",
+   "sha256_result": "23f9344a006ed03a864c8235668e10f9d912594b9c1026d15cd5c3b840103c97",
+   "edits": [
+    [
+     0,
+     0,
+     "using Logger = GooglePlayGames.OurUtils.Logger;\n"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/GooglePlayGames/Android/AndroidRtmpClient.cs",
+   "sha256_original": "d248e97cc1c6b5a5cb90126497839b72db3b7f9595e726082f876129b89f6e9c",
+   "sha256_result": "f9ffbbec9f3c13fbd3d240994bf783f46eefb8f98df03b417ec5dcbb990e2e09",
+   "edits": [
+    [
+     0,
+     0,
+     "using Logger = GooglePlayGames.OurUtils.Logger;\n"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/GooglePlayGames/Android/AndroidTbmpClient.cs",
+   "sha256_original": "dd116801aac0fb2cafacdb4a2ba231057c5a1e09e6a070bdf53229552500bb3d",
+   "sha256_result": "01798d1a53a3481451d311a6653b72727fe0f2ae67e23c51d4c1dd8f6ac3c7eb",
+   "edits": [
+    [
+     0,
+     0,
+     "using Logger = GooglePlayGames.OurUtils.Logger;\n"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/GooglePlayGames/Android/GameHelperManager.cs",
+   "sha256_original": "ac490753515c60c6194c51633142c3fecaad6b8b13cc9efeec0021f702392e5d",
+   "sha256_result": "21b0f9fcf1f3482872287217bc2e32d5bc5127540371c33ef6c9cdcad4b7566e",
+   "edits": [
+    [
+     0,
+     0,
+     "using Logger = GooglePlayGames.OurUtils.Logger;\n"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/GooglePlayGames/Android/JavaUtil.cs",
+   "sha256_original": "14db1b1abcb7ca45126d9cdd14b5e0592d491be48c7c8c67e79be8a90001eb75",
+   "sha256_result": "861334f81ee413af4a4a5f908c70f104e48194b4e85f91f9f6be534b5fd2b5f0",
+   "edits": [
+    [
+     0,
+     0,
+     "using Logger = GooglePlayGames.OurUtils.Logger;\n"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/GooglePlayGames/Android/NoopProxy.cs",
+   "sha256_original": "7fa7551fefa1c29a491034556456887bd7153aafaf1c77816ebc49c9d9127cad",
+   "sha256_result": "df8271da9e4481ef39cb30e1f99bcf172f0a5575bda5909331bbc9cd4e39149a",
+   "edits": [
+    [
+     0,
+     0,
+     "using Logger = GooglePlayGames.OurUtils.Logger;\n"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/GooglePlayGames/Android/OnStateResultProxy.cs",
+   "sha256_original": "b2e8c3af0ab252d6fbdc74b83a65377b5294a0b7fd1d93a535bb7c59fc6706b0",
+   "sha256_result": "f7e7d1cdd0319cb662cee3af89cc8570285c1086734886dbfc235597fd83db3e",
+   "edits": [
+    [
+     0,
+     0,
+     "using Logger = GooglePlayGames.OurUtils.Logger;\n"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/GooglePlayGames/PlayGamesClientFactory.cs",
+   "sha256_original": "60c1ea55f1f5576e7304c422483d540c082c0b346cfb160f1a2a21c1f1a1aaca",
+   "sha256_result": "938e81888def7ffc27d823aa3b8c082b2c03fd78426147f4b0a01f522e0a0a0b",
+   "edits": [
+    [
+     221,
+     256,
+     ""
+    ],
+    [
+     284,
+     293,
+     " // port ("
+    ],
+    [
+     295,
+     295,
+     "-RETRY pa"
+    ],
+    [
+     296,
+     298,
+     "ch 3): Play Games logi"
+    ],
+    [
+     300,
+     301,
+     "crash"
+    ],
+    [
+     302,
+     302,
+     "s; al"
+    ],
+    [
+     303,
+     303,
+     "ays"
+    ],
+    [
+     304,
+     306,
+     "use "
+    ],
+    [
+     307,
+     320,
+     "ummy"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/GooglePlayGames/PlayGamesLocalUser.cs",
+   "sha256_original": "790e9a9b9fcdd131e9afbb697d9704c5daeee8335469d9c3e4fb16532b64ef00",
+   "sha256_result": "5e023965a65c2b8fdef891d048bea80e4f4606b2ea41c296007920c29333f583",
+   "edits": [
+    [
+     940,
+     940,
+     "\t\tpublic void Authenticate(Action<bool, string> callback)\n\t\t{\n\t\t\tmPlatform.Authenticate(ok => callback(ok, null), false);\n\t\t}\n\n"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/GooglePlayGames/PlayGamesPlatform.cs",
+   "sha256_original": "2886f9257cc8907d9ab56475cc8302d4076693dbf411232c88aaf7c2436e92ad",
+   "sha256_result": "d74b16104a51647e62309d9233368690c5ad95492845fe966f125ad09da3a595",
+   "edits": [
+    [
+     0,
+     0,
+     "using Logger = GooglePlayGames.OurUtils.Logger;\n"
+    ],
+    [
+     1902,
+     1902,
+     "\t\t}\n\n\t\tpublic void Authenticate(ILocalUser unused, Action<bool, string> callback)\n\t\t{\n\t\t\tAuthenticate(ok => callback(ok, null), false);\n"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/Hangar.cs",
+   "sha256_original": "ec9bf514f1a126a983b1735c8ef292bd023a2e6b6cfeef5cf4de9549b1d2fa1f",
+   "sha256_result": "48869c0ecdeb6ed9e893cebf15a4e1182d67fc1c08e335b76e54685afe9fc557",
+   "edits": [
+    [
+     2210,
+     2215,
+     ""
+    ],
+    [
+     7887,
+     7888,
+     "GetComponent<R"
+    ],
+    [
+     7895,
+     7895,
+     ">()"
+    ],
+    [
+     8879,
+     8880,
+     "GetComponent<A"
+    ],
+    [
+     8884,
+     8884,
+     "Source>()"
+    ],
+    [
+     8920,
+     8921,
+     "GetComponent<A"
+    ],
+    [
+     8925,
+     8925,
+     "Source>()"
+    ],
+    [
+     8972,
+     8973,
+     "GetComponent<A"
+    ],
+    [
+     8977,
+     8977,
+     "Source>()"
+    ],
+    [
+     12472,
+     12473,
+     "GetComponent<R"
+    ],
+    [
+     12480,
+     12480,
+     ">()"
+    ],
+    [
+     12570,
+     12571,
+     "GetComponent<R"
+    ],
+    [
+     12578,
+     12578,
+     ">()"
+    ],
+    [
+     14089,
+     14094,
+     ""
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/IngameShop.cs",
+   "sha256_original": "c9251e25b00d0974defd95ac5f267746d2ff7ae584b2549836c43242a13d1f07",
+   "sha256_result": "9f15d64e38dc268409695d8a74b13a41868f94e969361105569890d0be5c2274",
+   "edits": [
+    [
+     2747,
+     2748,
+     "GetComponent<A"
+    ],
+    [
+     2752,
+     2752,
+     "Source>()"
+    ],
+    [
+     3605,
+     3606,
+     "GetComponent<A"
+    ],
+    [
+     3610,
+     3610,
+     "Source>()"
+    ],
+    [
+     3640,
+     3641,
+     "GetComponent<A"
+    ],
+    [
+     3645,
+     3645,
+     "Source>()"
+    ],
+    [
+     5299,
+     5300,
+     "GetComponent<A"
+    ],
+    [
+     5304,
+     5304,
+     "Source>()"
+    ],
+    [
+     6336,
+     6337,
+     "GetComponent<A"
+    ],
+    [
+     6341,
+     6341,
+     "Source>()"
+    ],
+    [
+     6388,
+     6389,
+     "GetComponent<A"
+    ],
+    [
+     6393,
+     6393,
+     "Source>()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/Localizer.cs",
+   "sha256_original": "fba8b58b9df9ff668ae62913410d6d89261aad88966439c9d040fec0365e28da",
+   "sha256_result": "28ffc067e9982f81ff37b49c9fe052e373002b69a085af443a0cc5ea67259641",
+   "edits": [
+    [
+     11473,
+     11474,
+     "GetComponent<R"
+    ],
+    [
+     11481,
+     11481,
+     ">()"
+    ],
+    [
+     11527,
+     11528,
+     "GetComponent<R"
+    ],
+    [
+     11535,
+     11535,
+     ">()"
+    ],
+    [
+     11570,
+     11571,
+     "GetComponent<R"
+    ],
+    [
+     11578,
+     11578,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/LockTile.cs",
+   "sha256_original": "6a56483693bd8d17feb0bdbf5d687094f9397d93bbf2e89865defba1c223b98f",
+   "sha256_result": "0d59c3da845a92b7db570fc61c2004c1582dac089a22ec0ce4d2178ae9fa36ea",
+   "edits": [
+    [
+     454,
+     455,
+     "GetComponent<R"
+    ],
+    [
+     462,
+     462,
+     ">()"
+    ],
+    [
+     487,
+     488,
+     "GetComponent<C"
+    ],
+    [
+     497,
+     497,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/MenuBackDropTile.cs",
+   "sha256_original": "6f04310f1ac5b20feb0e8f3a60934f6ede0393a162014c727f9e7818623813ad",
+   "sha256_result": "2337355905ef3f896dc2abf2fa00c44ce053c2ab2b417485af87e9b7caef9a16",
+   "edits": [
+    [
+     241,
+     242,
+     "GetComponent<R"
+    ],
+    [
+     249,
+     249,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/MenuBase.cs",
+   "sha256_original": "1169b241a550b04c9aeedb025f10ccf3b438e85f56717aa532b68a6628b5d2b7",
+   "sha256_result": "9dcb71b4c742d507cff1c9fd527c28b2e801732e7d40dc19b11c97f1c39803f6",
+   "edits": [
+    [
+     789,
+     790,
+     "GetComponent<C"
+    ],
+    [
+     795,
+     795,
+     ">()"
+    ],
+    [
+     851,
+     852,
+     "GetComponent<C"
+    ],
+    [
+     857,
+     857,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/MenuButtons.cs",
+   "sha256_original": "5e02a6b846d30041b14ac27602f245644f779b54e2f291ab37520d909e380f5a",
+   "sha256_result": "be9553a2145c5b4d8e30969d99c92f6c0608075ce5f44456afb05752e9e579ab",
+   "edits": [
+    [
+     1298,
+     1299,
+     "GetComponent<R"
+    ],
+    [
+     1306,
+     1306,
+     ">()"
+    ],
+    [
+     1689,
+     1690,
+     "GetComponent<C"
+    ],
+    [
+     1697,
+     1697,
+     ">()"
+    ],
+    [
+     2017,
+     2018,
+     "GetComponent<C"
+    ],
+    [
+     2025,
+     2025,
+     ">()"
+    ],
+    [
+     2346,
+     2347,
+     "GetComponent<R"
+    ],
+    [
+     2354,
+     2354,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/NumberText.cs",
+   "sha256_original": "15e4635c72cf104b6c4e1100ce5346439d15c4ef1d9e09618b8703a56ec45e6d",
+   "sha256_result": "12d1bc65c17cc6610e2026476bf1b6f4de532a422be02453adac99621f1df02f",
+   "edits": [
+    [
+     415,
+     416,
+     "GetComponent<R"
+    ],
+    [
+     423,
+     423,
+     ">()"
+    ],
+    [
+     996,
+     997,
+     "GetComponent<R"
+    ],
+    [
+     1004,
+     1004,
+     ">()"
+    ],
+    [
+     1440,
+     1441,
+     "GetComponent<R"
+    ],
+    [
+     1448,
+     1448,
+     ">()"
+    ],
+    [
+     1637,
+     1638,
+     "GetComponent<R"
+    ],
+    [
+     1645,
+     1645,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/PixelFader.cs",
+   "sha256_original": "32e1e7f79ce978e03f11c79191f5f0df68d62a433f32469cc77ebd7c75f0cf3d",
+   "sha256_result": "32110d1c6bc1a7f5ff5b3372ac87787f726fbce248bd5e3d94f63e25ca6d9ae0",
+   "edits": [
+    [
+     645,
+     646,
+     "GetComponent<R"
+    ],
+    [
+     653,
+     653,
+     ">()"
+    ],
+    [
+     787,
+     788,
+     "GetComponent<R"
+    ],
+    [
+     795,
+     795,
+     ">()"
+    ],
+    [
+     1319,
+     1320,
+     "GetComponent<R"
+    ],
+    [
+     1327,
+     1327,
+     ">()"
+    ],
+    [
+     1379,
+     1380,
+     "GetComponent<R"
+    ],
+    [
+     1387,
+     1387,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/PlayerData.cs",
+   "sha256_original": "c7bbe6a09b22cb7330697abac4c82034acdfaaae55dea0d4aa709438092e783e",
+   "sha256_result": "a76ab621d0ac37ae3c1b39dfcea48c37cafdb2434c24ee5a5ea6a97474097d7b",
+   "edits": [
+    [
+     2136,
+     2136,
+     "\t\tif (value >= int.MinValue) return; // port (re-RETRY 0008): coins are never used up\n"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/PowerUpButton.cs",
+   "sha256_original": "cf92891a868b9a5c6d61180d56475d57d42179a1ebf8d90ea5ba7f13051cf0ba",
+   "sha256_result": "3f2bf2e32bf5db9221ffa0a2720cd124a67af9a9ed048939030c3f61c466d79c",
+   "edits": [
+    [
+     516,
+     517,
+     "GetComponent<C"
+    ],
+    [
+     524,
+     524,
+     ">()"
+    ],
+    [
+     694,
+     695,
+     "GetComponent<C"
+    ],
+    [
+     702,
+     702,
+     ">()"
+    ],
+    [
+     773,
+     774,
+     "GetComponent<C"
+    ],
+    [
+     781,
+     781,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/RainSoundTrigget.cs",
+   "sha256_original": "7aa3b9e34568b6c5568fd982cea6603d2550ef3ab197c3b701a00911ac19508b",
+   "sha256_result": "ecac718b2956d11c3351455b3187c032a898aeb296af3bf8602752b6a4178cfb",
+   "edits": [
+    [
+     289,
+     290,
+     "GetComponent<A"
+    ],
+    [
+     294,
+     294,
+     "Source>()"
+    ],
+    [
+     341,
+     342,
+     "GetComponent<A"
+    ],
+    [
+     346,
+     346,
+     "Source>()"
+    ],
+    [
+     427,
+     428,
+     "GetComponent<A"
+    ],
+    [
+     432,
+     432,
+     "Source>()"
+    ],
+    [
+     477,
+     478,
+     "GetComponent<A"
+    ],
+    [
+     482,
+     482,
+     "Source>()"
+    ],
+    [
+     657,
+     658,
+     "GetComponent<A"
+    ],
+    [
+     662,
+     662,
+     "Source>()"
+    ],
+    [
+     679,
+     680,
+     "GetComponent<A"
+    ],
+    [
+     684,
+     684,
+     "Source>()"
+    ],
+    [
+     866,
+     867,
+     "GetComponent<A"
+    ],
+    [
+     871,
+     871,
+     "Source>()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/RetryButton.cs",
+   "sha256_original": "b2c4370ca6ae36474215923739d9df5c96578b06cb889ee14a19af73d9104043",
+   "sha256_result": "441f483a8b350ee826b2576f884d1a563eba5a053d202c1f84e42b9f322076e1",
+   "edits": [
+    [
+     973,
+     974,
+     "GetComponent<C"
+    ],
+    [
+     981,
+     981,
+     ">()"
+    ],
+    [
+     1059,
+     1060,
+     "GetComponent<C"
+    ],
+    [
+     1067,
+     1067,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/RubberPlanePowerUp.cs",
+   "sha256_original": "3b375fdef7a1333561d3d2bdb63a2ed69fc1f054a4772f95aea10ef40bc9d283",
+   "sha256_result": "3e9a1cf14af213447cb782c06ccc701bd91db844f179966b5a01cad5dd3f9c14",
+   "edits": [
+    [
+     760,
+     765,
+     ""
+    ],
+    [
+     1003,
+     1004,
+     "GetComponent<A"
+    ],
+    [
+     1008,
+     1008,
+     "Source>()"
+    ],
+    [
+     1211,
+     1216,
+     ""
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/ScienceHud.cs",
+   "sha256_original": "859063d7209513023aa6030021e998b6211843b36c00168b102a98ccdeb11f1e",
+   "sha256_result": "00b957f48886436541063f7b2cd7fd80aaf5175fbbd55f1877b03e0020569157",
+   "edits": [
+    [
+     1114,
+     1115,
+     "GetComponent<R"
+    ],
+    [
+     1125,
+     1125,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/ScreenCredits.cs",
+   "sha256_original": "0a9c6c6b70b5963de69a73ba65a3bfe1a831eef94659997cffcc2bd74fb83992",
+   "sha256_result": "9721dd6471720c615f44f4fb5c0e1ecf743971c4d72462a2b4ed17ddbd6867fb",
+   "edits": [
+    [
+     3827,
+     3828,
+     "GetComponent<R"
+    ],
+    [
+     3835,
+     3835,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/ScreenIOS8Reward.cs",
+   "sha256_original": "0e0ecd7513604b4cedc7af653ac8a4a35bb8ddfaa3fc7151b045e0aa679b418b",
+   "sha256_result": "6eb7faa83246a16aeb703037935ead7dbd2cc19876c31a3557f12f092557f4d1",
+   "edits": [
+    [
+     1692,
+     1692,
+     "#if UNITY_ANDROID || UNITY_IOS\n"
+    ],
+    [
+     1841,
+     1841,
+     "#else\n\t\t\tRetryPortVideo.Play(currentVideo.fileName, Color.black); // port: PC playback\n#endif\n"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/ScreenIntro.cs",
+   "sha256_original": "801a7c24c77f8e46c37b888b36e13e011b9366c837d13e4430fb00593c09c128",
+   "sha256_result": "f9a1a8b61c7d8b28b5399f69df291fa00445bb5df7187b69d9926de25df8a285",
+   "edits": [
+    [
+     670,
+     670,
+     "#if UNITY_ANDROID || UNITY_IOS\n"
+    ],
+    [
+     808,
+     808,
+     "#else\n\t\t\tRetryPortVideo.Play(\"retry_intro.mp4\", Color.white); // port: PC playback\n#endif\n"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/ScreenPause.cs",
+   "sha256_original": "eee8dd7ce484848704cd81c84976f4723864ed132fff1e5cb09c18d7f2e8290b",
+   "sha256_result": "d1410dc961c226c131c3d5aa1c1ef61ab67209e0024108a6c6055f15473e79ff",
+   "edits": [
+    [
+     1268,
+     1269,
+     "GetComponent<C"
+    ],
+    [
+     1274,
+     1274,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/ScreenPopupShopIngame.cs",
+   "sha256_original": "ae579b37b424d2b921d52651e381d2a8cfbc80985c8338461417cb80063dc537",
+   "sha256_result": "d04f1498e456d0f40750c576278187ba91828251144c8dceba25cb004004d50e",
+   "edits": [
+    [
+     1440,
+     1441,
+     "GetComponent<C"
+    ],
+    [
+     1448,
+     1448,
+     ">()"
+    ],
+    [
+     1683,
+     1684,
+     "GetComponent<R"
+    ],
+    [
+     1691,
+     1691,
+     ">()"
+    ],
+    [
+     1726,
+     1727,
+     "GetComponent<R"
+    ],
+    [
+     1734,
+     1734,
+     ">()"
+    ],
+    [
+     1769,
+     1770,
+     "GetComponent<R"
+    ],
+    [
+     1777,
+     1777,
+     ">()"
+    ],
+    [
+     1812,
+     1813,
+     "GetComponent<R"
+    ],
+    [
+     1820,
+     1820,
+     ">()"
+    ],
+    [
+     1855,
+     1856,
+     "GetComponent<R"
+    ],
+    [
+     1863,
+     1863,
+     ">()"
+    ],
+    [
+     1898,
+     1899,
+     "GetComponent<R"
+    ],
+    [
+     1906,
+     1906,
+     ">()"
+    ],
+    [
+     1946,
+     1947,
+     "GetComponent<C"
+    ],
+    [
+     1954,
+     1954,
+     ">()"
+    ],
+    [
+     2212,
+     2213,
+     "GetComponent<C"
+    ],
+    [
+     2220,
+     2220,
+     ">()"
+    ],
+    [
+     2355,
+     2356,
+     "GetComponent<R"
+    ],
+    [
+     2363,
+     2363,
+     ">()"
+    ],
+    [
+     2397,
+     2398,
+     "GetComponent<R"
+    ],
+    [
+     2405,
+     2405,
+     ">()"
+    ],
+    [
+     2539,
+     2540,
+     "GetComponent<R"
+    ],
+    [
+     2547,
+     2547,
+     ">()"
+    ],
+    [
+     2581,
+     2582,
+     "GetComponent<R"
+    ],
+    [
+     2589,
+     2589,
+     ">()"
+    ],
+    [
+     2723,
+     2724,
+     "GetComponent<R"
+    ],
+    [
+     2731,
+     2731,
+     ">()"
+    ],
+    [
+     2765,
+     2766,
+     "GetComponent<R"
+    ],
+    [
+     2773,
+     2773,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/ScreenPowerUps.cs",
+   "sha256_original": "c2f87454a4499d2afdc8c38f9f5b921911dee958c6f4b645c191de1f7cbdc030",
+   "sha256_result": "62e8f08f15b3f6bd3600bdb02b273ca5a96f1e17b657b3d3dda93fbfec2ab981",
+   "edits": [
+    [
+     19,
+     19,
+     "using UnityEngine;\n"
+    ],
+    [
+     816,
+     817,
+     "GetComponent<A"
+    ],
+    [
+     821,
+     821,
+     "Source>()"
+    ],
+    [
+     876,
+     877,
+     "GetComponent<A"
+    ],
+    [
+     881,
+     881,
+     "Source>()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/ScreenPowerUpsUnlocked.cs",
+   "sha256_original": "0e50f32f8770e208d879260a4243abe1922669d150ea3d2f14ed0bebbd88689e",
+   "sha256_result": "0779bb3fba8ead0f43f51ef29b3ab33b5dc080aad418d926870c49384efcfea9",
+   "edits": [
+    [
+     621,
+     622,
+     "GetComponent<A"
+    ],
+    [
+     626,
+     626,
+     "Source>()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/ScreenShop.cs",
+   "sha256_original": "1756568c6508ae174e0f74a8af0f9f1d4243fa38e52e5a945f0af67dd19c0cf8",
+   "sha256_result": "f804c28562e29aaf799d068c8a2354f2c3092c08312f5645ac4d7885bfdcd6fd",
+   "edits": [
+    [
+     2046,
+     2047,
+     "GetComponent<C"
+    ],
+    [
+     2054,
+     2054,
+     ">()"
+    ],
+    [
+     2084,
+     2085,
+     "GetComponent<C"
+    ],
+    [
+     2092,
+     2092,
+     ">()"
+    ],
+    [
+     2126,
+     2127,
+     "GetComponent<R"
+    ],
+    [
+     2134,
+     2134,
+     ">()"
+    ],
+    [
+     2168,
+     2169,
+     "GetComponent<R"
+    ],
+    [
+     2176,
+     2176,
+     ">()"
+    ],
+    [
+     2206,
+     2207,
+     "GetComponent<C"
+    ],
+    [
+     2214,
+     2214,
+     ">()"
+    ],
+    [
+     2244,
+     2245,
+     "GetComponent<C"
+    ],
+    [
+     2252,
+     2252,
+     ">()"
+    ],
+    [
+     2286,
+     2287,
+     "GetComponent<R"
+    ],
+    [
+     2294,
+     2294,
+     ">()"
+    ],
+    [
+     2328,
+     2329,
+     "GetComponent<R"
+    ],
+    [
+     2336,
+     2336,
+     ">()"
+    ],
+    [
+     2366,
+     2367,
+     "GetComponent<C"
+    ],
+    [
+     2374,
+     2374,
+     ">()"
+    ],
+    [
+     2404,
+     2405,
+     "GetComponent<C"
+    ],
+    [
+     2412,
+     2412,
+     ">()"
+    ],
+    [
+     2446,
+     2447,
+     "GetComponent<R"
+    ],
+    [
+     2454,
+     2454,
+     ">()"
+    ],
+    [
+     2488,
+     2489,
+     "GetComponent<R"
+    ],
+    [
+     2496,
+     2496,
+     ">()"
+    ],
+    [
+     3531,
+     3532,
+     "GetComponent<C"
+    ],
+    [
+     3539,
+     3539,
+     ">()"
+    ],
+    [
+     3568,
+     3569,
+     "GetComponent<C"
+    ],
+    [
+     3576,
+     3576,
+     ">()"
+    ],
+    [
+     3671,
+     3672,
+     "GetComponent<C"
+    ],
+    [
+     3679,
+     3679,
+     ">()"
+    ],
+    [
+     3708,
+     3709,
+     "GetComponent<C"
+    ],
+    [
+     3716,
+     3716,
+     ">()"
+    ],
+    [
+     3811,
+     3812,
+     "GetComponent<C"
+    ],
+    [
+     3819,
+     3819,
+     ">()"
+    ],
+    [
+     3848,
+     3849,
+     "GetComponent<C"
+    ],
+    [
+     3856,
+     3856,
+     ">()"
+    ],
+    [
+     4926,
+     4927,
+     "GetComponent<R"
+    ],
+    [
+     4934,
+     4934,
+     ">()"
+    ],
+    [
+     5086,
+     5087,
+     "GetComponent<R"
+    ],
+    [
+     5094,
+     5094,
+     ">()"
+    ],
+    [
+     5246,
+     5247,
+     "GetComponent<R"
+    ],
+    [
+     5254,
+     5254,
+     ">()"
+    ],
+    [
+     5406,
+     5407,
+     "GetComponent<R"
+    ],
+    [
+     5414,
+     5414,
+     ">()"
+    ],
+    [
+     5566,
+     5567,
+     "GetComponent<R"
+    ],
+    [
+     5574,
+     5574,
+     ">()"
+    ],
+    [
+     5726,
+     5727,
+     "GetComponent<R"
+    ],
+    [
+     5734,
+     5734,
+     ">()"
+    ],
+    [
+     6667,
+     6668,
+     "GetComponent<C"
+    ],
+    [
+     6675,
+     6675,
+     ">()"
+    ],
+    [
+     6998,
+     6999,
+     "GetComponent<R"
+    ],
+    [
+     7006,
+     7006,
+     ">()"
+    ],
+    [
+     7040,
+     7041,
+     "GetComponent<R"
+    ],
+    [
+     7048,
+     7048,
+     ">()"
+    ],
+    [
+     7082,
+     7083,
+     "GetComponent<R"
+    ],
+    [
+     7090,
+     7090,
+     ">()"
+    ],
+    [
+     7124,
+     7125,
+     "GetComponent<R"
+    ],
+    [
+     7132,
+     7132,
+     ">()"
+    ],
+    [
+     7166,
+     7167,
+     "GetComponent<R"
+    ],
+    [
+     7174,
+     7174,
+     ">()"
+    ],
+    [
+     7208,
+     7209,
+     "GetComponent<R"
+    ],
+    [
+     7216,
+     7216,
+     ">()"
+    ],
+    [
+     9976,
+     9977,
+     "GetComponent<A"
+    ],
+    [
+     9981,
+     9981,
+     "Source>()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/ScreenStageFinished.cs",
+   "sha256_original": "38587fad1754729449829c9d62462899f700f799fdbbb4d061e190e47d2bc28c",
+   "sha256_result": "030df98b0cfa55a545669b72610d4b0b23a27e8aafa9bd4ce67cc726116fcc00",
+   "edits": [
+    [
+     2726,
+     2727,
+     "GetComponent<A"
+    ],
+    [
+     2731,
+     2731,
+     "Source>()"
+    ],
+    [
+     4008,
+     4009,
+     "GetComponent<R"
+    ],
+    [
+     4016,
+     4016,
+     ">()"
+    ],
+    [
+     4145,
+     4146,
+     "GetComponent<R"
+    ],
+    [
+     4153,
+     4153,
+     ">()"
+    ],
+    [
+     4381,
+     4382,
+     "GetComponent<R"
+    ],
+    [
+     4389,
+     4389,
+     ">()"
+    ],
+    [
+     4505,
+     4506,
+     "GetComponent<R"
+    ],
+    [
+     4513,
+     4513,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/ScreenWheelOfFortune.cs",
+   "sha256_original": "7272c9e3be397671b498640b2fa11c6a68dfd29f272b549ba8efbcad994617b0",
+   "sha256_result": "075a7413cdbff9b0fb99a35976c4f525ba4e2f6e7f2ad7460700d4c2818de95a",
+   "edits": [
+    [
+     1357,
+     1358,
+     "GetComponent<R"
+    ],
+    [
+     1365,
+     1365,
+     ">()"
+    ],
+    [
+     1399,
+     1400,
+     "GetComponent<R"
+    ],
+    [
+     1407,
+     1407,
+     ">()"
+    ],
+    [
+     1974,
+     1975,
+     "GetComponent<R"
+    ],
+    [
+     1982,
+     1982,
+     ">()"
+    ],
+    [
+     2278,
+     2279,
+     "GetComponent<R"
+    ],
+    [
+     2286,
+     2286,
+     ">()"
+    ],
+    [
+     3567,
+     3568,
+     "GetComponent<A"
+    ],
+    [
+     3572,
+     3572,
+     "Source>()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/Skynest/SkynestFriendsStoreImpl.cs",
+   "sha256_original": "f9c55b1b26febbc93f366ff518884e1645486fd293e7a2a469bbc2a142546651",
+   "sha256_result": "ab3c62a988e1a0240a4d1da274ad935b0b1483b7c2ac4d5bcfb22d0985297fe9",
+   "edits": [
+    [
+     224,
+     252,
+     ""
+    ],
+    [
+     267,
+     274,
+     ""
+    ],
+    [
+     363,
+     380,
+     " { } // port: "
+    ],
+    [
+     390,
+     396,
+     " stub\n\n\t\t"
+    ],
+    [
+     411,
+     418,
+     ""
+    ],
+    [
+     476,
+     476,
+     " { return default(string)"
+    ],
+    [
+     477,
+     493,
+     " } // port: "
+    ],
+    [
+     503,
+     509,
+     " stub\n\n\t\t"
+    ],
+    [
+     524,
+     531,
+     ""
+    ],
+    [
+     599,
+     599,
+     " { return default(string)"
+    ],
+    [
+     600,
+     616,
+     " } // port: "
+    ],
+    [
+     626,
+     632,
+     " stub\n\n\t\t"
+    ],
+    [
+     647,
+     654,
+     ""
+    ],
+    [
+     803,
+     803,
+     " { return default(string)"
+    ],
+    [
+     804,
+     804,
+     " } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/Skynest/SkynestLeaderboardImpl.cs",
+   "sha256_original": "a8ee8ba6b3b0fb6e8b969a1e5805a5264bb640acb4be7037d8d63f455bb11814",
+   "sha256_result": "e4fd8d36b19343bd33efbe6b17fd936af5ecd64cac03407c93a634f571f1d10b",
+   "edits": [
+    [
+     940,
+     968,
+     ""
+    ],
+    [
+     983,
+     990,
+     ""
+    ],
+    [
+     1027,
+     1044,
+     " { } // port: "
+    ],
+    [
+     1054,
+     1060,
+     " stub\n\n\t\t"
+    ],
+    [
+     1075,
+     1082,
+     ""
+    ],
+    [
+     1117,
+     1134,
+     " { } // port: "
+    ],
+    [
+     1144,
+     1150,
+     " stub\n\n\t\t"
+    ],
+    [
+     1165,
+     1172,
+     ""
+    ],
+    [
+     1262,
+     1262,
+     " { return default(long)"
+    ],
+    [
+     1263,
+     1279,
+     " } // port: "
+    ],
+    [
+     1289,
+     1295,
+     " stub\n\n\t\t"
+    ],
+    [
+     1310,
+     1317,
+     ""
+    ],
+    [
+     1409,
+     1409,
+     " { return default(long)"
+    ],
+    [
+     1410,
+     1426,
+     " } // port: "
+    ],
+    [
+     1436,
+     1442,
+     " stub\n\n\t\t"
+    ],
+    [
+     1457,
+     1464,
+     ""
+    ],
+    [
+     1593,
+     1593,
+     " { return default(long)"
+    ],
+    [
+     1594,
+     1610,
+     " } // port: "
+    ],
+    [
+     1620,
+     1626,
+     " stub\n\n\t\t"
+    ],
+    [
+     1641,
+     1648,
+     ""
+    ],
+    [
+     1755,
+     1755,
+     " { return default(long)"
+    ],
+    [
+     1756,
+     1772,
+     " } // port: "
+    ],
+    [
+     1782,
+     1788,
+     " stub\n\n\t\t"
+    ],
+    [
+     1803,
+     1810,
+     ""
+    ],
+    [
+     1937,
+     1937,
+     " { return default(long)"
+    ],
+    [
+     1938,
+     1954,
+     " } // port: "
+    ],
+    [
+     1964,
+     1970,
+     " stub\n\n\t\t"
+    ],
+    [
+     1985,
+     1992,
+     ""
+    ],
+    [
+     2104,
+     2104,
+     " { return default(long)"
+    ],
+    [
+     2105,
+     2121,
+     " } // port: "
+    ],
+    [
+     2131,
+     2137,
+     " stub\n\n\t\t"
+    ],
+    [
+     2152,
+     2159,
+     ""
+    ],
+    [
+     2484,
+     2485,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/Skynest/SkynestSocialManagerImpl.cs",
+   "sha256_original": "2d01875c655025dcdb73f5f5c196fb3e4498118d8cad6260fefafcb5d1b7d20b",
+   "sha256_result": "68e7890df1508f985c30d7e148dfa2cfce413adb6c500bcbfea86ed405028de6",
+   "edits": [
+    [
+     786,
+     814,
+     ""
+    ],
+    [
+     829,
+     836,
+     ""
+    ],
+    [
+     955,
+     972,
+     " { } // port: "
+    ],
+    [
+     982,
+     988,
+     " stub\n\n\t\t"
+    ],
+    [
+     1003,
+     1010,
+     ""
+    ],
+    [
+     1144,
+     1161,
+     " { } // port: "
+    ],
+    [
+     1171,
+     1177,
+     " stub\n\n\t\t"
+    ],
+    [
+     1192,
+     1199,
+     ""
+    ],
+    [
+     1367,
+     1368,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/Skynest/StorageImpl.cs",
+   "sha256_original": "e04fbb59a7d8903083b763f80fb9d5b5533424ae01d31f2ba97c0489dfbf8700",
+   "sha256_result": "bc984732a260ed0a9159d107ed4e745a0f3d524df7ad2557fc0467227f4204d1",
+   "edits": [
+    [
+     1052,
+     1080,
+     ""
+    ],
+    [
+     1095,
+     1102,
+     ""
+    ],
+    [
+     1208,
+     1225,
+     " { } // port: "
+    ],
+    [
+     1235,
+     1241,
+     " stub\n\n\t\t"
+    ],
+    [
+     1256,
+     1263,
+     ""
+    ],
+    [
+     1401,
+     1418,
+     " { } // port: "
+    ],
+    [
+     1428,
+     1434,
+     " stub\n\n\t\t"
+    ],
+    [
+     1449,
+     1456,
+     ""
+    ],
+    [
+     1576,
+     1593,
+     " { } // port: "
+    ],
+    [
+     1603,
+     1609,
+     " stub\n\n\t\t"
+    ],
+    [
+     1624,
+     1631,
+     ""
+    ],
+    [
+     1980,
+     1997,
+     " { } // port: "
+    ],
+    [
+     2007,
+     2013,
+     " stub\n\n\t\t"
+    ],
+    [
+     2028,
+     2035,
+     ""
+    ],
+    [
+     2066,
+     2067,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestActorMailbox.cs",
+   "sha256_original": "8673711536ac0f51f3102e7624a1184edef4adf3fd35bc54d7a99ab1a5f1e168",
+   "sha256_result": "912dc6d093a75b935f4b1f7346cbde4f8f7dc845c220f23fe758824da1401946",
+   "edits": [
+    [
+     3177,
+     3204,
+     ""
+    ],
+    [
+     3219,
+     3226,
+     ""
+    ],
+    [
+     3407,
+     3423,
+     " { } // port: "
+    ],
+    [
+     3433,
+     3438,
+     " stub\n\n\t"
+    ],
+    [
+     3453,
+     3460,
+     ""
+    ],
+    [
+     3586,
+     3586,
+     " { return default(IntPtr)"
+    ],
+    [
+     3587,
+     3602,
+     " } // port: "
+    ],
+    [
+     3612,
+     3617,
+     " stub\n\n\t"
+    ],
+    [
+     3632,
+     3639,
+     ""
+    ],
+    [
+     3723,
+     3723,
+     " { return default(long)"
+    ],
+    [
+     3724,
+     3739,
+     " } // port: "
+    ],
+    [
+     3749,
+     3754,
+     " stub\n\n\t"
+    ],
+    [
+     3769,
+     3776,
+     ""
+    ],
+    [
+     3844,
+     3860,
+     " { } // port: "
+    ],
+    [
+     3870,
+     3875,
+     " stub\n\n\t"
+    ],
+    [
+     3890,
+     3897,
+     ""
+    ],
+    [
+     3976,
+     3992,
+     " { } // port: "
+    ],
+    [
+     4002,
+     4007,
+     " stub\n\n\t"
+    ],
+    [
+     4022,
+     4029,
+     ""
+    ],
+    [
+     4107,
+     4108,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestActorMessageAskRequest.cs",
+   "sha256_original": "c5a91d892469852ed98e6a91ff6aaa41b42f0f933625580bd821546fcba0afe8",
+   "sha256_result": "d59895a117d40ef29c9463f618e7d62f4f12c6d6a738a5d1230435cbef1d044f",
+   "edits": [
+    [
+     1097,
+     1124,
+     ""
+    ],
+    [
+     1139,
+     1146,
+     ""
+    ],
+    [
+     1265,
+     1266,
+     " { } // port: SkynestSDK stub"
+    ],
+    [
+     1268,
+     1295,
+     ""
+    ],
+    [
+     1310,
+     1317,
+     ""
+    ],
+    [
+     1486,
+     1487,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestActorMessageFetchRequest.cs",
+   "sha256_original": "f5a33ff770ae75a5a61fab96054ecf2905ea470973ca05c7d7f79544955b2784",
+   "sha256_result": "a66696183cda8dab4a4706a00fdacadc2e8c9272d6e288aa97e11988ebd5624e",
+   "edits": [
+    [
+     1743,
+     1770,
+     ""
+    ],
+    [
+     1785,
+     1792,
+     ""
+    ],
+    [
+     1952,
+     1953,
+     " { } // port: SkynestSDK stub"
+    ],
+    [
+     1955,
+     1982,
+     ""
+    ],
+    [
+     1997,
+     2004,
+     ""
+    ],
+    [
+     2131,
+     2132,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestActorMessageTellRequest.cs",
+   "sha256_original": "37a4145ce7a1920efdbf7e55f3305acc2405d02253bfec2fe29773015cddc40c",
+   "sha256_result": "22d8b38649fa5361380762ab4188226ee96d78327667659898b3497e4ad099e0",
+   "edits": [
+    [
+     687,
+     714,
+     ""
+    ],
+    [
+     729,
+     736,
+     ""
+    ],
+    [
+     856,
+     857,
+     " { } // port: SkynestSDK stub"
+    ],
+    [
+     859,
+     886,
+     ""
+    ],
+    [
+     901,
+     908,
+     ""
+    ],
+    [
+     1034,
+     1035,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestActorProxy.cs",
+   "sha256_original": "332fc2dcaca03747880d3991ca012c804281407d264186825026bc43cc5cff92",
+   "sha256_result": "c4bcae8ac87c14e253971100c4c2ef3cf945d3025b599507e85e7711be2b4948",
+   "edits": [
+    [
+     4976,
+     5003,
+     ""
+    ],
+    [
+     5018,
+     5025,
+     ""
+    ],
+    [
+     5098,
+     5114,
+     " { } // port: "
+    ],
+    [
+     5124,
+     5129,
+     " stub\n\n\t"
+    ],
+    [
+     5144,
+     5151,
+     ""
+    ],
+    [
+     5233,
+     5233,
+     " { return default(IntPtr)"
+    ],
+    [
+     5234,
+     5249,
+     " } // port: "
+    ],
+    [
+     5259,
+     5264,
+     " stub\n\n\t"
+    ],
+    [
+     5279,
+     5286,
+     ""
+    ],
+    [
+     5319,
+     5320,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestActorQueryRequest.cs",
+   "sha256_original": "0e748c9f6a156af96ff54931f74f07f798c7ff91570997e9412b2bafbd93d20b",
+   "sha256_result": "63726f2d858d9698054806380bb57bbc64cc7335d6f1a418118f98917aa9829a",
+   "edits": [
+    [
+     527,
+     554,
+     ""
+    ],
+    [
+     569,
+     576,
+     ""
+    ],
+    [
+     675,
+     676,
+     " { } // port: SkynestSDK stub"
+    ],
+    [
+     678,
+     705,
+     ""
+    ],
+    [
+     720,
+     727,
+     ""
+    ],
+    [
+     860,
+     861,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestAds.cs",
+   "sha256_original": "cb5475a6a9f7d474bb9b594a2fccf910c2d8b09f50f1f208030fbfa75dfe79c1",
+   "sha256_result": "b003c3abace1b675b773fb646e0220455d5b0744f9d72c25ebdaf6cbc826e56a",
+   "edits": [
+    [
+     2497,
+     2524,
+     ""
+    ],
+    [
+     2539,
+     2546,
+     ""
+    ],
+    [
+     2573,
+     2573,
+     " { return default(bool)"
+    ],
+    [
+     2574,
+     2589,
+     " } // port: "
+    ],
+    [
+     2599,
+     2604,
+     " stub\n\n\t"
+    ],
+    [
+     2619,
+     2626,
+     ""
+    ],
+    [
+     2664,
+     2664,
+     " { return default(bool)"
+    ],
+    [
+     2665,
+     2680,
+     " } // port: "
+    ],
+    [
+     2690,
+     2695,
+     " stub\n\n\t"
+    ],
+    [
+     2710,
+     2717,
+     ""
+    ],
+    [
+     2768,
+     2768,
+     " { return default(bool)"
+    ],
+    [
+     2769,
+     2784,
+     " } // port: "
+    ],
+    [
+     2794,
+     2799,
+     " stub\n\n\t"
+    ],
+    [
+     2814,
+     2821,
+     ""
+    ],
+    [
+     2893,
+     2909,
+     " { } // port: "
+    ],
+    [
+     2919,
+     2924,
+     " stub\n\n\t"
+    ],
+    [
+     2939,
+     2946,
+     ""
+    ],
+    [
+     3033,
+     3049,
+     " { } // port: "
+    ],
+    [
+     3059,
+     3064,
+     " stub\n\n\t"
+    ],
+    [
+     3079,
+     3086,
+     ""
+    ],
+    [
+     3118,
+     3134,
+     " { } // port: "
+    ],
+    [
+     3144,
+     3149,
+     " stub\n\n\t"
+    ],
+    [
+     3164,
+     3171,
+     ""
+    ],
+    [
+     3213,
+     3213,
+     " { return default(bool)"
+    ],
+    [
+     3214,
+     3229,
+     " } // port: "
+    ],
+    [
+     3239,
+     3244,
+     " stub\n\n\t"
+    ],
+    [
+     3259,
+     3266,
+     ""
+    ],
+    [
+     3308,
+     3324,
+     " { } // port: "
+    ],
+    [
+     3334,
+     3339,
+     " stub\n\n\t"
+    ],
+    [
+     3354,
+     3361,
+     ""
+    ],
+    [
+     3408,
+     3424,
+     " { } // port: "
+    ],
+    [
+     3434,
+     3439,
+     " stub\n\n\t"
+    ],
+    [
+     3454,
+     3461,
+     ""
+    ],
+    [
+     3534,
+     3550,
+     " { } // port: "
+    ],
+    [
+     3560,
+     3565,
+     " stub\n\n\t"
+    ],
+    [
+     3580,
+     3587,
+     ""
+    ],
+    [
+     3770,
+     3786,
+     " { } // port: "
+    ],
+    [
+     3796,
+     3801,
+     " stub\n\n\t"
+    ],
+    [
+     3816,
+     3823,
+     ""
+    ],
+    [
+     3971,
+     3987,
+     " { } // port: "
+    ],
+    [
+     3997,
+     4002,
+     " stub\n\n\t"
+    ],
+    [
+     4017,
+     4024,
+     ""
+    ],
+    [
+     4081,
+     4097,
+     " { } // port: "
+    ],
+    [
+     4107,
+     4112,
+     " stub\n\n\t"
+    ],
+    [
+     4127,
+     4134,
+     ""
+    ],
+    [
+     4177,
+     4178,
+     " { } // port: SkynestSDK stub"
+    ],
+    [
+     7620,
+     7620,
+     "\t\tif (placement != null) return false; // port: ads removed\n"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestAgeGenderQuery.cs",
+   "sha256_original": "d5a72a5d2e40eb1ed0f4f57d323eef37f0829dc50a72d07f72bd136448490b43",
+   "sha256_result": "4c45d8a4e134594462cffb5898b8e2a75eba66d31ce352469b0fd1392ef23fcc",
+   "edits": [
+    [
+     768,
+     795,
+     ""
+    ],
+    [
+     810,
+     817,
+     ""
+    ],
+    [
+     929,
+     930,
+     " { } // port: SkynestSDK stub"
+    ],
+    [
+     932,
+     959,
+     ""
+    ],
+    [
+     974,
+     981,
+     ""
+    ],
+    [
+     1114,
+     1115,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestAnalytics.cs",
+   "sha256_original": "3758624542b53f4d0a4dfc8336f99848c4c3c57f077fe28dbd6cc4465cc15fda",
+   "sha256_result": "e94a9c323ee5aa96836fb88e4de5d1ce0854efa3d78543b5a9db58baeaca1687",
+   "edits": [
+    [
+     160,
+     187,
+     ""
+    ],
+    [
+     202,
+     209,
+     ""
+    ],
+    [
+     260,
+     261,
+     " { } // port: SkynestSDK stub"
+    ],
+    [
+     263,
+     290,
+     ""
+    ],
+    [
+     305,
+     312,
+     ""
+    ],
+    [
+     403,
+     404,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestAppTrack.cs",
+   "sha256_original": "3e8133ddc29004611fc23d5e3ec9233093ca2aeb921800a66fc2897651a908fe",
+   "sha256_result": "9ae54af0a0ae611c14391933158813e3f5cd94cd0e9e3138b6348ba99bc57c7c",
+   "edits": [
+    [
+     240,
+     267,
+     ""
+    ],
+    [
+     282,
+     289,
+     ""
+    ],
+    [
+     321,
+     337,
+     " { } // port: "
+    ],
+    [
+     347,
+     352,
+     " stub\n\n\t"
+    ],
+    [
+     367,
+     374,
+     ""
+    ],
+    [
+     458,
+     474,
+     " { } // port: "
+    ],
+    [
+     484,
+     489,
+     " stub\n\n\t"
+    ],
+    [
+     504,
+     511,
+     ""
+    ],
+    [
+     542,
+     558,
+     " { } // port: "
+    ],
+    [
+     568,
+     573,
+     " stub\n\n\t"
+    ],
+    [
+     588,
+     595,
+     ""
+    ],
+    [
+     626,
+     642,
+     " { } // port: "
+    ],
+    [
+     652,
+     657,
+     " stub\n\n\t"
+    ],
+    [
+     672,
+     679,
+     ""
+    ],
+    [
+     730,
+     746,
+     " { } // port: "
+    ],
+    [
+     756,
+     761,
+     " stub\n\n\t"
+    ],
+    [
+     776,
+     783,
+     ""
+    ],
+    [
+     831,
+     847,
+     " { } // port: "
+    ],
+    [
+     857,
+     862,
+     " stub\n\n\t"
+    ],
+    [
+     877,
+     884,
+     ""
+    ],
+    [
+     935,
+     951,
+     " { } // port: "
+    ],
+    [
+     961,
+     966,
+     " stub\n\n\t"
+    ],
+    [
+     981,
+     988,
+     ""
+    ],
+    [
+     1039,
+     1055,
+     " { } // port: "
+    ],
+    [
+     1065,
+     1070,
+     " stub\n\n\t"
+    ],
+    [
+     1085,
+     1092,
+     ""
+    ],
+    [
+     1134,
+     1150,
+     " { } // port: "
+    ],
+    [
+     1160,
+     1165,
+     " stub\n\n\t"
+    ],
+    [
+     1180,
+     1187,
+     ""
+    ],
+    [
+     1223,
+     1224,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestAssets.cs",
+   "sha256_original": "659a893e2fd0dcea7001af6aa1213fd91e65f05c14d75b96c3282e21392d5206",
+   "sha256_result": "f90ba97f42fd6b0b94865a3128aec92163e28c6517ba0beea90df2eaef1f0072",
+   "edits": [
+    [
+     1623,
+     1650,
+     ""
+    ],
+    [
+     1665,
+     1672,
+     ""
+    ],
+    [
+     1705,
+     1721,
+     " { } // port: "
+    ],
+    [
+     1731,
+     1736,
+     " stub\n\n\t"
+    ],
+    [
+     1751,
+     1758,
+     ""
+    ],
+    [
+     1788,
+     1804,
+     " { } // port: "
+    ],
+    [
+     1814,
+     1819,
+     " stub\n\n\t"
+    ],
+    [
+     1834,
+     1841,
+     ""
+    ],
+    [
+     1936,
+     1952,
+     " { } // port: "
+    ],
+    [
+     1962,
+     1967,
+     " stub\n\n\t"
+    ],
+    [
+     1982,
+     1989,
+     ""
+    ],
+    [
+     2073,
+     2089,
+     " { } // port: "
+    ],
+    [
+     2099,
+     2104,
+     " stub\n\n\t"
+    ],
+    [
+     2119,
+     2126,
+     ""
+    ],
+    [
+     2198,
+     2214,
+     " { } // port: "
+    ],
+    [
+     2224,
+     2229,
+     " stub\n\n\t"
+    ],
+    [
+     2244,
+     2251,
+     ""
+    ],
+    [
+     2295,
+     2295,
+     " { return default(string)"
+    ],
+    [
+     2296,
+     2311,
+     " } // port: "
+    ],
+    [
+     2321,
+     2326,
+     " stub\n\n\t"
+    ],
+    [
+     2341,
+     2348,
+     ""
+    ],
+    [
+     2400,
+     2400,
+     " { return default(string)"
+    ],
+    [
+     2401,
+     2416,
+     " } // port: "
+    ],
+    [
+     2426,
+     2431,
+     " stub\n\n\t"
+    ],
+    [
+     2446,
+     2453,
+     ""
+    ],
+    [
+     2741,
+     2742,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestChannel.cs",
+   "sha256_original": "a4e8d86a7f86afb9ffb9a679ad661fe082c360215dd6e38d437a8e44fafd545a",
+   "sha256_result": "d167886112d1ae522debc15d285036f1e39cc05fd7c429bc7db7f0c2a531372e",
+   "edits": [
+    [
+     1385,
+     1412,
+     ""
+    ],
+    [
+     1427,
+     1434,
+     ""
+    ],
+    [
+     1511,
+     1527,
+     " { } // port: "
+    ],
+    [
+     1537,
+     1542,
+     " stub\n\n\t"
+    ],
+    [
+     1557,
+     1564,
+     ""
+    ],
+    [
+     1595,
+     1611,
+     " { } // port: "
+    ],
+    [
+     1621,
+     1626,
+     " stub\n\n\t"
+    ],
+    [
+     1641,
+     1648,
+     ""
+    ],
+    [
+     1681,
+     1697,
+     " { } // port: "
+    ],
+    [
+     1707,
+     1712,
+     " stub\n\n\t"
+    ],
+    [
+     1727,
+     1734,
+     ""
+    ],
+    [
+     1770,
+     1786,
+     " { } // port: "
+    ],
+    [
+     1796,
+     1801,
+     " stub\n\n\t"
+    ],
+    [
+     1816,
+     1823,
+     ""
+    ],
+    [
+     2026,
+     2042,
+     " { } // port: "
+    ],
+    [
+     2052,
+     2057,
+     " stub\n\n\t"
+    ],
+    [
+     2072,
+     2079,
+     ""
+    ],
+    [
+     2122,
+     2122,
+     " { return default(bool)"
+    ],
+    [
+     2123,
+     2138,
+     " } // port: "
+    ],
+    [
+     2148,
+     2153,
+     " stub\n\n\t"
+    ],
+    [
+     2168,
+     2175,
+     ""
+    ],
+    [
+     2274,
+     2275,
+     " { } // port: SkynestSDK stub"
+    ],
+    [
+     2555,
+     2557,
+     "<"
+    ],
+    [
+     2568,
+     2569,
+     ">("
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestConfig.cs",
+   "sha256_original": "97c590d3c9c42ff7b2a2e4fb1df229d506d6d4e92733414c7adcfe86cc9ef5ef",
+   "sha256_result": "286bbc784dd5434f15509707b294232fb215604c07a456b5285a0402c26e1d10",
+   "edits": [
+    [
+     923,
+     925,
+     "<"
+    ],
+    [
+     939,
+     940,
+     ">("
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestCreateActorRequest.cs",
+   "sha256_original": "f3025f00d6bdef288d8a82933bbd204606ffe2d35cdd37ee6badacf1e2da2fad",
+   "sha256_result": "3ebd487af4d7feaf117ff476dd6cad179570c58b76f7de328e2ca7e08801ec3a",
+   "edits": [
+    [
+     898,
+     925,
+     ""
+    ],
+    [
+     940,
+     947,
+     ""
+    ],
+    [
+     1070,
+     1071,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestDeleteActorRequest.cs",
+   "sha256_original": "52f9307afd7efe99875c188333a92dd6b1ff0fd382a2dcdfcc49f3bf592dc86f",
+   "sha256_result": "a869c97c6ff8a9841a0f34142f36dcbde84343edc694cadb5143d446e67272e7",
+   "edits": [
+    [
+     299,
+     326,
+     ""
+    ],
+    [
+     341,
+     348,
+     ""
+    ],
+    [
+     424,
+     425,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestFriends.cs",
+   "sha256_original": "096867cce33ccd87bc07c27d6b7edfbad3ba17fa86fb18d232cdfe5711ce2230",
+   "sha256_result": "d0d04207f4122d81599dd2c564fb49301de28eaab395928b102c99280e423e0d",
+   "edits": [
+    [
+     2574,
+     2601,
+     ""
+    ],
+    [
+     2616,
+     2623,
+     ""
+    ],
+    [
+     2719,
+     2735,
+     " { } // port: "
+    ],
+    [
+     2745,
+     2750,
+     " stub\n\n\t"
+    ],
+    [
+     2765,
+     2772,
+     ""
+    ],
+    [
+     2803,
+     2819,
+     " { } // port: "
+    ],
+    [
+     2829,
+     2834,
+     " stub\n\n\t"
+    ],
+    [
+     2849,
+     2856,
+     ""
+    ],
+    [
+     2976,
+     2992,
+     " { } // port: "
+    ],
+    [
+     3002,
+     3007,
+     " stub\n\n\t"
+    ],
+    [
+     3022,
+     3029,
+     ""
+    ],
+    [
+     3154,
+     3170,
+     " { } // port: "
+    ],
+    [
+     3180,
+     3185,
+     " stub\n\n\t"
+    ],
+    [
+     3200,
+     3207,
+     ""
+    ],
+    [
+     3274,
+     3290,
+     " { } // port: "
+    ],
+    [
+     3300,
+     3305,
+     " stub\n\n\t"
+    ],
+    [
+     3320,
+     3327,
+     ""
+    ],
+    [
+     3450,
+     3466,
+     " { } // port: "
+    ],
+    [
+     3476,
+     3481,
+     " stub\n\n\t"
+    ],
+    [
+     3496,
+     3503,
+     ""
+    ],
+    [
+     3953,
+     3954,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestIdentity.cs",
+   "sha256_original": "623571d09d8e818c25e6b666bc8b16925919ff2f2d3907f29883fd819b1abf54",
+   "sha256_result": "dc29da8b0fcb3a4b7bfd8d1667bc666de823fed7a03c788a7f523c9977c1a70e",
+   "edits": [
+    [
+     2801,
+     2828,
+     ""
+    ],
+    [
+     2843,
+     2850,
+     ""
+    ],
+    [
+     2913,
+     2929,
+     " { } // port: "
+    ],
+    [
+     2939,
+     2944,
+     " stub\n\n\t"
+    ],
+    [
+     2959,
+     2966,
+     ""
+    ],
+    [
+     3018,
+     3034,
+     " { } // port: "
+    ],
+    [
+     3044,
+     3049,
+     " stub\n\n\t"
+    ],
+    [
+     3064,
+     3071,
+     ""
+    ],
+    [
+     3102,
+     3118,
+     " { } // port: "
+    ],
+    [
+     3128,
+     3133,
+     " stub\n\n\t"
+    ],
+    [
+     3148,
+     3155,
+     ""
+    ],
+    [
+     3228,
+     3244,
+     " { } // port: "
+    ],
+    [
+     3254,
+     3259,
+     " stub\n\n\t"
+    ],
+    [
+     3274,
+     3281,
+     ""
+    ],
+    [
+     3323,
+     3339,
+     " { } // port: "
+    ],
+    [
+     3349,
+     3354,
+     " stub\n\n\t"
+    ],
+    [
+     3369,
+     3376,
+     ""
+    ],
+    [
+     3437,
+     3437,
+     " { return default(bool)"
+    ],
+    [
+     3438,
+     3453,
+     " } // port: "
+    ],
+    [
+     3463,
+     3468,
+     " stub\n\n\t"
+    ],
+    [
+     3483,
+     3490,
+     ""
+    ],
+    [
+     3519,
+     3535,
+     " { } // port: "
+    ],
+    [
+     3545,
+     3550,
+     " stub\n\n\t"
+    ],
+    [
+     3565,
+     3572,
+     ""
+    ],
+    [
+     3611,
+     3611,
+     " { return default(UserType)"
+    ],
+    [
+     3612,
+     3627,
+     " } // port: "
+    ],
+    [
+     3637,
+     3642,
+     " stub\n\n\t"
+    ],
+    [
+     3657,
+     3664,
+     ""
+    ],
+    [
+     3733,
+     3749,
+     " { } // port: "
+    ],
+    [
+     3759,
+     3764,
+     " stub\n\n\t"
+    ],
+    [
+     3779,
+     3786,
+     ""
+    ],
+    [
+     3867,
+     3883,
+     " { } // port: "
+    ],
+    [
+     3893,
+     3898,
+     " stub\n\n\t"
+    ],
+    [
+     3913,
+     3920,
+     ""
+    ],
+    [
+     3995,
+     4011,
+     " { } // port: "
+    ],
+    [
+     4021,
+     4026,
+     " stub\n\n\t"
+    ],
+    [
+     4041,
+     4048,
+     ""
+    ],
+    [
+     4107,
+     4123,
+     " { } // port: "
+    ],
+    [
+     4133,
+     4138,
+     " stub\n\n\t"
+    ],
+    [
+     4153,
+     4160,
+     ""
+    ],
+    [
+     4269,
+     4285,
+     " { } // port: "
+    ],
+    [
+     4295,
+     4300,
+     " stub\n\n\t"
+    ],
+    [
+     4315,
+     4322,
+     ""
+    ],
+    [
+     4386,
+     4386,
+     " { return default(string)"
+    ],
+    [
+     4387,
+     4402,
+     " } // port: "
+    ],
+    [
+     4412,
+     4417,
+     " stub\n\n\t"
+    ],
+    [
+     4432,
+     4439,
+     ""
+    ],
+    [
+     4520,
+     4536,
+     " { } // port: "
+    ],
+    [
+     4546,
+     4551,
+     " stub\n\n\t"
+    ],
+    [
+     4566,
+     4573,
+     ""
+    ],
+    [
+     5140,
+     5141,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestInitialization.cs",
+   "sha256_original": "50575600395f6fd468f0e2bfff40ad5343752e5eaa7b6bb54f8607f237754b68",
+   "sha256_result": "5b09e1c389862c14a699e5a510ddc698bbc97b5fddcc11860a0cb3f4785f4f77",
+   "edits": [
+    [
+     1517,
+     1519,
+     "<"
+    ],
+    [
+     1533,
+     1534,
+     ">("
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestMailbox.cs",
+   "sha256_original": "7f35f87d114d97230cad49c5f4255dfaf7a98166e4a63ee9f7db7c931e0e6967",
+   "sha256_result": "0f37028a8a546fd07d97af3973aeb3a7b6bc281752dc79add5480b5dd7a27b92",
+   "edits": [
+    [
+     1448,
+     1475,
+     ""
+    ],
+    [
+     1490,
+     1497,
+     ""
+    ],
+    [
+     1531,
+     1547,
+     " { } // port: "
+    ],
+    [
+     1557,
+     1562,
+     " stub\n\n\t"
+    ],
+    [
+     1577,
+     1584,
+     ""
+    ],
+    [
+     1612,
+     1612,
+     " { return default(int)"
+    ],
+    [
+     1613,
+     1628,
+     " } // port: "
+    ],
+    [
+     1638,
+     1643,
+     " stub\n\n\t"
+    ],
+    [
+     1658,
+     1665,
+     ""
+    ],
+    [
+     1771,
+     1787,
+     " { } // port: "
+    ],
+    [
+     1797,
+     1802,
+     " stub\n\n\t"
+    ],
+    [
+     1817,
+     1824,
+     ""
+    ],
+    [
+     1861,
+     1861,
+     " { return default(string)"
+    ],
+    [
+     1862,
+     1877,
+     " } // port: "
+    ],
+    [
+     1887,
+     1892,
+     " stub\n\n\t"
+    ],
+    [
+     1907,
+     1914,
+     ""
+    ],
+    [
+     2014,
+     2030,
+     " { } // port: "
+    ],
+    [
+     2040,
+     2045,
+     " stub\n\n\t"
+    ],
+    [
+     2060,
+     2067,
+     ""
+    ],
+    [
+     2095,
+     2111,
+     " { } // port: "
+    ],
+    [
+     2121,
+     2126,
+     " stub\n\n\t"
+    ],
+    [
+     2141,
+     2148,
+     ""
+    ],
+    [
+     2187,
+     2203,
+     " { } // port: "
+    ],
+    [
+     2213,
+     2218,
+     " stub\n\n\t"
+    ],
+    [
+     2233,
+     2240,
+     ""
+    ],
+    [
+     2278,
+     2294,
+     " { } // port: "
+    ],
+    [
+     2304,
+     2309,
+     " stub\n\n\t"
+    ],
+    [
+     2324,
+     2331,
+     ""
+    ],
+    [
+     2630,
+     2646,
+     " { } // port: "
+    ],
+    [
+     2656,
+     2661,
+     " stub\n\n\t"
+    ],
+    [
+     2676,
+     2683,
+     ""
+    ],
+    [
+     2714,
+     2715,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestManager.cs",
+   "sha256_original": "d3787564553fb41c314b8e85371e7b77b86b5848165fd60ee26ade74514ec59d",
+   "sha256_result": "41bee945aa29858e472945795f213b718f3b16a15ae9aa06470907c602d75e3a",
+   "edits": [
+    [
+     3791,
+     3818,
+     ""
+    ],
+    [
+     3833,
+     3840,
+     ""
+    ],
+    [
+     3989,
+     4005,
+     " { } // port: "
+    ],
+    [
+     4015,
+     4020,
+     " stub\n\n\t"
+    ],
+    [
+     4035,
+     4042,
+     ""
+    ],
+    [
+     4068,
+     4084,
+     " { } // port: "
+    ],
+    [
+     4094,
+     4099,
+     " stub\n\n\t"
+    ],
+    [
+     4114,
+     4121,
+     ""
+    ],
+    [
+     4158,
+     4174,
+     " { } // port: "
+    ],
+    [
+     4184,
+     4189,
+     " stub\n\n\t"
+    ],
+    [
+     4204,
+     4211,
+     ""
+    ],
+    [
+     4257,
+     4258,
+     " { } // port: SkynestSDK stub"
+    ],
+    [
+     5880,
+     5882,
+     "<"
+    ],
+    [
+     5911,
+     5912,
+     ">("
+    ],
+    [
+     6175,
+     6175,
+     "System.Type.GetType("
+    ],
+    [
+     6187,
+     6187,
+     ")"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestNotificationService.cs",
+   "sha256_original": "4a9fdce1b364af7bf9bd61cbb37a38accd68b424d1a3813168668e522a24fb04",
+   "sha256_result": "9fd8051995044978bd732577bba102050f6ea21cd8f8cfeb69bc9b74576eb2bb",
+   "edits": [
+    [
+     447,
+     474,
+     ""
+    ],
+    [
+     489,
+     496,
+     ""
+    ],
+    [
+     539,
+     555,
+     " { } // port: "
+    ],
+    [
+     565,
+     570,
+     " stub\n\n\t"
+    ],
+    [
+     585,
+     592,
+     ""
+    ],
+    [
+     656,
+     672,
+     " { } // port: "
+    ],
+    [
+     682,
+     687,
+     " stub\n\n\t"
+    ],
+    [
+     702,
+     709,
+     ""
+    ],
+    [
+     759,
+     775,
+     " { } // port: "
+    ],
+    [
+     785,
+     790,
+     " stub\n\n\t"
+    ],
+    [
+     805,
+     812,
+     ""
+    ],
+    [
+     864,
+     880,
+     " { } // port: "
+    ],
+    [
+     890,
+     895,
+     " stub\n\n\t"
+    ],
+    [
+     910,
+     917,
+     ""
+    ],
+    [
+     1119,
+     1120,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestPayment.cs",
+   "sha256_original": "2ecc19a2cf05a2c2a39cf672134d652bc83b88149cccddbba7416c4ab5a89bbd",
+   "sha256_result": "e4cdcf58ee2b92989c3c2b831cc34f845dbdeffab48a9424e2a97ec2d8cef814",
+   "edits": [
+    [
+     4763,
+     4790,
+     ""
+    ],
+    [
+     4805,
+     4812,
+     ""
+    ],
+    [
+     4997,
+     4997,
+     " { return default(bool)"
+    ],
+    [
+     4998,
+     5013,
+     " } // port: "
+    ],
+    [
+     5023,
+     5028,
+     " stub\n\n\t"
+    ],
+    [
+     5043,
+     5050,
+     ""
+    ],
+    [
+     5261,
+     5261,
+     " { return default(bool)"
+    ],
+    [
+     5262,
+     5277,
+     " } // port: "
+    ],
+    [
+     5287,
+     5292,
+     " stub\n\n\t"
+    ],
+    [
+     5307,
+     5314,
+     ""
+    ],
+    [
+     5345,
+     5361,
+     " { } // port: "
+    ],
+    [
+     5371,
+     5376,
+     " stub\n\n\t"
+    ],
+    [
+     5391,
+     5398,
+     ""
+    ],
+    [
+     5542,
+     5542,
+     " { return default(bool)"
+    ],
+    [
+     5543,
+     5558,
+     " } // port: "
+    ],
+    [
+     5568,
+     5573,
+     " stub\n\n\t"
+    ],
+    [
+     5588,
+     5595,
+     ""
+    ],
+    [
+     5696,
+     5696,
+     " { return default(bool)"
+    ],
+    [
+     5697,
+     5712,
+     " } // port: "
+    ],
+    [
+     5722,
+     5727,
+     " stub\n\n\t"
+    ],
+    [
+     5742,
+     5749,
+     ""
+    ],
+    [
+     5825,
+     5841,
+     " { } // port: "
+    ],
+    [
+     5851,
+     5856,
+     " stub\n\n\t"
+    ],
+    [
+     5871,
+     5878,
+     ""
+    ],
+    [
+     5944,
+     5960,
+     " { } // port: "
+    ],
+    [
+     5970,
+     5975,
+     " stub\n\n\t"
+    ],
+    [
+     5990,
+     5997,
+     ""
+    ],
+    [
+     6033,
+     6033,
+     " { return default(bool)"
+    ],
+    [
+     6034,
+     6049,
+     " } // port: "
+    ],
+    [
+     6059,
+     6064,
+     " stub\n\n\t"
+    ],
+    [
+     6079,
+     6086,
+     ""
+    ],
+    [
+     6120,
+     6120,
+     " { return default(bool)"
+    ],
+    [
+     6121,
+     6136,
+     " } // port: "
+    ],
+    [
+     6146,
+     6151,
+     " stub\n\n\t"
+    ],
+    [
+     6166,
+     6173,
+     ""
+    ],
+    [
+     6211,
+     6211,
+     " { return default(bool)"
+    ],
+    [
+     6212,
+     6227,
+     " } // port: "
+    ],
+    [
+     6237,
+     6242,
+     " stub\n\n\t"
+    ],
+    [
+     6257,
+     6264,
+     ""
+    ],
+    [
+     6303,
+     6303,
+     " { return default(int)"
+    ],
+    [
+     6304,
+     6319,
+     " } // port: "
+    ],
+    [
+     6329,
+     6334,
+     " stub\n\n\t"
+    ],
+    [
+     6349,
+     6356,
+     ""
+    ],
+    [
+     6437,
+     6437,
+     " { return default(int)"
+    ],
+    [
+     6438,
+     6453,
+     " } // port: "
+    ],
+    [
+     6463,
+     6468,
+     " stub\n\n\t"
+    ],
+    [
+     6483,
+     6490,
+     ""
+    ],
+    [
+     6557,
+     6557,
+     " { return default(int)"
+    ],
+    [
+     6558,
+     6573,
+     " } // port: "
+    ],
+    [
+     6583,
+     6588,
+     " stub\n\n\t"
+    ],
+    [
+     6603,
+     6610,
+     ""
+    ],
+    [
+     6769,
+     6769,
+     " { return default(bool)"
+    ],
+    [
+     6770,
+     6785,
+     " } // port: "
+    ],
+    [
+     6795,
+     6800,
+     " stub\n\n\t"
+    ],
+    [
+     6815,
+     6822,
+     ""
+    ],
+    [
+     6951,
+     6951,
+     " { return default(bool)"
+    ],
+    [
+     6952,
+     6967,
+     " } // port: "
+    ],
+    [
+     6977,
+     6982,
+     " stub\n\n\t"
+    ],
+    [
+     6997,
+     7004,
+     ""
+    ],
+    [
+     7118,
+     7118,
+     " { return default(bool)"
+    ],
+    [
+     7119,
+     7134,
+     " } // port: "
+    ],
+    [
+     7144,
+     7149,
+     " stub\n\n\t"
+    ],
+    [
+     7164,
+     7171,
+     ""
+    ],
+    [
+     7279,
+     7279,
+     " { return default(bool)"
+    ],
+    [
+     7280,
+     7295,
+     " } // port: "
+    ],
+    [
+     7305,
+     7310,
+     " stub\n\n\t"
+    ],
+    [
+     7325,
+     7332,
+     ""
+    ],
+    [
+     7371,
+     7371,
+     " { return default(float)"
+    ],
+    [
+     7372,
+     7387,
+     " } // port: "
+    ],
+    [
+     7397,
+     7402,
+     " stub\n\n\t"
+    ],
+    [
+     7417,
+     7424,
+     ""
+    ],
+    [
+     7571,
+     7571,
+     " { return default(bool)"
+    ],
+    [
+     7572,
+     7587,
+     " } // port: "
+    ],
+    [
+     7597,
+     7602,
+     " stub\n\n\t"
+    ],
+    [
+     7617,
+     7624,
+     ""
+    ],
+    [
+     7742,
+     7742,
+     " { return default(bool)"
+    ],
+    [
+     7743,
+     7743,
+     " } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestUser.cs",
+   "sha256_original": "207daa8271ae187794a92f0f4f85f48ff5031420db92bfc7f837318ca3a7577b",
+   "sha256_result": "9d8d192621a3c26798510c2eb1139afdb01db2a635b05635947ded84aecb8f3d",
+   "edits": [
+    [
+     1693,
+     1720,
+     ""
+    ],
+    [
+     1735,
+     1742,
+     ""
+    ],
+    [
+     1838,
+     1839,
+     " { } // port: SkynestSDK stub"
+    ],
+    [
+     1841,
+     1868,
+     ""
+    ],
+    [
+     1883,
+     1890,
+     ""
+    ],
+    [
+     2018,
+     2019,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SkynestUtils.cs",
+   "sha256_original": "4f519e0b71efd2fdb85250663ba4c7132819034316a2833f5343f48819b84cca",
+   "sha256_result": "eb18884ee1fe1234692e93a25867a7461a958f62b24576dd079b6cebda5a1c91",
+   "edits": [
+    [
+     86,
+     113,
+     ""
+    ],
+    [
+     128,
+     135,
+     ""
+    ],
+    [
+     204,
+     205,
+     " { } // port: SkynestSDK stub"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SlowMotionOverlay.cs",
+   "sha256_original": "cc8b1b9f07ea8dc522dd960184620a2a35c2291048238dab5c6a7f0911b74e73",
+   "sha256_result": "db71660904bac53594445383f083ef3523329b2dbdf1aed25003acd7b6fe09a5",
+   "edits": [
+    [
+     362,
+     363,
+     "GetComponent<R"
+    ],
+    [
+     370,
+     370,
+     ">()"
+    ],
+    [
+     663,
+     664,
+     "GetComponent<R"
+    ],
+    [
+     671,
+     671,
+     ">()"
+    ],
+    [
+     814,
+     815,
+     "GetComponent<R"
+    ],
+    [
+     822,
+     822,
+     ">()"
+    ],
+    [
+     890,
+     891,
+     "GetComponent<A"
+    ],
+    [
+     895,
+     895,
+     "Source>()"
+    ],
+    [
+     1114,
+     1115,
+     "GetComponent<A"
+    ],
+    [
+     1119,
+     1119,
+     "Source>()"
+    ],
+    [
+     1374,
+     1375,
+     "GetComponent<A"
+    ],
+    [
+     1379,
+     1379,
+     "Source>()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/SlowMotionPowerUp.cs",
+   "sha256_original": "9faa611ad8d68bfcd4432d8c057d5b0dabbd0bbb5520e50e6c4839fe119d4a6b",
+   "sha256_result": "7d35faf4306d89208e2203bf4fd58868d0c222d6d0822b3f1261156ccf0931a6",
+   "edits": [
+    [
+     515,
+     520,
+     ""
+    ],
+    [
+     843,
+     848,
+     ""
+    ],
+    [
+     2501,
+     2506,
+     ""
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/StageManager.cs",
+   "sha256_original": "78b7562cd559b7142c1d72481e28f08cf535632a3eba96bf968459690a49277c",
+   "sha256_result": "54b43b27afbafa5e1125b6272bd826236696bbf7d159bbb79c845fb04d1edd94",
+   "edits": [
+    [
+     2538,
+     2543,
+     ""
+    ],
+    [
+     2552,
+     2553,
+     "GetComponent<R"
+    ],
+    [
+     2560,
+     2560,
+     ">()"
+    ],
+    [
+     2668,
+     2673,
+     ""
+    ],
+    [
+     2682,
+     2683,
+     "GetComponent<R"
+    ],
+    [
+     2690,
+     2690,
+     ">()"
+    ],
+    [
+     2811,
+     2816,
+     ""
+    ],
+    [
+     2825,
+     2826,
+     "GetComponent<R"
+    ],
+    [
+     2833,
+     2833,
+     ">()"
+    ],
+    [
+     2954,
+     2959,
+     ""
+    ],
+    [
+     2968,
+     2969,
+     "GetComponent<R"
+    ],
+    [
+     2976,
+     2976,
+     ">()"
+    ],
+    [
+     3280,
+     3285,
+     ""
+    ],
+    [
+     3294,
+     3295,
+     "GetComponent<R"
+    ],
+    [
+     3302,
+     3302,
+     ">()"
+    ],
+    [
+     3410,
+     3415,
+     ""
+    ],
+    [
+     3424,
+     3425,
+     "GetComponent<R"
+    ],
+    [
+     3432,
+     3432,
+     ">()"
+    ],
+    [
+     3553,
+     3558,
+     ""
+    ],
+    [
+     3567,
+     3568,
+     "GetComponent<R"
+    ],
+    [
+     3575,
+     3575,
+     ">()"
+    ],
+    [
+     3696,
+     3701,
+     ""
+    ],
+    [
+     3710,
+     3711,
+     "GetComponent<R"
+    ],
+    [
+     3718,
+     3718,
+     ">()"
+    ],
+    [
+     4043,
+     4048,
+     ""
+    ],
+    [
+     4057,
+     4058,
+     "GetComponent<R"
+    ],
+    [
+     4065,
+     4065,
+     ">()"
+    ],
+    [
+     4173,
+     4178,
+     ""
+    ],
+    [
+     4187,
+     4188,
+     "GetComponent<R"
+    ],
+    [
+     4195,
+     4195,
+     ">()"
+    ],
+    [
+     4316,
+     4321,
+     ""
+    ],
+    [
+     4330,
+     4331,
+     "GetComponent<R"
+    ],
+    [
+     4338,
+     4338,
+     ">()"
+    ],
+    [
+     4459,
+     4464,
+     ""
+    ],
+    [
+     4473,
+     4474,
+     "GetComponent<R"
+    ],
+    [
+     4481,
+     4481,
+     ">()"
+    ],
+    [
+     4807,
+     4812,
+     ""
+    ],
+    [
+     4821,
+     4822,
+     "GetComponent<R"
+    ],
+    [
+     4829,
+     4829,
+     ">()"
+    ],
+    [
+     4937,
+     4942,
+     ""
+    ],
+    [
+     4951,
+     4952,
+     "GetComponent<R"
+    ],
+    [
+     4959,
+     4959,
+     ">()"
+    ],
+    [
+     5080,
+     5085,
+     ""
+    ],
+    [
+     5094,
+     5095,
+     "GetComponent<R"
+    ],
+    [
+     5102,
+     5102,
+     ">()"
+    ],
+    [
+     5223,
+     5228,
+     ""
+    ],
+    [
+     5237,
+     5238,
+     "GetComponent<R"
+    ],
+    [
+     5245,
+     5245,
+     ">()"
+    ],
+    [
+     5571,
+     5576,
+     ""
+    ],
+    [
+     5585,
+     5586,
+     "GetComponent<R"
+    ],
+    [
+     5593,
+     5593,
+     ">()"
+    ],
+    [
+     5701,
+     5706,
+     ""
+    ],
+    [
+     5715,
+     5716,
+     "GetComponent<R"
+    ],
+    [
+     5723,
+     5723,
+     ">()"
+    ],
+    [
+     5831,
+     5836,
+     ""
+    ],
+    [
+     5845,
+     5846,
+     "GetComponent<R"
+    ],
+    [
+     5853,
+     5853,
+     ">()"
+    ],
+    [
+     5974,
+     5979,
+     ""
+    ],
+    [
+     5988,
+     5989,
+     "GetComponent<R"
+    ],
+    [
+     5996,
+     5996,
+     ">()"
+    ],
+    [
+     6321,
+     6326,
+     ""
+    ],
+    [
+     6335,
+     6336,
+     "GetComponent<R"
+    ],
+    [
+     6343,
+     6343,
+     ">()"
+    ],
+    [
+     6451,
+     6456,
+     ""
+    ],
+    [
+     6465,
+     6466,
+     "GetComponent<R"
+    ],
+    [
+     6473,
+     6473,
+     ">()"
+    ],
+    [
+     6594,
+     6599,
+     ""
+    ],
+    [
+     6608,
+     6609,
+     "GetComponent<R"
+    ],
+    [
+     6616,
+     6616,
+     ">()"
+    ],
+    [
+     6737,
+     6742,
+     ""
+    ],
+    [
+     6751,
+     6752,
+     "GetComponent<R"
+    ],
+    [
+     6759,
+     6759,
+     ">()"
+    ],
+    [
+     7110,
+     7115,
+     ""
+    ],
+    [
+     7124,
+     7125,
+     "GetComponent<R"
+    ],
+    [
+     7132,
+     7132,
+     ">()"
+    ],
+    [
+     7240,
+     7245,
+     ""
+    ],
+    [
+     7254,
+     7255,
+     "GetComponent<R"
+    ],
+    [
+     7262,
+     7262,
+     ">()"
+    ],
+    [
+     7370,
+     7375,
+     ""
+    ],
+    [
+     7384,
+     7385,
+     "GetComponent<R"
+    ],
+    [
+     7392,
+     7392,
+     ">()"
+    ],
+    [
+     7513,
+     7518,
+     ""
+    ],
+    [
+     7527,
+     7528,
+     "GetComponent<R"
+    ],
+    [
+     7535,
+     7535,
+     ">()"
+    ],
+    [
+     8522,
+     8523,
+     "GetComponent<R"
+    ],
+    [
+     8530,
+     8530,
+     ">()"
+    ],
+    [
+     14669,
+     14674,
+     "2; // port (re-RETRY 0004): ev"
+    ],
+    [
+     14676,
+     14680,
+     "y "
+    ],
+    [
+     14681,
+     14705,
+     ""
+    ],
+    [
+     14709,
+     14709,
+     " Hangar.State."
+    ],
+    [
+     14715,
+     14726,
+     ""
+    ],
+    [
+     14727,
+     14734,
+     "d"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/Statistics.cs",
+   "sha256_original": "8e6a49fc08bf35e5b2dcba5518bd0ef7a803b78f7f10eb5f0c8b35427ccac1a6",
+   "sha256_result": "060e5be7f5e2e859fde291e983b9d4b08c43c6ced076219b575e5a69cbdb642f",
+   "edits": [
+    [
+     14610,
+     14616,
+     "// po"
+    ],
+    [
+     14617,
+     14618,
+     "t ("
+    ],
+    [
+     14620,
+     14624,
+     "-RETRY 0007): chall"
+    ],
+    [
+     14625,
+     14627,
+     ""
+    ],
+    [
+     14628,
+     14631,
+     "ge re"
+    ],
+    [
+     14634,
+     14634,
+     "es are "
+    ],
+    [
+     14635,
+     14662,
+     ""
+    ],
+    [
+     14663,
+     14683,
+     "v"
+    ],
+    [
+     14685,
+     14687,
+     " us"
+    ],
+    [
+     14688,
+     14725,
+     "d"
+    ],
+    [
+     14726,
+     14739,
+     ""
+    ],
+    [
+     14740,
+     14755,
+     "p"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/TestingFlyController.cs",
+   "sha256_original": "0dd51b369a8e532bb74cd726c5daca640e9c6710c7ece1825c5be5d5a6c851bf",
+   "sha256_result": "44a876e9606ee609f1609ed9aff8d946d40b7a9c9940399b508f32ac379eb126",
+   "edits": [
+    [
+     1986,
+     1987,
+     "GetComponent<R"
+    ],
+    [
+     1997,
+     1997,
+     ">()"
+    ],
+    [
+     2434,
+     2435,
+     "GetComponent<R"
+    ],
+    [
+     2445,
+     2445,
+     ">()"
+    ],
+    [
+     2669,
+     2670,
+     "GetComponent<A"
+    ],
+    [
+     2674,
+     2674,
+     "Source>()"
+    ],
+    [
+     2885,
+     2886,
+     "GetComponent<R"
+    ],
+    [
+     2896,
+     2896,
+     ">()"
+    ],
+    [
+     3112,
+     3113,
+     "GetComponent<R"
+    ],
+    [
+     3123,
+     3123,
+     ">()"
+    ],
+    [
+     3452,
+     3453,
+     "GetComponent<R"
+    ],
+    [
+     3463,
+     3463,
+     ">()"
+    ],
+    [
+     3498,
+     3499,
+     "GetComponent<R"
+    ],
+    [
+     3509,
+     3509,
+     ">()"
+    ],
+    [
+     3530,
+     3531,
+     "GetComponent<R"
+    ],
+    [
+     3541,
+     3541,
+     ">()"
+    ],
+    [
+     3594,
+     3595,
+     "GetComponent<R"
+    ],
+    [
+     3605,
+     3605,
+     ">()"
+    ],
+    [
+     3619,
+     3620,
+     "GetComponent<R"
+    ],
+    [
+     3630,
+     3630,
+     ">()"
+    ],
+    [
+     3679,
+     3680,
+     "GetComponent<A"
+    ],
+    [
+     3684,
+     3684,
+     "Source>()"
+    ],
+    [
+     3712,
+     3713,
+     "GetComponent<A"
+    ],
+    [
+     3717,
+     3717,
+     "Source>()"
+    ],
+    [
+     3762,
+     3763,
+     "GetComponent<R"
+    ],
+    [
+     3773,
+     3773,
+     ">()"
+    ],
+    [
+     3823,
+     3824,
+     "GetComponent<R"
+    ],
+    [
+     3834,
+     3834,
+     ">()"
+    ],
+    [
+     4298,
+     4299,
+     "GetComponent<R"
+    ],
+    [
+     4309,
+     4309,
+     ">()"
+    ],
+    [
+     4707,
+     4708,
+     "GetComponent<R"
+    ],
+    [
+     4718,
+     4718,
+     ">()"
+    ],
+    [
+     5101,
+     5102,
+     "GetComponent<R"
+    ],
+    [
+     5112,
+     5112,
+     ">()"
+    ],
+    [
+     5140,
+     5141,
+     "GetComponent<R"
+    ],
+    [
+     5151,
+     5151,
+     ">()"
+    ],
+    [
+     10028,
+     10029,
+     "GetComponent<R"
+    ],
+    [
+     10039,
+     10039,
+     ">()"
+    ],
+    [
+     10072,
+     10073,
+     "GetComponent<R"
+    ],
+    [
+     10083,
+     10083,
+     ">()"
+    ],
+    [
+     10177,
+     10178,
+     "GetComponent<A"
+    ],
+    [
+     10182,
+     10182,
+     "Source>()"
+    ],
+    [
+     10729,
+     10730,
+     "GetComponent<R"
+    ],
+    [
+     10740,
+     10740,
+     ">()"
+    ],
+    [
+     10954,
+     10955,
+     "GetComponent<R"
+    ],
+    [
+     10965,
+     10965,
+     ">()"
+    ],
+    [
+     10986,
+     10987,
+     "GetComponent<R"
+    ],
+    [
+     10997,
+     10997,
+     ">()"
+    ],
+    [
+     11200,
+     11201,
+     "GetComponent<R"
+    ],
+    [
+     11211,
+     11211,
+     ">()"
+    ],
+    [
+     11800,
+     11805,
+     ""
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/TextMeshLocale.cs",
+   "sha256_original": "70aa0c723b235e5dd70d442d25db53f041f916c5bcecc51fa4f527c68e8f9e97",
+   "sha256_result": "f03906df6d25eecaa90df532b3bcfc375d19980e589bda0dd14c99f9e7a10dd9",
+   "edits": [
+    [
+     1360,
+     1361,
+     "GetComponent<R"
+    ],
+    [
+     1368,
+     1368,
+     ">()"
+    ],
+    [
+     1434,
+     1435,
+     "GetComponent<R"
+    ],
+    [
+     1442,
+     1442,
+     ">()"
+    ],
+    [
+     1487,
+     1488,
+     "GetComponent<R"
+    ],
+    [
+     1495,
+     1495,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/TutorialArrowFade.cs",
+   "sha256_original": "56b4de988a4aadbf720c69f180e6097b1bfdd7ca4f2b9677c3c09581037293e0",
+   "sha256_result": "986b31f4d95a14b8cc547c14db630ea3f0f66f476eaaedfdeb3964de05c11c83",
+   "edits": [
+    [
+     200,
+     201,
+     "GetComponent<R"
+    ],
+    [
+     208,
+     208,
+     ">()"
+    ],
+    [
+     321,
+     322,
+     "GetComponent<R"
+    ],
+    [
+     329,
+     329,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/UIController.cs",
+   "sha256_original": "99dbeaf5c05b61d7d89cd6a5e7d4c916310406768a167221244a59df1a8d3cc4",
+   "sha256_result": "a32b7dc6e2c39df03999a346eea49d5bfb6d798bbfc8598e2c7b2edcdf244b1b",
+   "edits": [
+    [
+     3879,
+     3880,
+     "GetComponent<A"
+    ],
+    [
+     3884,
+     3884,
+     "Source>()"
+    ],
+    [
+     3929,
+     3930,
+     "GetComponent<A"
+    ],
+    [
+     3934,
+     3934,
+     "Source>()"
+    ],
+    [
+     15708,
+     15709,
+     "GetComponent<A"
+    ],
+    [
+     15713,
+     15713,
+     "Source>()"
+    ],
+    [
+     15762,
+     15763,
+     "GetComponent<A"
+    ],
+    [
+     15767,
+     15767,
+     "Source>()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/UIPowerUpLevel.cs",
+   "sha256_original": "8487e24bfd72f082583d9a4bb29ec4b6216ed16a5b1913bc16cf16450ddcc6a5",
+   "sha256_result": "df63193ca8352cc4a7f607f6c86f1a817997027600d0964f2d9f94f08d2b1dea",
+   "edits": [
+    [
+     371,
+     372,
+     "GetComponent<R"
+    ],
+    [
+     379,
+     379,
+     ">()"
+    ],
+    [
+     480,
+     481,
+     "GetComponent<C"
+    ],
+    [
+     488,
+     488,
+     ">()"
+    ],
+    [
+     582,
+     583,
+     "GetComponent<C"
+    ],
+    [
+     590,
+     590,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/UVScroller.cs",
+   "sha256_original": "62a4bf0af4781823fe1e9e79d5568269c750714c88eac9d5ac1dea053c0e3d03",
+   "sha256_result": "a33fc3528d703f02db286aa9e9edece1a0a5945fca93d7afcc94d6ba89a0e3dd",
+   "edits": [
+    [
+     381,
+     382,
+     "GetComponent<R"
+    ],
+    [
+     389,
+     389,
+     ">()"
+    ],
+    [
+     582,
+     583,
+     "GetComponent<R"
+    ],
+    [
+     590,
+     590,
+     ">()"
+    ],
+    [
+     814,
+     815,
+     "GetComponent<R"
+    ],
+    [
+     822,
+     822,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/UVScrollerLED.cs",
+   "sha256_original": "608a3571b750be628099b9b8d501795e017c7a3c920cebc80c56d41779991f37",
+   "sha256_result": "ce3fe40ae51ad41cd626b83e6f48469fbf56aae3c6c9c40b19353112cae7400e",
+   "edits": [
+    [
+     428,
+     429,
+     "GetComponent<R"
+    ],
+    [
+     436,
+     436,
+     ">()"
+    ],
+    [
+     497,
+     498,
+     "GetComponent<R"
+    ],
+    [
+     505,
+     505,
+     ">()"
+    ],
+    [
+     592,
+     593,
+     "GetComponent<R"
+    ],
+    [
+     600,
+     600,
+     ">()"
+    ],
+    [
+     1080,
+     1081,
+     "GetComponent<R"
+    ],
+    [
+     1088,
+     1088,
+     ">()"
+    ],
+    [
+     1161,
+     1162,
+     "GetComponent<R"
+    ],
+    [
+     1169,
+     1169,
+     ">()"
+    ],
+    [
+     1275,
+     1276,
+     "GetComponent<R"
+    ],
+    [
+     1283,
+     1283,
+     ">()"
+    ],
+    [
+     1365,
+     1366,
+     "GetComponent<R"
+    ],
+    [
+     1373,
+     1373,
+     ">()"
+    ],
+    [
+     1530,
+     1531,
+     "GetComponent<R"
+    ],
+    [
+     1538,
+     1538,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/UVScrollerLEDLightEffect.cs",
+   "sha256_original": "09d6e79b74c973613080d84b9a23616fa8d24a03e3d8ef962a336adae0f47cf8",
+   "sha256_result": "9a489b3398b8b751d43362c0673b51ac08f51ffc809aa33fc90bb41a3325196d",
+   "edits": [
+    [
+     203,
+     204,
+     "GetComponent<R"
+    ],
+    [
+     211,
+     211,
+     ">()"
+    ],
+    [
+     272,
+     273,
+     "GetComponent<R"
+    ],
+    [
+     280,
+     280,
+     ">()"
+    ],
+    [
+     377,
+     378,
+     "GetComponent<R"
+    ],
+    [
+     385,
+     385,
+     ">()"
+    ],
+    [
+     491,
+     492,
+     "GetComponent<R"
+    ],
+    [
+     499,
+     499,
+     ">()"
+    ],
+    [
+     581,
+     582,
+     "GetComponent<R"
+    ],
+    [
+     589,
+     589,
+     ">()"
+    ],
+    [
+     746,
+     747,
+     "GetComponent<R"
+    ],
+    [
+     754,
+     754,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/UVScrollerWorldMapEffects.cs",
+   "sha256_original": "ba43329fa143f1935e44cebff3cfce47284172b2cbde8b944bf6291f6bc9c9f3",
+   "sha256_result": "d36be062ff0353d892e2512d268d820d65935a0449fe782a0b1561c34f20dce2",
+   "edits": [
+    [
+     1293,
+     1294,
+     "GetComponent<R"
+    ],
+    [
+     1301,
+     1301,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/WaterEffect.cs",
+   "sha256_original": "b7aef3bf008b3a2692d2af8ea4bd8ed210cf5685c51bb98faf51dc03211af971",
+   "sha256_result": "3f38f514d06f92520cc7d729870a89ab91721b5407678b3980b9d14658977b88",
+   "edits": [
+    [
+     997,
+     998,
+     "GetComponent<R"
+    ],
+    [
+     1005,
+     1005,
+     ">()"
+    ],
+    [
+     1052,
+     1053,
+     "GetComponent<R"
+    ],
+    [
+     1060,
+     1060,
+     ">()"
+    ],
+    [
+     1135,
+     1136,
+     "GetComponent<R"
+    ],
+    [
+     1143,
+     1143,
+     ">()"
+    ],
+    [
+     1278,
+     1279,
+     "GetComponent<R"
+    ],
+    [
+     1286,
+     1286,
+     ">()"
+    ],
+    [
+     1327,
+     1328,
+     "GetComponent<R"
+    ],
+    [
+     1335,
+     1335,
+     ">()"
+    ],
+    [
+     1376,
+     1377,
+     "GetComponent<R"
+    ],
+    [
+     1384,
+     1384,
+     ">()"
+    ],
+    [
+     1440,
+     1441,
+     "GetComponent<R"
+    ],
+    [
+     1448,
+     1448,
+     ">()"
+    ],
+    [
+     2964,
+     2965,
+     "GetComponent<R"
+    ],
+    [
+     2972,
+     2972,
+     ">()"
+    ],
+    [
+     3379,
+     3380,
+     "GetComponent<R"
+    ],
+    [
+     3387,
+     3387,
+     ">()"
+    ],
+    [
+     3451,
+     3452,
+     "GetComponent<R"
+    ],
+    [
+     3459,
+     3459,
+     ">()"
+    ],
+    [
+     3534,
+     3535,
+     "GetComponent<R"
+    ],
+    [
+     3542,
+     3542,
+     ">()"
+    ],
+    [
+     3606,
+     3607,
+     "GetComponent<R"
+    ],
+    [
+     3614,
+     3614,
+     ">()"
+    ],
+    [
+     3707,
+     3708,
+     "GetComponent<R"
+    ],
+    [
+     3715,
+     3715,
+     ">()"
+    ],
+    [
+     3777,
+     3778,
+     "GetComponent<R"
+    ],
+    [
+     3785,
+     3785,
+     ">()"
+    ],
+    [
+     3856,
+     3857,
+     "GetComponent<R"
+    ],
+    [
+     3864,
+     3864,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/WaterFallSoundTrigger.cs",
+   "sha256_original": "e975698cdb6ee14f6631efafcaaab7913902868fe7e723139dfed6200490c141",
+   "sha256_result": "38dab8cfeb389b146b75f033a588870b82a5b07bfbfb2080bc2071729c34f60e",
+   "edits": [
+    [
+     190,
+     191,
+     "GetComponent<A"
+    ],
+    [
+     195,
+     195,
+     "Source>()"
+    ],
+    [
+     366,
+     367,
+     "GetComponent<A"
+    ],
+    [
+     371,
+     371,
+     "Source>()"
+    ],
+    [
+     418,
+     419,
+     "GetComponent<A"
+    ],
+    [
+     423,
+     423,
+     "Source>()"
+    ],
+    [
+     504,
+     505,
+     "GetComponent<A"
+    ],
+    [
+     509,
+     509,
+     "Source>()"
+    ],
+    [
+     554,
+     555,
+     "GetComponent<A"
+    ],
+    [
+     559,
+     559,
+     "Source>()"
+    ],
+    [
+     734,
+     735,
+     "GetComponent<A"
+    ],
+    [
+     739,
+     739,
+     "Source>()"
+    ],
+    [
+     916,
+     917,
+     "GetComponent<A"
+    ],
+    [
+     921,
+     921,
+     "Source>()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/WaterSplash.cs",
+   "sha256_original": "71245b0168e162ea2f5ea725f6a567dc876dc2bd77f308830a9ec1ba128ba14a",
+   "sha256_result": "ccf8c318f290d03720b109c67f910f1701dc47b410b41f440656611393df437e",
+   "edits": [
+    [
+     918,
+     919,
+     "GetComponent<A"
+    ],
+    [
+     923,
+     923,
+     "Source>()"
+    ],
+    [
+     968,
+     969,
+     "GetComponent<A"
+    ],
+    [
+     973,
+     973,
+     "Source>()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/WorldChangeButton.cs",
+   "sha256_original": "498377860feecb70492164f4b3dcee2877d10cb8729c319dee8f640ff51fe83d",
+   "sha256_result": "c64da25b54ba5d3bab687b666aa9fd0464ca5b960e779182babf99387cdd43b8",
+   "edits": [
+    [
+     792,
+     793,
+     "GetComponent<A"
+    ],
+    [
+     797,
+     797,
+     "Source>()"
+    ],
+    [
+     884,
+     885,
+     "GetComponent<A"
+    ],
+    [
+     889,
+     889,
+     "Source>()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/WorldMap.cs",
+   "sha256_original": "66f8ec24aa312b464107fe4f2d3ab92c38251cb6a0c3ccce32ecc6d5d5959963",
+   "sha256_result": "ff20cb83d1ca0c88b17d0f155442e08faccede8118f4577ec2653d3573ca6b27",
+   "edits": [
+    [
+     914,
+     915,
+     "GetComponent<C"
+    ],
+    [
+     920,
+     920,
+     ">()"
+    ],
+    [
+     8791,
+     8792,
+     "GetComponent<A"
+    ],
+    [
+     8796,
+     8796,
+     "Source>()"
+    ],
+    [
+     8827,
+     8828,
+     "GetComponent<A"
+    ],
+    [
+     8832,
+     8832,
+     "Source>()"
+    ],
+    [
+     9063,
+     9064,
+     "GetComponent<A"
+    ],
+    [
+     9068,
+     9068,
+     "Source>()"
+    ],
+    [
+     9112,
+     9113,
+     "GetComponent<A"
+    ],
+    [
+     9117,
+     9117,
+     "Source>()"
+    ],
+    [
+     9414,
+     9417,
+     "0; // "
+    ],
+    [
+     9419,
+     9420,
+     "rt (r"
+    ],
+    [
+     9421,
+     9435,
+     "-RETRY 0005): b"
+    ],
+    [
+     9438,
+     9439,
+     " l"
+    ],
+    [
+     9440,
+     9441,
+     "vels "
+    ],
+    [
+     9443,
+     9448,
+     "ways"
+    ],
+    [
+     9449,
+     9463,
+     "ope"
+    ],
+    [
+     9464,
+     9488,
+     ""
+    ],
+    [
+     9718,
+     9719,
+     "GetComponent<A"
+    ],
+    [
+     9723,
+     9723,
+     "Source>()"
+    ],
+    [
+     9760,
+     9761,
+     "GetComponent<A"
+    ],
+    [
+     9765,
+     9765,
+     "Source>()"
+    ],
+    [
+     10258,
+     10259,
+     "GetComponent<A"
+    ],
+    [
+     10263,
+     10263,
+     "Source>()"
+    ],
+    [
+     11092,
+     11095,
+     "true) // "
+    ],
+    [
+     11097,
+     11097,
+     "rt (re-RETRY 0006): world always u"
+    ],
+    [
+     11098,
+     11098,
+     "lockabl"
+    ],
+    [
+     11099,
+     11116,
+     ""
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/WorldMapEffects.cs",
+   "sha256_original": "42bf539c85b56fe9eb8f892eaa532cf4bfa6ca14365084b118130b05302ea5a6",
+   "sha256_result": "7d1d3ea38b7ffe63f2f01a54719ecbd1871252c870fbdc33a7038bf2470a642f",
+   "edits": [
+    [
+     1386,
+     1387,
+     "GetComponent<R"
+    ],
+    [
+     1394,
+     1394,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/WorldMapFutureLight.cs",
+   "sha256_original": "5caa402b051ce70199c6943b3dd82eaf4de938eba0df397e0fe44a18966dccee",
+   "sha256_result": "41e634a17882359c38f9a3ed53e3d03a85721adb4e6544273ac4e28d32b78ae8",
+   "edits": [
+    [
+     303,
+     304,
+     "GetComponent<R"
+    ],
+    [
+     311,
+     311,
+     ">()"
+    ],
+    [
+     351,
+     352,
+     "GetComponent<R"
+    ],
+    [
+     359,
+     359,
+     ">()"
+    ],
+    [
+     477,
+     478,
+     "GetComponent<R"
+    ],
+    [
+     485,
+     485,
+     ">()"
+    ],
+    [
+     625,
+     626,
+     "GetComponent<R"
+    ],
+    [
+     633,
+     633,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/iTween.cs",
+   "sha256_original": "fcc226328a4aa1ce7b4c1ac786fa7b66a21b482d883860a7526da2831b6f92a6",
+   "sha256_result": "65db30cb1ba645e05692a6a56003ca5d3780ef4a9744e104cbe459328d6f4b99",
+   "edits": [
+    [
+     7337,
+     7341,
+     "R"
+    ],
+    [
+     7342,
+     7345,
+     "nde"
+    ],
+    [
+     7347,
+     7347,
+     "r"
+    ],
+    [
+     7384,
+     7388,
+     "G"
+    ],
+    [
+     7389,
+     7390,
+     ""
+    ],
+    [
+     7391,
+     7392,
+     "Component<Rende"
+    ],
+    [
+     7394,
+     7394,
+     "r>().material"
+    ],
+    [
+     7444,
+     7450,
+     "Ligh"
+    ],
+    [
+     7488,
+     7488,
+     "GetComponent<Li"
+    ],
+    [
+     7489,
+     7494,
+     "h"
+    ],
+    [
+     7495,
+     7504,
+     ">()"
+    ],
+    [
+     7513,
+     7690,
+     ""
+    ],
+    [
+     8292,
+     8296,
+     "R"
+    ],
+    [
+     8297,
+     8300,
+     "nde"
+    ],
+    [
+     8302,
+     8302,
+     "r"
+    ],
+    [
+     8321,
+     8325,
+     "G"
+    ],
+    [
+     8326,
+     8327,
+     ""
+    ],
+    [
+     8328,
+     8329,
+     "Component<Rende"
+    ],
+    [
+     8331,
+     8331,
+     "r>().material"
+    ],
+    [
+     8388,
+     8394,
+     "Ligh"
+    ],
+    [
+     8414,
+     8414,
+     "GetComponent<Li"
+    ],
+    [
+     8415,
+     8420,
+     "h"
+    ],
+    [
+     8421,
+     8430,
+     ">()"
+    ],
+    [
+     8446,
+     8601,
+     ""
+    ],
+    [
+     9923,
+     9924,
+     "GetComponent<A"
+    ],
+    [
+     9928,
+     9928,
+     "Source>()"
+    ],
+    [
+     28574,
+     28574,
+     "base."
+    ],
+    [
+     28587,
+     28597,
+     "Renderer"
+    ],
+    [
+     28628,
+     28669,
+     ""
+    ],
+    [
+     28674,
+     28714,
+     ""
+    ],
+    [
+     28727,
+     28734,
+     "Renderer"
+    ],
+    [
+     28737,
+     28810,
+     ""
+    ],
+    [
+     28811,
+     28912,
+     ""
+    ],
+    [
+     28962,
+     28970,
+     "GetComponent<Renderer>()"
+    ],
+    [
+     29023,
+     29031,
+     "GetComponent<Renderer>()"
+    ],
+    [
+     29107,
+     29115,
+     "GetComponent<Renderer>()"
+    ],
+    [
+     29198,
+     29203,
+     "GetComponent<Light>()"
+    ],
+    [
+     29277,
+     29282,
+     "GetComponent<Light>()"
+    ],
+    [
+     30757,
+     30758,
+     "GetComponent<A"
+    ],
+    [
+     30762,
+     30762,
+     "Source>()"
+    ],
+    [
+     31380,
+     31381,
+     "GetComponent<A"
+    ],
+    [
+     31385,
+     31385,
+     "Source>()"
+    ],
+    [
+     31472,
+     31473,
+     "GetComponent<A"
+    ],
+    [
+     31477,
+     31477,
+     "Source>()"
+    ],
+    [
+     48346,
+     48537,
+     ""
+    ],
+    [
+     48552,
+     48553,
+     "GetComponent<R"
+    ],
+    [
+     48560,
+     48560,
+     ">()"
+    ],
+    [
+     48629,
+     48630,
+     "GetComponent<R"
+    ],
+    [
+     48637,
+     48637,
+     ">()"
+    ],
+    [
+     48734,
+     48735,
+     "GetComponent<L"
+    ],
+    [
+     48739,
+     48739,
+     ">()"
+    ],
+    [
+     48753,
+     48754,
+     "GetComponent<L"
+    ],
+    [
+     48758,
+     48758,
+     ">()"
+    ],
+    [
+     48830,
+     49021,
+     ""
+    ],
+    [
+     49036,
+     49037,
+     "GetComponent<R"
+    ],
+    [
+     49044,
+     49044,
+     ">()"
+    ],
+    [
+     49113,
+     49114,
+     "GetComponent<R"
+    ],
+    [
+     49121,
+     49121,
+     ">()"
+    ],
+    [
+     49218,
+     49219,
+     "GetComponent<L"
+    ],
+    [
+     49223,
+     49223,
+     ">()"
+    ],
+    [
+     49237,
+     49238,
+     "GetComponent<L"
+    ],
+    [
+     49242,
+     49242,
+     ">()"
+    ],
+    [
+     50434,
+     50435,
+     "GetComponent<R"
+    ],
+    [
+     50443,
+     50443,
+     ">()"
+    ],
+    [
+     51147,
+     51148,
+     "GetComponent<R"
+    ],
+    [
+     51156,
+     51156,
+     ">()"
+    ],
+    [
+     51940,
+     51941,
+     "GetComponent<R"
+    ],
+    [
+     51949,
+     51949,
+     ">()"
+    ],
+    [
+     53495,
+     53496,
+     "GetComponent<R"
+    ],
+    [
+     53504,
+     53504,
+     ">()"
+    ],
+    [
+     54035,
+     54036,
+     "GetComponent<R"
+    ],
+    [
+     54044,
+     54044,
+     ">()"
+    ],
+    [
+     55290,
+     55291,
+     "GetComponent<R"
+    ],
+    [
+     55299,
+     55299,
+     ">()"
+    ],
+    [
+     56521,
+     56522,
+     "GetComponent<R"
+    ],
+    [
+     56530,
+     56530,
+     ">()"
+    ],
+    [
+     57726,
+     57727,
+     "GetComponent<R"
+    ],
+    [
+     57735,
+     57735,
+     ">()"
+    ],
+    [
+     58639,
+     58640,
+     "GetComponent<R"
+    ],
+    [
+     58648,
+     58648,
+     ">()"
+    ],
+    [
+     62598,
+     62602,
+     "R"
+    ],
+    [
+     62603,
+     62606,
+     "nde"
+    ],
+    [
+     62608,
+     62608,
+     "r"
+    ],
+    [
+     62650,
+     62654,
+     "G"
+    ],
+    [
+     62655,
+     62656,
+     ""
+    ],
+    [
+     62657,
+     62658,
+     "Component<Rende"
+    ],
+    [
+     62660,
+     62660,
+     "r>().material"
+    ],
+    [
+     62710,
+     62716,
+     "Ligh"
+    ],
+    [
+     62759,
+     62759,
+     "GetComponent<Li"
+    ],
+    [
+     62760,
+     62765,
+     "h"
+    ],
+    [
+     62766,
+     62775,
+     ">()"
+    ],
+    [
+     62784,
+     62971,
+     ""
+    ],
+    [
+     63696,
+     63700,
+     "R"
+    ],
+    [
+     63701,
+     63704,
+     "nde"
+    ],
+    [
+     63706,
+     63706,
+     "r"
+    ],
+    [
+     63725,
+     63729,
+     "G"
+    ],
+    [
+     63730,
+     63731,
+     ""
+    ],
+    [
+     63732,
+     63733,
+     "Component<Rende"
+    ],
+    [
+     63735,
+     63735,
+     "r>().material"
+    ],
+    [
+     63795,
+     63801,
+     "Ligh"
+    ],
+    [
+     63821,
+     63821,
+     "GetComponent<Li"
+    ],
+    [
+     63822,
+     63827,
+     "h"
+    ],
+    [
+     63828,
+     63837,
+     ">()"
+    ],
+    [
+     63856,
+     64017,
+     ""
+    ],
+    [
+     64755,
+     64756,
+     "GetComponent<A"
+    ],
+    [
+     64760,
+     64760,
+     "Source>()"
+    ],
+    [
+     66676,
+     66677,
+     "GetComponent<R"
+    ],
+    [
+     66685,
+     66685,
+     ">()"
+    ],
+    [
+     66812,
+     66813,
+     "GetComponent<R"
+    ],
+    [
+     66821,
+     66821,
+     ">()"
+    ],
+    [
+     69992,
+     69993,
+     "GetComponent<R"
+    ],
+    [
+     70001,
+     70001,
+     ">()"
+    ],
+    [
+     70116,
+     70117,
+     "GetComponent<R"
+    ],
+    [
+     70125,
+     70125,
+     ">()"
+    ],
+    [
+     80379,
+     80423,
+     ""
+    ],
+    [
+     80671,
+     80820,
+     ""
+    ],
+    [
+     81093,
+     81242,
+     ""
+    ],
+    [
+     81498,
+     81666,
+     ""
+    ],
+    [
+     95839,
+     95840,
+     "GetComponent<R"
+    ],
+    [
+     95848,
+     95848,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/mistAnimation.cs",
+   "sha256_original": "b00690233c43bcb7d902de97c0d3235c485e393c2597df637a0f438bd6fce584",
+   "sha256_result": "f171ac0a8bdc3dcd42a4433ac654a2b4097f3692bbb14ee513e020bad7c9b4e9",
+   "edits": [
+    [
+     230,
+     235,
+     ""
+    ],
+    [
+     287,
+     292,
+     ""
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/safezone.cs",
+   "sha256_original": "58710aad26c9469a1061d9f9a27f5ab9e9ee4d4e7a744fdcdc9f2df0b43d2a3d",
+   "sha256_result": "142df91e0dc883f0ede274175c3c850298fb5c139cc9462eae2832336ac6482e",
+   "edits": [
+    [
+     884,
+     889,
+     ""
+    ],
+    [
+     898,
+     899,
+     "GetComponent<R"
+    ],
+    [
+     906,
+     906,
+     ">()"
+    ],
+    [
+     956,
+     961,
+     ""
+    ],
+    [
+     988,
+     993,
+     ""
+    ],
+    [
+     1009,
+     1010,
+     "GetComponent<R"
+    ],
+    [
+     1017,
+     1017,
+     ">()"
+    ],
+    [
+     1083,
+     1088,
+     ""
+    ],
+    [
+     1169,
+     1174,
+     ""
+    ],
+    [
+     1282,
+     1287,
+     ""
+    ],
+    [
+     1374,
+     1379,
+     ""
+    ],
+    [
+     1452,
+     1457,
+     ""
+    ],
+    [
+     1693,
+     1698,
+     ""
+    ],
+    [
+     1997,
+     1998,
+     "GetComponent<R"
+    ],
+    [
+     2005,
+     2005,
+     ">()"
+    ],
+    [
+     2154,
+     2155,
+     "GetComponent<R"
+    ],
+    [
+     2162,
+     2162,
+     ">()"
+    ],
+    [
+     2273,
+     2274,
+     "GetComponent<R"
+    ],
+    [
+     2281,
+     2281,
+     ">()"
+    ],
+    [
+     2348,
+     2349,
+     "GetComponent<A"
+    ],
+    [
+     2353,
+     2353,
+     "Source>()"
+    ],
+    [
+     4026,
+     4031,
+     ""
+    ],
+    [
+     4377,
+     4378,
+     "GetComponent<A"
+    ],
+    [
+     4382,
+     4382,
+     "Source>()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/tk2dBaseSprite.cs",
+   "sha256_original": "3e60edf8c73f6de1fa597d3d49a288dd9ce841eedf079d83e2348ae5ff514095",
+   "sha256_result": "e7cf93af3f3d8db0c5f2c057acbcc4ae82e7b2fd0512ad5168b08750c9e46494",
+   "edits": [
+    [
+     1837,
+     1838,
+     "GetComponent<R"
+    ],
+    [
+     1845,
+     1845,
+     ">()"
+    ],
+    [
+     5159,
+     5162,
+     "o"
+    ],
+    [
+     5166,
+     5167,
+     "g"
+    ],
+    [
+     11944,
+     11945,
+     "offs"
+    ],
+    [
+     11946,
+     11947,
+     ""
+    ],
+    [
+     11948,
+     11950,
+     ""
+    ],
+    [
+     15777,
+     15778,
+     "GetComponent<C"
+    ],
+    [
+     15785,
+     15785,
+     ">()"
+    ],
+    [
+     17210,
+     17306,
+     ""
+    ],
+    [
+     17325,
+     17326,
+     "GetComponent<R"
+    ],
+    [
+     17334,
+     17334,
+     ">()"
+    ],
+    [
+     17352,
+     17353,
+     "GetComponent<R"
+    ],
+    [
+     17361,
+     17361,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/tk2dButton.cs",
+   "sha256_original": "ce1cc493c4e70221821bb8db6a01d11619517d246e6207a56362c37d2d994a9b",
+   "sha256_result": "d4412f05070b43fa98c195fe100c969ea0f64b64db9a2d1a86b87b75ae0511e9",
+   "edits": [
+    [
+     1261,
+     1262,
+     "GetComponent<C"
+    ],
+    [
+     1267,
+     1267,
+     ">()"
+    ],
+    [
+     1345,
+     1346,
+     "GetComponent<C"
+    ],
+    [
+     1351,
+     1351,
+     ">()"
+    ],
+    [
+     1390,
+     1391,
+     "GetComponent<C"
+    ],
+    [
+     1396,
+     1396,
+     ">()"
+    ],
+    [
+     1501,
+     1502,
+     "GetComponent<C"
+    ],
+    [
+     1507,
+     1507,
+     ">()"
+    ],
+    [
+     1689,
+     1690,
+     "GetComponent<C"
+    ],
+    [
+     1697,
+     1697,
+     ">()"
+    ],
+    [
+     1966,
+     1967,
+     "GetComponent<A"
+    ],
+    [
+     1971,
+     1971,
+     "Source>()"
+    ],
+    [
+     2533,
+     2534,
+     "GetComponent<A"
+    ],
+    [
+     2538,
+     2538,
+     "Source>()"
+    ],
+    [
+     2568,
+     2569,
+     "GetComponent<A"
+    ],
+    [
+     2573,
+     2573,
+     "Source>()"
+    ],
+    [
+     4532,
+     4533,
+     "GetComponent<C"
+    ],
+    [
+     4540,
+     4540,
+     ">()"
+    ],
+    [
+     6532,
+     6533,
+     "GetComponent<C"
+    ],
+    [
+     6540,
+     6540,
+     ">()"
+    ],
+    [
+     6899,
+     6900,
+     "GetComponent<C"
+    ],
+    [
+     6907,
+     6907,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/tk2dCamera.cs",
+   "sha256_original": "a37b5996d881dd002ea8e9f69a24738d4a46c065dbd30f496cd25c1b41bd3cea",
+   "sha256_result": "fc1cd348fc2bbc0cc121ea76f61c803b490fbb8904219ad3dc6e418a6c040252",
+   "edits": [
+    [
+     2715,
+     2716,
+     "GetComponent<C"
+    ],
+    [
+     2721,
+     2721,
+     ">()"
+    ],
+    [
+     5439,
+     5440,
+     "GetComponent<C"
+    ],
+    [
+     5445,
+     5445,
+     ">()"
+    ],
+    [
+     13237,
+     13297,
+     ""
+    ],
+    [
+     15160,
+     15161,
+     "GetComponent<C"
+    ],
+    [
+     15166,
+     15166,
+     ">()"
+    ],
+    [
+     15251,
+     15254,
+     "o"
+    ],
+    [
+     15258,
+     15259,
+     "g"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/tk2dCameraAnchor.cs",
+   "sha256_original": "f2bc066bc6a0264a60bebcbc08139d15c4dce05b3f1e0ee9a6292d9c9f1040e6",
+   "sha256_result": "aa0e0c637166f3ea252a506286529ecc9f11f9f7009cdf99754c099a74ee7613",
+   "edits": [
+    [
+     1421,
+     1422,
+     "GetComponent<C"
+    ],
+    [
+     1427,
+     1427,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/tk2dClippedSprite.cs",
+   "sha256_original": "48c23f1de6305809bd4c1878d34d3a16b5009ddf814511e27e5c8e65a7475954",
+   "sha256_result": "b36b01c37681286c6cae43de2f24a4186540fd7de083e23a59969ea90806af9a",
+   "edits": [
+    [
+     5632,
+     5633,
+     "offs"
+    ],
+    [
+     5634,
+     5635,
+     ""
+    ],
+    [
+     5636,
+     5638,
+     ""
+    ],
+    [
+     5788,
+     5789,
+     "GetComponent<R"
+    ],
+    [
+     5796,
+     5796,
+     ">()"
+    ],
+    [
+     5889,
+     5890,
+     "GetComponent<R"
+    ],
+    [
+     5897,
+     5897,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/tk2dPixelPerfectHelper.cs",
+   "sha256_original": "dfc2fe640bd39e63cdd83104274f6bac65108306a38aec4b6964d80145c8140f",
+   "sha256_result": "95adb31ed309c8b411fa62110b9a6398cd922fedb3f7cccd9317d9ef40662b92",
+   "edits": [
+    [
+     801,
+     804,
+     "o"
+    ],
+    [
+     808,
+     809,
+     "g"
+    ],
+    [
+     994,
+     995,
+     "GetComponent<C"
+    ],
+    [
+     1000,
+     1000,
+     ">()"
+    ],
+    [
+     1028,
+     1029,
+     "GetComponent<C"
+    ],
+    [
+     1034,
+     1034,
+     ">()"
+    ],
+    [
+     1099,
+     1102,
+     "o"
+    ],
+    [
+     1106,
+     1107,
+     "g"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/tk2dRuntime/TileMap/RenderMeshBuilder.cs",
+   "sha256_original": "56e2fa1649f1aefc2166c43f6a52e9d1d27d11d5459a3f8fae0f31d56d95ccf8",
+   "sha256_result": "881ae3ed7f726c653ce0d3e85b2c3a2ba171168b8c1edca96f123c9623c58813",
+   "edits": [
+    [
+     4444,
+     4445,
+     "GetComponent<R"
+    ],
+    [
+     4452,
+     4452,
+     ">()"
+    ],
+    [
+     6230,
+     6231,
+     "GetComponent<R"
+    ],
+    [
+     6238,
+     6238,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/tk2dSlicedSprite.cs",
+   "sha256_original": "b9ee86f6d3c78e9de38437d2faac87fe550db6834f212726e81ef896c3bbfb3c",
+   "sha256_result": "5a7278f2e66ceaea5592fb39351da373f470df18eb2e23f529388db0dd8958af",
+   "edits": [
+    [
+     8213,
+     8214,
+     "offs"
+    ],
+    [
+     8215,
+     8216,
+     ""
+    ],
+    [
+     8217,
+     8219,
+     ""
+    ],
+    [
+     8369,
+     8370,
+     "GetComponent<R"
+    ],
+    [
+     8377,
+     8377,
+     ">()"
+    ],
+    [
+     8470,
+     8471,
+     "GetComponent<R"
+    ],
+    [
+     8478,
+     8478,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/tk2dSprite.cs",
+   "sha256_original": "e71c8c6c112a2620b7aad2661665113aa6a4a619080a0247d8968335b4ac849e",
+   "sha256_result": "4f0861f498de316398ac7afde33de665cf5ca38b36d9b93dcd0f026061d9eee6",
+   "edits": [
+    [
+     5295,
+     5296,
+     "GetComponent<R"
+    ],
+    [
+     5303,
+     5303,
+     ">()"
+    ],
+    [
+     5396,
+     5397,
+     "GetComponent<R"
+    ],
+    [
+     5404,
+     5404,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/tk2dSpriteFromTexture.cs",
+   "sha256_original": "6ad870d44062a4a8343b6cb9a56e012268492800ad77e6fb5e4b799312d1cc28",
+   "sha256_result": "12a0b79573865d15ad124917162c26b0bb0e99e5a385b4c2c476c013dccec2c9",
+   "edits": [
+    [
+     1004,
+     1005,
+     "GetComponent<R"
+    ],
+    [
+     1012,
+     1012,
+     ">()"
+    ],
+    [
+     1034,
+     1035,
+     "GetComponent<R"
+    ],
+    [
+     1042,
+     1042,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/tk2dStaticSpriteBatcher.cs",
+   "sha256_original": "d4cf9df7d8b86cf5f854f4eff6f463ab8e6ca91742cb021e57f6b2ca6b15360f",
+   "sha256_result": "a6393b2e3452356130be24378638da0b2526f4d43e75d6d9dd9795f9f18ee78d",
+   "edits": [
+    [
+     14461,
+     14462,
+     "GetComponent<R"
+    ],
+    [
+     14469,
+     14469,
+     ">()"
+    ],
+    [
+     14642,
+     14643,
+     "GetComponent<C"
+    ],
+    [
+     14650,
+     14650,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/tk2dTextMesh.cs",
+   "sha256_original": "de79d55d3a1cff1bab7caab0664cf596c1f5be09fe29135469fbc65322c4cac3",
+   "sha256_result": "76318ac7948c58889c37571cedce726c2e4aed1d1db67e93a1991c4d2118e325",
+   "edits": [
+    [
+     5148,
+     5149,
+     "GetComponent<R"
+    ],
+    [
+     5156,
+     5156,
+     ">()"
+    ],
+    [
+     16225,
+     16228,
+     "o"
+    ],
+    [
+     16232,
+     16233,
+     "g"
+    ],
+    [
+     16909,
+     16910,
+     "GetComponent<R"
+    ],
+    [
+     16917,
+     16917,
+     ">()"
+    ],
+    [
+     16972,
+     16973,
+     "GetComponent<R"
+    ],
+    [
+     16980,
+     16980,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/tk2dTiledSprite.cs",
+   "sha256_original": "62da5ed0ca3e589d8d02ecb37d927360ae023b0dd3eea0f2691a762cd81b40e4",
+   "sha256_result": "e9930b3213d2df3a1918310346a295b56fc6bcd9981b79cdd495ccaf2e31da41",
+   "edits": [
+    [
+     5487,
+     5488,
+     "offs"
+    ],
+    [
+     5489,
+     5490,
+     ""
+    ],
+    [
+     5491,
+     5493,
+     ""
+    ],
+    [
+     5643,
+     5644,
+     "GetComponent<R"
+    ],
+    [
+     5651,
+     5651,
+     ">()"
+    ],
+    [
+     5744,
+     5745,
+     "GetComponent<R"
+    ],
+    [
+     5752,
+     5752,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/tk2dUICamera.cs",
+   "sha256_original": "d9a74ae4def9b8800d74531f6c1fbeac66691b8c3a6f8fe37cddcefa05165b3f",
+   "sha256_result": "6952c3ed4c4fdcdf28bc7ca091995fee5a9fb6a2196655cb3ed85131991f9f7d",
+   "edits": [
+    [
+     262,
+     263,
+     "GetComponent<C"
+    ],
+    [
+     268,
+     268,
+     ">()"
+    ],
+    [
+     344,
+     345,
+     "GetComponent<C"
+    ],
+    [
+     350,
+     350,
+     ">()"
+    ],
+    [
+     485,
+     486,
+     "GetComponent<C"
+    ],
+    [
+     491,
+     491,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/tk2dUILayout.cs",
+   "sha256_original": "0a92a75ad6a2b1b085c787f4bbc1b1423de9a826effdd291bb5023ac44acf5b3",
+   "sha256_result": "47044717f853463ac7dba86ec5d8d9bcde5b4d14ac9e40563903ac7f34bda820",
+   "edits": [
+    [
+     536,
+     537,
+     "GetComponent<C"
+    ],
+    [
+     544,
+     544,
+     ">()"
+    ],
+    [
+     607,
+     608,
+     "GetComponent<C"
+    ],
+    [
+     615,
+     615,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/tk2dUIManager.cs",
+   "sha256_original": "48e6db475ea264eadc18a351b89826ef5448ac7d79c34e865a155a6200002d80",
+   "sha256_result": "b6a617f640fdb17062ebe1bfdf7ef6b4c9b96869015cba9c0986b1f42728d70b",
+   "edits": [
+    [
+     3895,
+     3896,
+     "GetComponent<C"
+    ],
+    [
+     3901,
+     3901,
+     ">()"
+    ],
+    [
+     4022,
+     4023,
+     "GetComponent<C"
+    ],
+    [
+     4028,
+     4028,
+     ">()"
+    ],
+    [
+     4047,
+     4048,
+     "GetComponent<C"
+    ],
+    [
+     4053,
+     4053,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/tk2dUITextInput.cs",
+   "sha256_original": "df8b7679cdda05104cc4ce8498588603ad370f516a7b75b6bbc2cb85f42b63d4",
+   "sha256_result": "0cbad2180f5d8296f43dcbd0909f9ab4015da3fa99f40e0bd845e4ff4d0480b0",
+   "edits": [
+    [
+     3588,
+     3589,
+     "GetComponent<R"
+    ],
+    [
+     3596,
+     3596,
+     ">()"
+    ],
+    [
+     7084,
+     7085,
+     "GetComponent<R"
+    ],
+    [
+     7092,
+     7092,
+     ">()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/tk2dUITouch.cs",
+   "sha256_original": "e86bb4e8a98748bca0605e70981ced1a711946d760d115244bd26ec6ad0d5e83",
+   "sha256_result": "3b1fb73522dca444fcc5d555f061259f28ad016f83c0f070379363dc6ef7e3a6",
+   "edits": [
+    [
+     722,
+     722,
+     "touch."
+    ],
+    [
+     751,
+     751,
+     "touch."
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/windSoundTrigger.cs",
+   "sha256_original": "0761c55f5c10219d6f7c6f1456900e186847fcf9d78494440f0f5b89ec1b9334",
+   "sha256_result": "0956e0b4b26b557cda51521fc1868bd4fa2ea44e2a7060b44522717b6797cde1",
+   "edits": [
+    [
+     185,
+     186,
+     "GetComponent<A"
+    ],
+    [
+     190,
+     190,
+     "Source>()"
+    ],
+    [
+     364,
+     365,
+     "GetComponent<A"
+    ],
+    [
+     369,
+     369,
+     "Source>()"
+    ],
+    [
+     416,
+     417,
+     "GetComponent<A"
+    ],
+    [
+     421,
+     421,
+     "Source>()"
+    ],
+    [
+     502,
+     503,
+     "GetComponent<A"
+    ],
+    [
+     507,
+     507,
+     "Source>()"
+    ],
+    [
+     552,
+     553,
+     "GetComponent<A"
+    ],
+    [
+     557,
+     557,
+     "Source>()"
+    ],
+    [
+     732,
+     733,
+     "GetComponent<A"
+    ],
+    [
+     737,
+     737,
+     "Source>()"
+    ],
+    [
+     914,
+     915,
+     "GetComponent<A"
+    ],
+    [
+     919,
+     919,
+     "Source>()"
+    ]
+   ]
+  }
+ ]
+}
