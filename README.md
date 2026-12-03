@@ -134,6 +134,10 @@ use the system player, as before). Windowed 1280×720, resizable.
   and with coins never running out the purchases aren't needed.
 - Google Play Games is removed (as in re-RETRY).
 
+## License
+
+The kit's own files are under the [MIT License](LICENSE); see its *Scope* section for what it doesn't cover.
+
 ## Legal
 
 You need your own copy of RETRY 1.5.0. RETRY is © Rovio Entertainment. This kit contains none of its
