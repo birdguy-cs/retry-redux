@@ -1,9 +1,10 @@
-// re-RETRY-64: project settings + builds. Written for the port (contains no Rovio code).
+// RETRY Redux: project settings + builds. Written for the port (contains no Rovio code).
 //
-// In the editor:  menu "RETRY Port" > Apply Settings / Build APK / Build Linux (PC) / Build Windows (PC)
+// In the editor:  menu "RETRY Redux" > Apply Settings / Build APK / Build Linux (PC) / Build Windows (PC)
 // Headless (what build.sh uses):
 //   Unity -batchmode -nographics -projectPath <project> -executeMethod RetryPortCli.Setup
 //   Unity -batchmode -nographics -projectPath <project> -executeMethod RetryPortCli.Build -retryTarget android|linux|windows
+//         [-retryNdk <Android NDK r23b folder>]   (Android only; default: the NDK installed with Unity)
 using System;
 using System.IO;
 using System.Linq;
@@ -14,12 +15,12 @@ using UnityEngine;
 
 public static class RetryPortBuild
 {
-    [MenuItem("RETRY Port/Apply Settings")]
+    [MenuItem("RETRY Redux/Apply Settings")]
     public static void ApplySettings()
     {
         // re-RETRY patch 0001: own package + name so it installs alongside the original.
         PlayerSettings.companyName = "Rovio";
-        PlayerSettings.productName = "re-RETRY";
+        PlayerSettings.productName = "RETRY Redux";
         PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.Android, "com.rovio.retry_mod");
         PlayerSettings.bundleVersion = "1.5.0";
         PlayerSettings.Android.bundleVersionCode = 11;
@@ -68,7 +69,9 @@ public static class RetryPortBuild
         Debug.Log("[RetryPort] Settings applied");
     }
 
-    internal static void Build(BuildTarget target, BuildTargetGroup group, string path)
+    static bool lastBuildOk;
+
+    internal static void Build(BuildTarget target, BuildTargetGroup group, string path, bool exitWhenBatch = true)
     {
         ApplySettings();
         if (EditorUserBuildSettings.activeBuildTarget != target)
@@ -77,21 +80,36 @@ public static class RetryPortBuild
         Directory.CreateDirectory(Path.GetDirectoryName(path));
         var scenes = EditorBuildSettings.scenes.Where(s => s.enabled && File.Exists(s.path)).Select(s => s.path).ToArray();
         var report = BuildPipeline.BuildPlayer(new BuildPlayerOptions { scenes = scenes, locationPathName = path, target = target, options = BuildOptions.None });
+        lastBuildOk = report.summary.result == BuildResult.Succeeded;
         Debug.Log("[RetryPort] Build result: " + report.summary.result + " -> " + report.summary.outputPath);
-        if (Application.isBatchMode) EditorApplication.Exit(report.summary.result == BuildResult.Succeeded ? 0 : 1);
+        if (exitWhenBatch && Application.isBatchMode) EditorApplication.Exit(lastBuildOk ? 0 : 1);
     }
 
-    [MenuItem("RETRY Port/Build APK (Android)")]
-    public static void BuildApk() { Build(BuildTarget.Android, BuildTargetGroup.Android, "Build/Android/re-RETRY-arm64.apk"); }
+    [MenuItem("RETRY Redux/Build APK (Android)")]
+    public static void BuildApk() { BuildApk(null); }
+
+    // ndk: optional Android NDK r23b folder to use for this build only (Unity's own setting is restored afterwards).
+    public static void BuildApk(string ndk)
+    {
+        string saved = UnityEditor.Android.AndroidExternalToolsSettings.ndkRootPath;
+        if (!string.IsNullOrEmpty(ndk))
+        {
+            Debug.Log("[RetryPort] Using Android NDK " + ndk);
+            UnityEditor.Android.AndroidExternalToolsSettings.ndkRootPath = ndk;
+        }
+        try { Build(BuildTarget.Android, BuildTargetGroup.Android, "Build/Android/retry-redux.apk", false); }
+        finally { if (!string.IsNullOrEmpty(ndk)) UnityEditor.Android.AndroidExternalToolsSettings.ndkRootPath = saved; }
+        if (Application.isBatchMode) EditorApplication.Exit(lastBuildOk ? 0 : 1);
+    }
 }
 
 public static class RetryPortPcBuild
 {
-    [MenuItem("RETRY Port/Build Linux (PC)")]
-    public static void BuildLinux() { RetryPortBuild.Build(BuildTarget.StandaloneLinux64, BuildTargetGroup.Standalone, "Build/Linux/re-RETRY.x86_64"); }
+    [MenuItem("RETRY Redux/Build Linux (PC)")]
+    public static void BuildLinux() { RetryPortBuild.Build(BuildTarget.StandaloneLinux64, BuildTargetGroup.Standalone, "Build/Linux/retry-redux.x86_64"); }
 
-    [MenuItem("RETRY Port/Build Windows (PC)")]
-    public static void BuildWindows() { RetryPortBuild.Build(BuildTarget.StandaloneWindows64, BuildTargetGroup.Standalone, "Build/Windows/re-RETRY.exe"); }
+    [MenuItem("RETRY Redux/Build Windows (PC)")]
+    public static void BuildWindows() { RetryPortBuild.Build(BuildTarget.StandaloneWindows64, BuildTargetGroup.Standalone, "Build/Windows/retry-redux.exe"); }
 }
 
 // Entry points for build.sh (batch mode).
@@ -111,7 +129,10 @@ public static class RetryPortCli
         string t = i >= 0 && i + 1 < args.Length ? args[i + 1] : "";
         switch (t)
         {
-            case "android": RetryPortBuild.BuildApk(); break;
+            case "android":
+                int n = Array.IndexOf(args, "-retryNdk");
+                RetryPortBuild.BuildApk(n >= 0 && n + 1 < args.Length ? args[n + 1] : null);
+                break;
             case "linux": RetryPortPcBuild.BuildLinux(); break;
             case "windows": RetryPortPcBuild.BuildWindows(); break;
             default: Debug.LogError("[RetryPort] -retryTarget must be android, linux or windows"); EditorApplication.Exit(2); break;

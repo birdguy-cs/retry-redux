@@ -1,5 +1,5 @@
 {
- "format": "re-retry-64 position edits v1",
+ "format": "retry-redux position edits v1",
  "note": "edit = [start, end, text]: replace characters start..end of the original file (latin-1 decoded) with text",
  "files": [
   {

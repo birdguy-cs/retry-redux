@@ -1,6 +1,8 @@
-# re-RETRY-64
+# RETRY Redux (`retry-redux`)
 
 > Play Rovio's RETRY (2014) again on modern 64-bit Android phones, and on PC.
+
+A port of RETRY to modern Unity, building on [re-RETRY](https://github.com/dancek/re-retry)'s patches.
 
 RETRY was made with Unity 4.5, which could only build 32-bit Android apps. Many newer phones
 (Pixel 7 and later, Fairphone 6, …) can't run 32-bit apps at all, so neither the original APK nor
@@ -15,7 +17,7 @@ the APK you supply; see [What's in this kit](#whats-in-this-kit).
 ## Quick start
 
 ```sh
-./make-project.sh /path/to/RETRY-1.5.0.apk ~/RetryPort --build android,linux,windows
+./make-project.sh /path/to/RETRY-1.5.0.apk ~/retry-redux-project --build android,linux,windows
 ```
 
 That one command does everything below, with no windows and no questions:
@@ -27,15 +29,15 @@ That one command does everything below, with no windows and no questions:
 5. **Reproducibility check:** compares all ~6500 files with `expected-project.sha256` and should print
    `IDENTICAL`.
 6. **Upgrades the project to Unity 2022.3 for you,** headless (10–30 minutes the first time).
-7. Builds whatever you asked for with `--build`. Results go in `~/RetryPort/Build/`:
-   - `Android/re-RETRY-arm64.apk`
-   - `Linux/re-RETRY.x86_64`
-   - `Windows/re-RETRY.exe`
+7. Builds whatever you asked for with `--build`. Results go in `~/retry-redux-project/Build/`:
+   - `Android/retry-redux.apk`
+   - `Linux/retry-redux.x86_64`
+   - `Windows/retry-redux.exe`
 
 To build again later (Unity runs in the background, no editor window):
 
 ```sh
-./build.sh ~/RetryPort android          # or: linux, windows (several at once is fine)
+./build.sh ~/retry-redux-project android          # or: linux, windows (several at once is fine)
 ```
 
 ### Requirements
@@ -59,7 +61,7 @@ supported way to move a project to a newer Unity. Nothing outside the project fo
 
 So when you open the finished project in Unity Hub (**Add → Add project from disk**), it opens straight
 away with no upgrade prompts. You only need to open it if you want to; `build.sh` builds without it.
-Inside the editor there's a **RETRY Port** menu with the same builds.
+Inside the editor there's a **RETRY Redux** menu with the same builds.
 
 The project's git history shows every stage separately: `git log` →
 *untouched export* → *port applied* → *Unity 2022.3 upgrade*.
@@ -102,7 +104,7 @@ The aim is that **the game plays exactly like the original.** Only these things 
 
 | re-RETRY | here |
 |---|---|
-| 0001 change package and app name | `com.rovio.retry_mod`, "re-RETRY" (`RetryPortBuild.cs`) |
+| 0001 change package and app name | `com.rovio.retry_mod`, "RETRY Redux" (`RetryPortBuild.cs`) |
 | 0002 debuggable=true | `debuggable true` on the release build (`RetryPortBuild.cs`) |
 | 0003 dummy Play Games client | `PlayGamesClientFactory` |
 | 0004 unlock all levels | `StageManager.LoadUnlocks` |

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# re-RETRY-64: turn your own copy of RETRY 1.5.0 (Android APK) into a ready-to-use Unity 2022.3 project
+# RETRY Redux: turn your own copy of RETRY 1.5.0 (Android APK) into a ready-to-use Unity 2022.3 project
 # that builds a 64-bit Android APK and PC versions. The kit contains no Rovio code or assets: everything
 # comes from the APK you supply. Unity's project upgrade is done here, headless, so opening the project
 # later shows no upgrade prompts.
@@ -29,7 +29,7 @@ AR_PORT="${AR_PORT:-50873}"
 AR_VERSION=2.0.0
 AR_URL="https://github.com/AssetRipper/AssetRipper/releases/download/$AR_VERSION/AssetRipper_linux_x64.tar.xz"
 WORK="$OUT.work"
-GIT=(git -c user.name=re-retry-64 -c user.email=re-retry-64@localhost -c core.autocrlf=false)
+GIT=(git -c user.name=retry-redux -c user.email=retry-redux@localhost -c core.autocrlf=false)
 
 step() { printf '\n==> %s\n' "$*"; }
 die()  { printf 'ERROR: %s\n' "$*" >&2; exit 1; }
@@ -95,7 +95,7 @@ for d in Vectrosity P2D.Runtime IFacebook; do
   "$DATA/NetCoreRuntime/dotnet" "$T/DllFix.dll" fix "$DATA/Managed" "Assets/Plugins/$d.dll" "$T/$d.dll" >/dev/null
   cp "$T/$d.dll" "Assets/Plugins/$d.dll"
 done
-"${GIT[@]}" add -A && "${GIT[@]}" commit -qm "re-RETRY-64 port applied"
+"${GIT[@]}" add -A && "${GIT[@]}" commit -qm "RETRY Redux port applied"
 
 step "5/7 Reproducibility check"
 git ls-files -z | xargs -0 sha256sum | sort -k2 > "$WORK/project.sha256"
@@ -106,7 +106,7 @@ else
   diff "$KIT/expected-project.sha256" "$WORK/project.sha256" | grep '^[<>]' | head -10 | sed 's/^/      /'
 fi
 
-[ -n "${RR64_STOP_AFTER_CHECK:-}" ] && { echo "(stopping before the Unity step: RR64_STOP_AFTER_CHECK)"; exit 0; }
+[ -n "${RR_STOP_AFTER_CHECK:-}" ] && { echo "(stopping before the Unity step: RR_STOP_AFTER_CHECK)"; exit 0; }
 
 step "6/7 Upgrading the project to Unity $UNITY_VERSION (headless; first import takes 10-30 minutes)"
 # This is what Unity would otherwise ask about when you open the project: importing every asset in the
@@ -130,9 +130,9 @@ cat <<EOF
 
 Done: $OUT
 Build any time, no editor window needed:
-    $KIT/build.sh "$OUT" android        -> Build/Android/re-RETRY-arm64.apk
-    $KIT/build.sh "$OUT" linux windows  -> Build/Linux/re-RETRY.x86_64, Build/Windows/re-RETRY.exe
-Or open it in Unity Hub (Add > Add project from disk; editor $UNITY_VERSION) and use the "RETRY Port" menu.
+    $KIT/build.sh "$OUT" android        -> Build/Android/retry-redux.apk
+    $KIT/build.sh "$OUT" linux windows  -> Build/Linux/retry-redux.x86_64, Build/Windows/retry-redux.exe
+Or open it in Unity Hub (Add > Add project from disk; editor $UNITY_VERSION) and use the "RETRY Redux" menu.
 'git log' in the project shows each stage: untouched export -> port -> Unity upgrade.
 (Scratch files are in $WORK; delete it when you're happy.)
 EOF

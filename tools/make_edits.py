@@ -110,7 +110,7 @@ for rel in sys.argv[4:]:
     ed = best_edits(a, b)
     assert apply(a, ed) == b, rel
     files.append({"path": rel, "sha256_original": sha(ab), "sha256_result": sha(bb), "edits": ed})
-json.dump({"format": "re-retry-64 position edits v1",
+json.dump({"format": "retry-redux position edits v1",
            "note": "edit = [start, end, text]: replace characters start..end of the original file (latin-1 decoded) with text",
            "files": files}, open(outp, 'w'), indent=1)
 print(len(files), 'files,', sum(len(f['edits']) for f in files), 'edits,', sum(len(e[2]) for f in files for e in f['edits']), 'inserted chars')
