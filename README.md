@@ -14,6 +14,18 @@ a **64-bit Android APK**, a **Linux** build and a **Windows** build from it.
 **It contains no Rovio code or assets**, just like re-RETRY. Everything game-related comes out of
 the APK you supply; see [What's in this kit](#whats-in-this-kit).
 
+## Documentation
+
+New here? Start with the **[Quick start](docs/quick-start.md)**. Everything else is in [`docs/`](docs/README.md):
+
+- [Quick start](docs/quick-start.md): from nothing to the game on your phone or PC
+- [Building](docs/building.md): targets, options, installing the APK, the PC versions
+- [How it works](docs/how-it-works.md): every stage of the pipeline, in detail
+- [What the port changes](docs/changes.md): every change, file by file, and why
+- [Fidelity](docs/fidelity.md): how close it is to the original, and how that was checked
+- [Source safety](docs/source-safety.md): why this repository contains no Rovio code, and how to verify it
+- [Troubleshooting](docs/troubleshooting.md) · [FAQ](docs/faq.md) · [Maintainers](docs/maintainers.md)
+
 ## Quick start
 
 ```sh
@@ -127,12 +139,23 @@ use the system player, as before). Windowed 1280×720, resizable.
 | `tools/fix_assets.py`, `tools/DllFix.cs` | reference and DLL fixes, described above |
 | `files/` | new files: the build/settings script, the PC video and screenshot helpers, 10 shaders, the package list, the Unity version |
 | `CHECKSUMS.sha256`, `expected-project.sha256` | checksums of the APK, AssetRipper and the expected result (checksums only, no content) |
+| `docs/` | the full documentation |
+| `LICENSE` | MIT, for this kit's own files (see its Scope section) |
 
 ## Not working / not included
 
 - In-app purchases, leaderboards, friends, cloud saves and Facebook sharing. Their servers are long gone,
   and with coins never running out the purchases aren't needed.
 - Google Play Games is removed (as in re-RETRY).
+
+## Credits
+
+- **RETRY** © 2014 Rovio Entertainment.
+- **[re-RETRY](https://github.com/dancek/re-retry)** by dancek: the original revival patches that RETRY
+  Redux reimplements.
+- **[AssetRipper](https://github.com/AssetRipper/AssetRipper)**: recovers the Unity project from the APK.
+- **RETRY Redux** by [birdguy-cs](https://github.com/birdguy-cs), developed with
+  [Claude](https://claude.com/claude-code) (Anthropic).
 
 ## License
 
