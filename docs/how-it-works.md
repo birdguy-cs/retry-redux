@@ -72,7 +72,7 @@ In order:
 1. **Two DLLs are deleted:** `System.Runtime.CompilerServices.Unsafe.dll` and
    `System.Runtime.InteropServices.dll`. AssetRipper adds them as polyfills, and they clash with Unity
    2022's own copies.
-2. **`tools/apply_edits.py edits.json`** edits 128 C# files. Each file's SHA-256 must match the
+2. **`tools/apply_edits.py edits.json`** edits 129 C# files. Each file's SHA-256 must match the
    recorded original before editing and the recorded result after. If any file fails, nothing is
    written. The format is explained in [Source safety](source-safety.md); what the edits do is in
    [What the port changes](changes.md).

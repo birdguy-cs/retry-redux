@@ -54,10 +54,10 @@ instead of keeping it in place.
 
 Because the diff is minimal, some edits look fragmented: where the replacement shares characters with
 the code it replaces, those characters stay in place, and only the gaps between them are edits. For
-example, `Statistics.cs`'s replacement comment is stitched around a few letters of the removed code. The
+example, a replacement comment can be stitched around a few letters of the code it replaces. The
 applied result is always checked against `sha256_result`.
 
-Result: 128 files, about 1,660 edits, about 15,000 inserted characters in total. The inserted text is
+Result: 129 files, about 1,650 edits, about 15,700 inserted characters in total. The inserted text is
 the replacements described in [What the port changes](changes.md): `GetComponent<Renderer>()`, `Find`,
 `#if` guards, stub bodies such as `{ return 0; }`, and `// port: …` comments.
 

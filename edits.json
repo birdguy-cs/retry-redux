@@ -2324,12 +2324,12 @@
   {
    "path": "Assets/Scripts/Assembly-CSharp/PlayerData.cs",
    "sha256_original": "c7bbe6a09b22cb7330697abac4c82034acdfaaae55dea0d4aa709438092e783e",
-   "sha256_result": "a76ab621d0ac37ae3c1b39dfcea48c37cafdb2434c24ee5a5ea6a97474097d7b",
+   "sha256_result": "74926852160fe219c6f551cf2074114f98e119681999b00afb33bf1dbcb29c73",
    "edits": [
     [
      2136,
      2136,
-     "\t\tif (value >= int.MinValue) return; // port (re-RETRY 0008): coins are never used up\n"
+     "\t\tif (RRMods.FreeCoins) return; // port (re-RETRY 0008, Mods > Free coins): coins are never used up\n"
     ]
    ]
   },
@@ -2789,6 +2789,28 @@
      626,
      626,
      "Source>()"
+    ]
+   ]
+  },
+  {
+   "path": "Assets/Scripts/Assembly-CSharp/ScreenSettings.cs",
+   "sha256_original": "fc8a76533f2f107e02463baa3f53be8893439e9f45d43c5394653993f831dd84",
+   "sha256_result": "1dade40b7bf95430c52ca9e77cab37964a08e7f015798701510c5935d5acc22c",
+   "edits": [
+    [
+     1340,
+     1340,
+     "\t\tRRModsMenu.Setup(this); // port (Mods): Mods page; SOCIAL section (dead in the port) becomes RETRY REDUX > MODS\n"
+    ],
+    [
+     1635,
+     1635,
+     "\t\tRRModsMenu.Show(this); // port (Mods)\n"
+    ],
+    [
+     2476,
+     2476,
+     "\t\tif (RRModsMenu.Click(this, menuItem)) return true; // port (Mods)\n"
     ]
    ]
   },
@@ -6001,7 +6023,7 @@
   {
    "path": "Assets/Scripts/Assembly-CSharp/StageManager.cs",
    "sha256_original": "78b7562cd559b7142c1d72481e28f08cf535632a3eba96bf968459690a49277c",
-   "sha256_result": "54b43b27afbafa5e1125b6272bd826236696bbf7d159bbb79c845fb04d1edd94",
+   "sha256_result": "8ccaf946e15a377b8218ea1102a493a5f9d0e0827f8f861bd64934fe39f8cf04",
    "edits": [
     [
      2538,
@@ -6434,101 +6456,41 @@
      ">()"
     ],
     [
-     14669,
-     14674,
-     "2; // port (re-RETRY 0004): ev"
+     13493,
+     13493,
+     "\t\t\t\t\tRRMods.KeepStageUnlock(hangar); // port (Mods)\n"
     ],
     [
-     14676,
-     14680,
-     "y "
+     14668,
+     14668,
+     " RRMods.UnlockAll ? 2 :"
     ],
     [
-     14681,
-     14705,
-     ""
-    ],
-    [
-     14709,
-     14709,
-     " Hangar.State."
-    ],
-    [
-     14715,
-     14726,
-     ""
-    ],
-    [
-     14727,
      14734,
-     "d"
+     14734,
+     " // port (re-RETRY 0004, Mods > Unlock all): every stage Hangar.State.Unlocked"
+    ],
+    [
+     15149,
+     15149,
+     "\t\tif (RRMods.UnlockAll) return; // port (Mods): keep the real unlocks in the save; RRMods.KeepStageUnlock records new ones\n"
+    ],
+    [
+     16227,
+     16227,
+     "\t\t\tRRMods.KeepStageUnlock(stageHangar); // port (Mods)\n"
     ]
    ]
   },
   {
    "path": "Assets/Scripts/Assembly-CSharp/Statistics.cs",
    "sha256_original": "8e6a49fc08bf35e5b2dcba5518bd0ef7a803b78f7f10eb5f0c8b35427ccac1a6",
-   "sha256_result": "060e5be7f5e2e859fde291e983b9d4b08c43c6ced076219b575e5a69cbdb642f",
+   "sha256_result": "7d6b392ec1eb0217896a77886ac6202c8928aecc1efcb0514cb3b6cf078ebfa6",
    "edits": [
     [
-     14610,
-     14616,
-     "// po"
-    ],
-    [
-     14617,
-     14618,
-     "t ("
-    ],
-    [
-     14620,
-     14624,
-     "-RETRY 0007): chall"
-    ],
-    [
-     14625,
-     14627,
-     ""
-    ],
-    [
-     14628,
-     14631,
-     "ge re"
-    ],
-    [
-     14634,
-     14634,
-     "es are "
-    ],
-    [
-     14635,
-     14662,
-     ""
-    ],
-    [
-     14663,
-     14683,
-     "v"
-    ],
-    [
-     14685,
-     14687,
-     " us"
-    ],
-    [
-     14688,
-     14725,
-     "d"
-    ],
-    [
-     14726,
-     14739,
-     ""
-    ],
-    [
-     14740,
-     14755,
-     "p"
+     14608,
+     14608,
+     "\t\tif (RRMods.FreeRetries) return; // port (re-RETRY 0007, Mods > Free retries): challenge retries are never used up\n"
     ]
    ]
   },
@@ -7441,7 +7403,7 @@
   {
    "path": "Assets/Scripts/Assembly-CSharp/WorldMap.cs",
    "sha256_original": "66f8ec24aa312b464107fe4f2d3ab92c38251cb6a0c3ccce32ecc6d5d5959963",
-   "sha256_result": "ff20cb83d1ca0c88b17d0f155442e08faccede8118f4577ec2653d3573ca6b27",
+   "sha256_result": "0e01f0e74efd1d752269112890ed21cf37edc3f930e8c869e7fb88506d4e9ac6",
    "edits": [
     [
      914,
@@ -7494,44 +7456,14 @@
      "Source>()"
     ],
     [
-     9414,
-     9417,
-     "0; // "
+     9413,
+     9413,
+     " RRMods.UnlockAll ? 0 :"
     ],
     [
-     9419,
-     9420,
-     "rt (r"
-    ],
-    [
-     9421,
-     9435,
-     "-RETRY 0005): b"
-    ],
-    [
-     9438,
-     9439,
-     " l"
-    ],
-    [
-     9440,
-     9441,
-     "vels "
-    ],
-    [
-     9443,
-     9448,
-     "ways"
-    ],
-    [
-     9449,
-     9463,
-     "ope"
-    ],
-    [
-     9464,
      9488,
-     ""
+     9488,
+     " // port (re-RETRY 0005, Mods > Unlock all): boss levels always open"
     ],
     [
      9718,
@@ -7565,23 +7497,13 @@
     ],
     [
      11092,
-     11095,
-     "true) // "
+     11092,
+     "RRMods.UnlockAll || "
     ],
     [
-     11097,
-     11097,
-     "rt (re-RETRY 0006): world always u"
-    ],
-    [
-     11098,
-     11098,
-     "lockabl"
-    ],
-    [
-     11099,
      11116,
-     ""
+     11116,
+     " // port (re-RETRY 0006, Mods > Unlock all): world always unlockable"
     ]
    ]
   },

@@ -43,7 +43,9 @@ Unity 4's 32-bit engine, which is the thing being replaced.
   paid license didn't. See the [FAQ](faq.md#can-the-made-with-unity-splash-be-removed).
 - **App name** "RETRY Redux" and package `com.rovio.retry_mod`, so it doesn't replace the original.
 - **No ads**, and reward buttons work instantly.
-- **Everything unlocked, retries and coins never run out** (re-RETRY's patches).
+- **Everything unlocked, retries and coins never run out** (re-RETRY's patches). Each can be switched
+  off in **Settings → Mods**, which gives the original game's rules back.
+- **Settings:** the SOCIAL section (Facebook, Google Play) is replaced by **RETRY REDUX → MODS**.
 - **Online features are gone**: leaderboards, friends, cloud saves, purchases, Facebook. Their
   servers don't exist any more, so they'd fail in the original too.
 

@@ -93,11 +93,35 @@ built-in defaults straight away: the same outcome as the original when the serve
 | 0001 package and app name | `com.rovio.retry_mod`, "RETRY Redux" (build settings) |
 | 0002 debuggable | `debuggable true` on Android release builds (build script) |
 | 0003 dummy Play Games client | `PlayGamesClientFactory` always uses `DummyClient` |
-| 0004 unlock all levels | `StageManager.LoadUnlocks`: every stage's state is "unlocked" |
-| 0005 boss levels always open | `WorldMap`: the boss star requirement is 0 |
-| 0006 worlds always unlockable | `WorldMap`: the "can be opened" check always passes |
-| 0007 challenge retries not used up | `Statistics.ReduceStageTry` does nothing |
-| 0008 coins not used up | `PlayerData.CoinsUsed` returns early |
+| 0004 unlock all levels | `StageManager.LoadUnlocks`: every stage's state is "unlocked" *(Mods → Unlock all)* |
+| 0005 boss levels always open | `WorldMap`: the boss star requirement is 0 *(Mods → Unlock all)* |
+| 0006 worlds always unlockable | `WorldMap`: the "can be opened" check always passes *(Mods → Unlock all)* |
+| 0007 challenge retries not used up | `Statistics.ReduceStageTry` does nothing *(Mods → Free retries)* |
+| 0008 coins not used up | `PlayerData.CoinsUsed` returns early *(Mods → Free coins)* |
+
+Patches 0004–0008 can each be switched off in the game: **Settings → Mods** (see below). They're all on
+by default, so the game plays like re-RETRY until you change them.
+
+### [mods] Settings → Mods
+
+`ScreenSettings` gets three one-line hooks into `Assets/RetryPort/RRModsMenu.cs`, which builds the page at
+run time out of the Settings screen's own box, section headers, yellow buttons and font:
+
+- **Main page:** the SOCIAL section (Facebook and Google Play, which can't work in the port) becomes
+  **RETRY REDUX** with a **MODS** button.
+- **Mods page:** UNLOCKS → *Unlock all* (0004 + 0005 + 0006); FREEBIES → *Free coins* (0008) and *Free
+  retries* (0007); SAVE DATA → *Delete save* (tap twice); BACK. An *off* switch is drawn greyed out.
+- Switches are stored in player prefs (`RRMod_UnlockAll`, `RRMod_FreeCoins`, `RRMod_FreeRetries`; default 1)
+  and take effect immediately. *Unlock all* reloads the stage unlocks so the world maps update.
+- **Real progress is kept while *Unlock all* is on:** `StageManager.SaveUnlocks` doesn't write the
+  all-unlocked view to the save. The stages you really open are recorded one by one
+  (`RRMods.KeepStageUnlock`), so switching it off shows your real progress. Bosses you opened and world 2,
+  once unlocked, stay open (as in the original game). Saves made by builds before this change already
+  contain "everything unlocked"; use *Delete save* for a clean start.
+- **Delete save** marks the save for deletion and restarts the game (Android) or quits (PC). At the next
+  start, before any scene loads, `RRMods` deletes all player prefs except the settings: sound, music,
+  language and the mod switches. Deleting first would not work: the running game writes its save again
+  when it's paused.
 
 ### [PC] PC-only changes
 
@@ -157,12 +181,14 @@ and are unchanged.
 | `Assets/Editor/RetryPortBuild.cs` | settings, the **RETRY Redux** menu, headless entry points (`RetryPortCli.Setup` / `.Build`), the Android manifest/gradle post-processing |
 | `Assets/RetryPort/RetryPortVideo.cs` | PC intro-video playback |
 | `Assets/RetryPort/RetryPortShots.cs` | developer screenshot tour, inactive unless started with `-retryport-shots` |
+| `Assets/RetryPort/RRMods.cs` | the mod switches and "delete save data" |
+| `Assets/RetryPort/RRModsMenu.cs` | the Settings → Mods page |
 | `Assets/StreamingAssets/retry_intro.mp4` | copied from your APK at build time (not in this repository) |
 | `Assets/RetryPort/app_icon.png` | RETRY's original app icon, copied from your APK at build time (not in this repository); its `.meta` (import settings) is in `files/` |
 
 ## Appendix: every edited source file
 
-Generated from `edits.json`: 128 files. "Edits" is the number of separate changes in the file.
+Generated from `edits.json`: 129 files. "Edits" is the number of separate changes in the file.
 
 | File | Edits | Change |
 |---|---:|---|
@@ -208,7 +234,7 @@ Generated from `edits.json`: 128 files. "Edits" is the number of separate change
 | `mistAnimation.cs` | 2 | [compat] FindChild → Find |
 | `NumberText.cs` | 8 | [compat] Unity 4 shortcuts |
 | `PixelFader.cs` | 8 | [compat] Unity 4 shortcuts |
-| `PlayerData.cs` | 1 | [re-RETRY 0008] coins not used up |
+| `PlayerData.cs` | 1 | [re-RETRY 0008] coins not used up (Mods switch) |
 | `Plugins/FlurryBinding.cs` | 105 | [telemetry] Flurry platform checks fixed to "not mobile" |
 | `Plugins/TestFlightUnity/TestFlight.cs` | 2 | [telemetry] TestFlight calls return immediately |
 | `PowerUpButton.cs` | 6 | [compat] Unity 4 shortcuts |
@@ -221,6 +247,7 @@ Generated from `edits.json`: 128 files. "Edits" is the number of separate change
 | `ScreenIntro.cs` | 2 | [PC] intro video via RetryPortVideo on PC |
 | `ScreenIOS8Reward.cs` | 2 | [PC] video via RetryPortVideo on PC |
 | `ScreenPause.cs` | 2 | [compat] Unity 4 shortcuts |
+| `ScreenSettings.cs` | 3 | [mods] Mods page hooks (RRModsMenu) |
 | `ScreenPopupShopIngame.cs` | 30 | [compat] Unity 4 shortcuts |
 | `ScreenPowerUps.cs` | 5 | [compat] shortcuts; missing using |
 | `ScreenPowerUpsUnlocked.cs` | 2 | [compat] Unity 4 shortcuts |
@@ -257,8 +284,8 @@ Generated from `edits.json`: 128 files. "Edits" is the number of separate change
 | `SkynestUtils.cs` | 3 | [online] Skynest native calls replaced with stubs |
 | `SlowMotionOverlay.cs` | 12 | [compat] Unity 4 shortcuts |
 | `SlowMotionPowerUp.cs` | 3 | [compat] FindChild → Find |
-| `StageManager.cs` | 92 | [compat] shortcuts, FindChild; [re-RETRY 0004] all stages unlocked |
-| `Statistics.cs` | 12 | [re-RETRY 0007] challenge retries not used up |
+| `StageManager.cs` | 91 | [compat] shortcuts, FindChild; [re-RETRY 0004] all stages unlocked (Mods switch; real unlocks kept) |
+| `Statistics.cs` | 1 | [re-RETRY 0007] challenge retries not used up (Mods switch) |
 | `TestingFlyController.cs` | 51 | [compat] Unity 4 shortcuts, FindChild |
 | `TextMeshLocale.cs` | 6 | [compat] Unity 4 shortcuts |
 | `tk2dBaseSprite.cs` | 14 | [compat] shortcuts; BoxCollider2D.center; smoothSphereCollisions |
@@ -291,6 +318,6 @@ Generated from `edits.json`: 128 files. "Edits" is the number of separate change
 | `WaterSplash.cs` | 4 | [compat] Unity 4 shortcuts |
 | `windSoundTrigger.cs` | 14 | [compat] Unity 4 shortcuts |
 | `WorldChangeButton.cs` | 4 | [compat] Unity 4 shortcuts |
-| `WorldMap.cs` | 28 | [compat] shortcuts; [re-RETRY 0005/0006] bosses open, worlds unlockable |
+| `WorldMap.cs` | 20 | [compat] shortcuts; [re-RETRY 0005/0006] bosses open, worlds unlockable (Mods switch) |
 | `WorldMapEffects.cs` | 2 | [compat] Unity 4 shortcuts |
 | `WorldMapFutureLight.cs` | 8 | [compat] Unity 4 shortcuts |

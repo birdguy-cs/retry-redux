@@ -126,6 +126,10 @@ The aim is that **the game plays exactly like the original.** Only these things 
 | 0007 challenge retries not used up | `Statistics.ReduceStageTry` |
 | 0008 coins not used up | `PlayerData.CoinsUsed` |
 
+Patches 0004–0008 can be switched off in the game: **Settings → Mods** has *Unlock all*, *Free coins* and
+*Free retries* (all on by default), plus *Delete save*, which wipes your progress but keeps your settings.
+See [What the port changes](docs/changes.md#mods-settings--mods).
+
 **PC builds:** click or press **Space** to fly. The intro video plays through Unity's VideoPlayer (phones
 use the system player, as before). Windowed 1280×720, resizable.
 

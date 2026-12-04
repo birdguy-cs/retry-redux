@@ -38,7 +38,8 @@ No. Their servers are gone. With coins never running out, purchases aren't neede
 ## Where's my progress saved? Can I move it from the original game?
 
 On Android, in the app's own private storage (standard Unity player prefs). It's separate from the
-original `com.rovio.retry`, so progress doesn't carry over. Everything is unlocked anyway. On PC, see
+original `com.rovio.retry`, so progress doesn't carry over. Everything is unlocked anyway, unless you
+switch that off in **Settings → Mods**, which also has a *Delete save* button. On PC, see
 [Building → Running the PC versions](building.md#running-the-pc-versions).
 
 ## Can I keep the original RETRY installed too?

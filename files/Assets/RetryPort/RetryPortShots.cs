@@ -94,6 +94,17 @@ public class RetryPortShots : MonoBehaviour
         {
             Try("state " + st, () => ui.SwitchState(st));
             yield return Shot(st.ToString(), 3f);
+            if (st == UIController.MenuState.Settings)
+            {
+                // Mods page: open it, flip "unlock all" off and back, arm (not confirm) the delete button.
+                foreach (var b in new[] { "rrButtonMods", "rrButtonUnlockAll", "*", "rrButtonUnlockAll", "rrButtonDeleteSave", "*" })
+                {
+                    if (b == "*") { yield return Shot("Settings-Mods", 1f); continue; }
+                    Try("click " + b, () => ui.OnItemClicked(GameObject.Find(b).GetComponent<tk2dUIItem>()));
+                    yield return new WaitForSecondsRealtime(0.5f);
+                }
+                Try("click back", () => ui.OnItemClicked(GameObject.Find("rrButtonBack").GetComponent<tk2dUIItem>()));
+            }
         }
         var stages = StageManager.Instance.Stages.Keys.ToList();
         Debug.Log("[RetryPortShots] stages: " + string.Join(",", stages.ToArray()));
