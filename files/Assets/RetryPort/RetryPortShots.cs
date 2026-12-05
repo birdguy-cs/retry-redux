@@ -88,6 +88,37 @@ public class RetryPortShots : MonoBehaviour
         yield return Shot("start", 9f);
         while (UIController.Instance == null || StageManager.Instance == null) yield return null;
         var ui = UIController.Instance;
+        if (Array.IndexOf(Environment.GetCommandLineArgs(), "-retryport-unlock-test") >= 0)
+        {
+            // Developer test of Mods > Unlock all switched while the game runs (compare with a fresh start).
+            var bosses = StageManager.Instance.Stages.Values.Where(st => st.LevelType == StageType.Boss)
+                .Select(st => st.SceneName + ":" + st.BossMedalLimit).ToArray();
+            Debug.Log("[RetryPortShots] stars=" + Statistics.Instance().GetStarCount() + " unlockAll=" + RRMods.UnlockAll
+                + " world2=" + HPlayerPrefs.HasKey("World2Unlocked") + " bosses=" + string.Join(",", bosses)
+                + " bossOpen=" + string.Join(",", bosses.Where(b => HPlayerPrefs.HasKey("HangarBoss_" + b.Split(':')[0] + "_open")).ToArray()));
+            string tag = RRMods.UnlockAll ? "start-on" : "start-off";
+            foreach (var round in new[] { tag, "live-1", "live-2" })
+            {
+                if (round != tag)
+                {
+                    Try("settings", () => ui.SwitchState(UIController.MenuState.Settings));
+                    yield return new WaitForSecondsRealtime(1f);
+                    foreach (var b in new[] { "rrButtonMods", "rrButtonUnlockAll", "rrButtonBack" })
+                    {
+                        Try("click " + b, () => ui.OnItemClicked(GameObject.Find(b).GetComponent<tk2dUIItem>()));
+                        yield return new WaitForSecondsRealtime(0.5f);
+                    }
+                }
+                string name = round + (RRMods.UnlockAll ? "-on" : "-off");
+                Try("map1", () => ui.SwitchState(UIController.MenuState.WorldMap));
+                yield return Shot(name + "-map1", 3f);
+                Try("map2", () => ui.SwitchState(UIController.MenuState.WorldMap2));
+                yield return Shot(name + "-map2", 3f);
+            }
+            Debug.Log("[RetryPortShots] done");
+            Application.Quit();
+            yield break;
+        }
         foreach (var st in new[] { UIController.MenuState.WorldMap, UIController.MenuState.WorldMap2,
                                    UIController.MenuState.Settings, UIController.MenuState.Credits,
                                    UIController.MenuState.Shop, UIController.MenuState.PowerUps })

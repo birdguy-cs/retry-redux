@@ -6023,7 +6023,7 @@
   {
    "path": "Assets/Scripts/Assembly-CSharp/StageManager.cs",
    "sha256_original": "78b7562cd559b7142c1d72481e28f08cf535632a3eba96bf968459690a49277c",
-   "sha256_result": "8ccaf946e15a377b8218ea1102a493a5f9d0e0827f8f861bd64934fe39f8cf04",
+   "sha256_result": "ed1e0af7a44d311eef311370d14503df53f6fe7f1371f87250459962fe1ad932",
    "edits": [
     [
      2538,
@@ -6454,6 +6454,11 @@
      8530,
      8530,
      ">()"
+    ],
+    [
+     10826,
+     10826,
+     "\t\tRRMods.EnforceRealRules(); // port (Mods): with \"unlock all\" off, re-lock bosses/world 2 opened without enough stars\n"
     ],
     [
      13493,

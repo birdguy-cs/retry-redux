@@ -37,15 +37,111 @@ public static class RRMods
         HPlayerPrefs.Save();
     }
 
-    // Re-read stage unlocks so a change shows on the world maps straight away.
+    // Switching "unlock all" while the game runs: re-read the stage unlocks, apply the real rules again if
+    // it was switched off, and redraw the world maps the way a fresh start would draw them.
     static void ApplyUnlocks()
     {
         if (StageManager.Instance == null) return;
         StageManager.Instance.SendMessage("LoadUnlocks", SendMessageOptions.DontRequireReceiver);
-        foreach (Hangar h in Resources.FindObjectsOfTypeAll<Hangar>())
+        EnforceRealRules();
+        RefreshHangars();
+        RefreshWorldButtons();
+    }
+
+    // Bosses and world 2 stay open once opened; the game remembers that in the save. If "unlock all" (or
+    // re-RETRY before it) opened one without the stars it needs, it would stay open after the mod is off.
+    // Stars never go down, so with the mod off, anything open without enough stars was opened by the cheat:
+    // lock it again. Called after the game loads the save (StageManager.LoadStages) and when the mod is
+    // switched off.
+    public static void EnforceRealRules()
+    {
+        if (UnlockAll || Statistics.Instance() == null || StageManager.Instance == null) return;
+        int stars = Statistics.Instance().GetStarCount();
+        int relocked = 0;
+        foreach (var stage in StageManager.Instance.Stages.Values)
         {
-            if (!h.gameObject.scene.IsValid()) continue;   // skip prefabs
-            try { h.UpdateLevelState(); } catch (Exception e) { Debug.LogWarning("RRMods: " + e.Message); }
+            if (stage.LevelType != StageType.Boss) continue;
+            string key = string.Format("HangarBoss_{0}_open", stage.SceneName);
+            if (HPlayerPrefs.HasKey(key) && stars < stage.BossMedalLimit) { HPlayerPrefs.DeleteKey(key); relocked++; }
+        }
+        foreach (var button in SceneObjects<WorldChangeButton>())
+        {
+            if (HPlayerPrefs.HasKey("World2Unlocked") && stars < button.StarbaCount) { HPlayerPrefs.DeleteKey("World2Unlocked"); relocked++; }
+        }
+        if (relocked > 0)
+        {
+            HPlayerPrefs.Save(true);
+            Debug.Log("RRMods: locked " + relocked + " boss/world lock(s) opened without enough stars");
+            // The world 2 button reads its lock once, when it starts; fix it up once everything has started.
+            Runner.Instance.StartCoroutine(Runner.AfterFrames(2, RefreshWorldButtons));
+        }
+    }
+
+    static readonly System.Reflection.BindingFlags Private =
+        System.Reflection.BindingFlags.NonPublic | System.Reflection.BindingFlags.Instance;
+
+    // What each hangar's state machine leaves behind differs by the way it got to a state, so reset the
+    // pieces first, then draw the current state.
+    static void RefreshHangars()
+    {
+        var bossLockField = typeof(Hangar).GetField("BossLock", Private);
+        foreach (Hangar h in SceneObjects<Hangar>())
+        {
+            try
+            {
+                if (h.InfoBox != null) h.InfoBox.SetActive(false);
+                if (h.Stars != null) h.Stars.gameObject.SetActive(false);
+                var bossLock = bossLockField != null ? bossLockField.GetValue(h) as GameObject : null;
+                if (bossLock != null) bossLock.SetActive(false);
+                h.UpdateLevelState();
+                if (h.LevelState != Hangar.State.Locked) h.UpdateStage();
+                h.SetConnectionLines(h.LevelState != Hangar.State.Locked);
+            }
+            catch (Exception e) { Debug.LogWarning("RRMods: hangar " + h.name + ": " + e.Message); }
+        }
+    }
+
+    static void RefreshWorldButtons()
+    {
+        var start = typeof(WorldChangeButton).GetMethod("Start", Private);
+        foreach (var button in SceneObjects<WorldChangeButton>())
+        {
+            try
+            {
+                if (!button.locked && !HPlayerPrefs.HasKey("World2Unlocked") && start != null) start.Invoke(button, null);
+                button.UpdateButton();
+            }
+            catch (Exception e) { Debug.LogWarning("RRMods: world button: " + e.Message); }
+        }
+    }
+
+    static System.Collections.Generic.IEnumerable<T> SceneObjects<T>() where T : Component
+    {
+        foreach (T o in Resources.FindObjectsOfTypeAll<T>())
+            if (o.gameObject.scene.IsValid()) yield return o;   // skip prefabs
+    }
+
+    class Runner : MonoBehaviour
+    {
+        static Runner instance;
+        public static Runner Instance
+        {
+            get
+            {
+                if (instance == null)
+                {
+                    var go = new GameObject("RRMods");
+                    Object.DontDestroyOnLoad(go);
+                    instance = go.AddComponent<Runner>();
+                }
+                return instance;
+            }
+        }
+
+        public static System.Collections.IEnumerator AfterFrames(int frames, Action action)
+        {
+            for (int i = 0; i < frames; i++) yield return null;
+            action();
         }
     }
 

@@ -57,7 +57,7 @@ the code it replaces, those characters stay in place, and only the gaps between 
 example, a replacement comment can be stitched around a few letters of the code it replaces. The
 applied result is always checked against `sha256_result`.
 
-Result: 129 files, about 1,650 edits, about 15,700 inserted characters in total. The inserted text is
+Result: 129 files, about 1,650 edits, about 15,800 inserted characters in total. The inserted text is
 the replacements described in [What the port changes](changes.md): `GetComponent<Renderer>()`, `Find`,
 `#if` guards, stub bodies such as `{ return 0; }`, and `// port: …` comments.
 

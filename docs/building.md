@@ -119,7 +119,9 @@ without watching the game:
 ```
 
 The tour also opens **Settings → Mods**, flips *Unlock all* and arms (doesn't confirm) *Delete save*.
-Add `-retryport-delete-save` to confirm the deletion instead: the game shows "SAVE DELETED" and closes,
+Add `-retryport-unlock-test` to test *Unlock all* instead: it shoots both world maps, switches the mod while the
+game runs, shoots them again, switches it back and shoots again (compare with a fresh start). Add
+`-retryport-delete-save` to confirm the deletion instead: the game shows "SAVE DELETED" and closes,
 and the next start wipes the save. **This deletes that copy's progress**, so use it on a test install only.
 
 Without `-retryport-shots` the helper does nothing.

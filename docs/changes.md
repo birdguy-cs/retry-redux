@@ -112,12 +112,16 @@ run time out of the Settings screen's own box, section headers, yellow buttons a
 - **Mods page:** UNLOCKS → *Unlock all* (0004 + 0005 + 0006); FREEBIES → *Free coins* (0008) and *Free
   retries* (0007); SAVE DATA → *Delete save* (tap twice); BACK. An *off* switch is drawn greyed out.
 - Switches are stored in player prefs (`RRMod_UnlockAll`, `RRMod_FreeCoins`, `RRMod_FreeRetries`; default 0 = off)
-  and take effect immediately. *Unlock all* reloads the stage unlocks so the world maps update.
+  and take effect immediately. Switching *Unlock all* reloads the stage unlocks and redraws both world maps the way a
+  fresh start draws them: each hangar's info box, stars, boss lock and path lines, and the world 2 lock.
 - **Real progress is kept while *Unlock all* is on:** `StageManager.SaveUnlocks` doesn't write the
   all-unlocked view to the save. The stages you really open are recorded one by one
-  (`RRMods.KeepStageUnlock`), so switching it off shows your real progress. Bosses you opened and world 2,
-  once unlocked, stay open (as in the original game). Saves made by builds before this change already
-  contain "everything unlocked"; use *Delete save* for a clean start.
+  (`RRMods.KeepStageUnlock`), so switching it off shows your real progress.
+- **Bosses and world 2 follow the real rules when *Unlock all* is off.** The game remembers an opened boss or world 2
+  in the save, so one opened by the cheat (or by re-RETRY) would stay open. Stars never go down, so with the mod off,
+  `RRMods.EnforceRealRules` locks again any boss or world 2 that is open without the stars it needs. It runs after the
+  save is loaded (one added line at the end of `StageManager.LoadStages`) and when the mod is switched off. Boss and
+  world locks opened with enough stars are kept.
 - **Delete save** writes a marker file (`rr-delete-save` in the app's data folder, flushed to disk), shows
   "SAVE DELETED" and closes the game after 2 seconds. At the next start, before any scene loads, `RRMods`
   deletes all player prefs except the settings (sound, music, language, the mod switches) and removes the
@@ -286,7 +290,7 @@ Generated from `edits.json`: 129 files. "Edits" is the number of separate change
 | `SkynestUtils.cs` | 3 | [online] Skynest native calls replaced with stubs |
 | `SlowMotionOverlay.cs` | 12 | [compat] Unity 4 shortcuts |
 | `SlowMotionPowerUp.cs` | 3 | [compat] FindChild → Find |
-| `StageManager.cs` | 91 | [compat] shortcuts, FindChild; [re-RETRY 0004] all stages unlocked (Mods switch; real unlocks kept) |
+| `StageManager.cs` | 92 | [compat] shortcuts, FindChild; [re-RETRY 0004] all stages unlocked (Mods switch; real unlocks kept) |
 | `Statistics.cs` | 1 | [re-RETRY 0007] challenge retries not used up (Mods switch) |
 | `TestingFlyController.cs` | 51 | [compat] Unity 4 shortcuts, FindChild |
 | `TextMeshLocale.cs` | 6 | [compat] Unity 4 shortcuts |
