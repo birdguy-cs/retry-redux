@@ -27,6 +27,8 @@ public class RRModsMenu : MonoBehaviour
     readonly List<GameObject> socialObjects = new List<GameObject>();
     bool onModsPage;
     float deleteArmedUntil = -1f;
+    bool deleting;
+
 
     // Called from ScreenSettings.Awake (after the menu registered its buttons with UIController, so
     // cloned buttons keep the same click routing).
@@ -189,7 +191,7 @@ public class RRModsMenu : MonoBehaviour
 
     void Update()
     {
-        if (onModsPage && deleteArmedUntil > 0f && Time.unscaledTime > deleteArmedUntil)
+        if (onModsPage && !deleting && deleteArmedUntil > 0f && Time.unscaledTime > deleteArmedUntil)
         {
             deleteArmedUntil = -1f;
             Refresh();
@@ -206,10 +208,13 @@ public class RRModsMenu : MonoBehaviour
             case BtnFreeCoins: RRMods.FreeCoins = !RRMods.FreeCoins; break;
             case BtnFreeRetries: RRMods.FreeRetries = !RRMods.FreeRetries; break;
             case BtnDelete:
+                if (deleting) return true;
                 if (deleteArmedUntil > 0f)
                 {
-                    SetButton(BtnDelete, "DELETING...", Danger);
-                    RRMods.DeleteSaveAndRestart();
+                    RRMods.MarkSaveForDeletion();
+                    deleting = true;
+                    SetButton(BtnDelete, "SAVE DELETED", Danger);
+                    RRMods.QuitSoon(2f);
                     return true;
                 }
                 deleteArmedUntil = Time.unscaledTime + ConfirmSeconds;
@@ -225,7 +230,8 @@ public class RRModsMenu : MonoBehaviour
         Toggle(BtnUnlockAll, "UNLOCK ALL", RRMods.UnlockAll);
         Toggle(BtnFreeCoins, "FREE COINS", RRMods.FreeCoins);
         Toggle(BtnFreeRetries, "FREE RETRIES", RRMods.FreeRetries);
-        if (deleteArmedUntil > 0f) SetButton(BtnDelete, "TAP TO CONFIRM", Danger);
+        if (deleting) SetButton(BtnDelete, "SAVE DELETED", Danger);
+        else if (deleteArmedUntil > 0f) SetButton(BtnDelete, "TAP TO CONFIRM", Danger);
         else SetButton(BtnDelete, "DELETE SAVE", Color.white);
     }
 

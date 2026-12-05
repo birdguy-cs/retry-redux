@@ -118,4 +118,8 @@ without watching the game:
 ./retry-redux.x86_64 -batchmode -logFile shots/player.log -retryport-shots shots
 ```
 
-Without that argument the helper does nothing.
+The tour also opens **Settings → Mods**, flips *Unlock all* and arms (doesn't confirm) *Delete save*.
+Add `-retryport-delete-save` to confirm the deletion instead: the game shows "SAVE DELETED" and closes,
+and the next start wipes the save. **This deletes that copy's progress**, so use it on a test install only.
+
+Without `-retryport-shots` the helper does nothing.

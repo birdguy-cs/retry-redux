@@ -103,6 +103,17 @@ public class RetryPortShots : MonoBehaviour
                     Try("click " + b, () => ui.OnItemClicked(GameObject.Find(b).GetComponent<tk2dUIItem>()));
                     yield return new WaitForSecondsRealtime(0.5f);
                 }
+                if (Array.IndexOf(Environment.GetCommandLineArgs(), "-retryport-delete-save") >= 0)
+                {
+                    // Developer test of Mods > Delete save: confirm it; the game closes by itself.
+                    for (int k = 0; k < 2; k++)
+                    {
+                        Try("click delete", () => ui.OnItemClicked(GameObject.Find("rrButtonDeleteSave").GetComponent<tk2dUIItem>()));
+                        yield return new WaitForSecondsRealtime(0.5f);
+                    }
+                    yield return Shot("Settings-Mods-deleted", 0.2f);
+                    yield break;
+                }
                 Try("click back", () => ui.OnItemClicked(GameObject.Find("rrButtonBack").GetComponent<tk2dUIItem>()));
             }
         }

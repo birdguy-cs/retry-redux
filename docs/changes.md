@@ -99,8 +99,8 @@ built-in defaults straight away: the same outcome as the original when the serve
 | 0007 challenge retries not used up | `Statistics.ReduceStageTry` does nothing *(Mods → Free retries)* |
 | 0008 coins not used up | `PlayerData.CoinsUsed` returns early *(Mods → Free coins)* |
 
-Patches 0004–0008 can each be switched off in the game: **Settings → Mods** (see below). They're all on
-by default, so the game plays like re-RETRY until you change them.
+Patches 0004–0008 are switches in the game: **Settings → Mods** (see below). They're all **off** by
+default, so the game plays by the original rules until you turn them on.
 
 ### [mods] Settings → Mods
 
@@ -111,17 +111,19 @@ run time out of the Settings screen's own box, section headers, yellow buttons a
   **RETRY REDUX** with a **MODS** button.
 - **Mods page:** UNLOCKS → *Unlock all* (0004 + 0005 + 0006); FREEBIES → *Free coins* (0008) and *Free
   retries* (0007); SAVE DATA → *Delete save* (tap twice); BACK. An *off* switch is drawn greyed out.
-- Switches are stored in player prefs (`RRMod_UnlockAll`, `RRMod_FreeCoins`, `RRMod_FreeRetries`; default 1)
+- Switches are stored in player prefs (`RRMod_UnlockAll`, `RRMod_FreeCoins`, `RRMod_FreeRetries`; default 0 = off)
   and take effect immediately. *Unlock all* reloads the stage unlocks so the world maps update.
 - **Real progress is kept while *Unlock all* is on:** `StageManager.SaveUnlocks` doesn't write the
   all-unlocked view to the save. The stages you really open are recorded one by one
   (`RRMods.KeepStageUnlock`), so switching it off shows your real progress. Bosses you opened and world 2,
   once unlocked, stay open (as in the original game). Saves made by builds before this change already
   contain "everything unlocked"; use *Delete save* for a clean start.
-- **Delete save** marks the save for deletion and restarts the game (Android) or quits (PC). At the next
-  start, before any scene loads, `RRMods` deletes all player prefs except the settings: sound, music,
-  language and the mod switches. Deleting first would not work: the running game writes its save again
-  when it's paused.
+- **Delete save** writes a marker file (`rr-delete-save` in the app's data folder, flushed to disk), shows
+  "SAVE DELETED" and closes the game after 2 seconds. At the next start, before any scene loads, `RRMods`
+  deletes all player prefs except the settings (sound, music, language, the mod switches) and removes the
+  marker. Deleting straight away would not work: the running game writes its save again when it's paused
+  or closed. A file is used because on Android `PlayerPrefs.Save()` may not reach the disk before the app
+  closes.
 
 ### [PC] PC-only changes
 

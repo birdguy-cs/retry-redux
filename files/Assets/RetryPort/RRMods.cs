@@ -1,6 +1,8 @@
 // RETRY Redux: switches for the re-RETRY modifications (Settings > Mods), and "delete save data".
-// Every mod defaults to ON, which is how re-RETRY plays. Turning one off gives the normal game's rule back.
+// Every mod defaults to OFF (the normal game's rules). Turning one on gives re-RETRY's cheat.
 using System;
+using Object = UnityEngine.Object;
+using System.IO;
 using UnityEngine;
 
 public static class RRMods
@@ -9,7 +11,6 @@ public static class RRMods
     const string KeyUnlockAll = "RRMod_UnlockAll";       // re-RETRY 0004/0005/0006: every stage, boss and world open
     const string KeyFreeCoins = "RRMod_FreeCoins";       // re-RETRY 0008: coins are never used up
     const string KeyFreeRetries = "RRMod_FreeRetries";   // re-RETRY 0007: challenge tries are never used up
-    const string KeyWipePending = "RRWipePending";
 
     // Settings that survive "delete save data": audio, language, mod switches.
     static readonly string[] KeptStringKeys = { "SettingSfxEnabled", "SettingMusicEnabled", "Locale" };
@@ -19,7 +20,7 @@ public static class RRMods
     public static bool FreeCoins { get { return Get(KeyFreeCoins); } set { Set(KeyFreeCoins, value); } }
     public static bool FreeRetries { get { return Get(KeyFreeRetries); } set { Set(KeyFreeRetries, value); } }
 
-    static bool Get(string key) { return PlayerPrefs.GetInt(key, 1) == 1; }
+    static bool Get(string key) { return PlayerPrefs.GetInt(key, 0) == 1; }
 
     static void Set(string key, bool on)
     {
@@ -49,34 +50,38 @@ public static class RRMods
     }
 
     // Deleting has to happen before the game reads its save, and after the running game stops writing
-    // it (it saves when paused). So: mark it, restart, and delete at the next start before any scene loads.
-    public static void DeleteSaveAndRestart()
+    // it (it saves when paused or closed). So: leave a marker file, close the game, and delete at the next
+    // start before any scene loads. The marker is a plain file written straight to disk: on Android,
+    // PlayerPrefs.Save() may not reach the disk before the app closes.
+    static string WipeMarker { get { return Path.Combine(Application.persistentDataPath, "rr-delete-save"); } }
+
+    public static void MarkSaveForDeletion()
     {
-        PlayerPrefs.SetInt(KeyWipePending, 1);
-        PlayerPrefs.Save();
-#if UNITY_ANDROID && !UNITY_EDITOR
-        try
+        using (var f = new FileStream(WipeMarker, FileMode.Create, FileAccess.Write))
         {
-            using (var player = new AndroidJavaClass("com.unity3d.player.UnityPlayer"))
-            using (var activity = player.GetStatic<AndroidJavaObject>("currentActivity"))
-            using (var pm = activity.Call<AndroidJavaObject>("getPackageManager"))
-            using (var intent = pm.Call<AndroidJavaObject>("getLaunchIntentForPackage", activity.Call<string>("getPackageName")))
-            {
-                intent.Call<AndroidJavaObject>("addFlags", 0x10000000 | 0x00008000);   // NEW_TASK | CLEAR_TASK
-                activity.Call("startActivity", intent);
-            }
-            using (var process = new AndroidJavaClass("android.os.Process"))
-                process.CallStatic("killProcess", process.CallStatic<int>("myPid"));
+            f.WriteByte(1);
+            f.Flush(true);
         }
-        catch (Exception e) { Debug.LogWarning("RRMods: restart failed: " + e.Message); }
-#endif
-        Application.Quit();
+    }
+
+    // Close the game after a short delay (real time, so it also works while the game is paused).
+    public static void QuitSoon(float seconds)
+    {
+        var go = new GameObject("RRModsQuit");
+        Object.DontDestroyOnLoad(go);
+        go.AddComponent<QuitTimer>().at = Time.realtimeSinceStartup + seconds;
+    }
+
+    class QuitTimer : MonoBehaviour
+    {
+        public float at;
+        void Update() { if (Time.realtimeSinceStartup >= at) { enabled = false; Application.Quit(); } }
     }
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
     static void WipeIfPending()
     {
-        if (PlayerPrefs.GetInt(KeyWipePending, 0) != 1) return;
+        if (!File.Exists(WipeMarker)) return;
         var strings = new string[KeptStringKeys.Length];
         var ints = new int?[KeptIntKeys.Length];
         for (int i = 0; i < KeptStringKeys.Length; i++)
@@ -89,6 +94,7 @@ public static class RRMods
         for (int i = 0; i < KeptIntKeys.Length; i++)
             if (ints[i].HasValue) PlayerPrefs.SetInt(KeptIntKeys[i], ints[i].Value);
         PlayerPrefs.Save();
+        File.Delete(WipeMarker);
         Debug.Log("RRMods: save data deleted (settings kept)");
     }
 }

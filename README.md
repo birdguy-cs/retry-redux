@@ -126,8 +126,9 @@ The aim is that **the game plays exactly like the original.** Only these things 
 | 0007 challenge retries not used up | `Statistics.ReduceStageTry` |
 | 0008 coins not used up | `PlayerData.CoinsUsed` |
 
-Patches 0004–0008 can be switched off in the game: **Settings → Mods** has *Unlock all*, *Free coins* and
-*Free retries* (all on by default), plus *Delete save*, which wipes your progress but keeps your settings.
+Patches 0004–0008 are switches in the game: **Settings → Mods** has *Unlock all*, *Free coins* and
+*Free retries* (all **off** by default, so you get the original rules), plus *Delete save*, which wipes your
+progress (on the next start) but keeps your settings.
 See [What the port changes](docs/changes.md#mods-settings--mods).
 
 **PC builds:** click or press **Space** to fly. The intro video plays through Unity's VideoPlayer (phones
@@ -150,7 +151,8 @@ use the system player, as before). Windowed 1280×720, resizable.
 ## Not working / not included
 
 - In-app purchases, leaderboards, friends, cloud saves and Facebook sharing. Their servers are long gone,
-  and with coins never running out the purchases aren't needed.
+  Coins still come from playing (and from the reward buttons, which pay out instantly); for unlimited
+  coins, turn on *Free coins* in Settings → Mods.
 - Google Play Games is removed (as in re-RETRY).
 
 ## Credits
