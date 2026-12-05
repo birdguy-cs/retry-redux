@@ -122,6 +122,11 @@ run time out of the Settings screen's own box, section headers, yellow buttons a
   `RRMods.EnforceRealRules` locks again any boss or world 2 that is open without the stars it needs. It runs after the
   save is loaded (one added line at the end of `StageManager.LoadStages`) and when the mod is switched off. Boss and
   world locks opened with enough stars are kept.
+- **Old all-unlocked saves are repaired.** Builds before the Mods page (and re-RETRY) saved every stage as
+  unlocked, so such a save stayed fully open with the mod off. If every stage is saved as unlocked while the mod is
+  off, `RRMods.RepairStageUnlocks` rebuilds the unlocks the way the game grants them: the first stage of each world,
+  every stage passed (its record has a distance, which the game only writes when a stage is finished) and the stages
+  each passed stage opens. A save that really finished everything rebuilds to the same result.
 - **Delete save** writes a marker file (`rr-delete-save` in the app's data folder, flushed to disk), shows
   "SAVE DELETED" and closes the game after 2 seconds. At the next start, before any scene loads, `RRMods`
   deletes all player prefs except the settings (sound, music, language, the mod switches) and removes the

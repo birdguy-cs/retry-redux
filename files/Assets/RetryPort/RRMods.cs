@@ -33,7 +33,7 @@ public static class RRMods
     public static void KeepStageUnlock(Hangar hangar)
     {
         if (!UnlockAll || hangar == null || hangar.StageInfo == null) return;
-        HPlayerPrefs.SetInt(string.Format("StageUnlock_{0}", hangar.StageInfo.StageName), (int)hangar.LevelState);
+        HPlayerPrefs.SetInt(string.Format("StageUnlock_{0}", hangar.StageInfo.SceneName), (int)hangar.LevelState);
         HPlayerPrefs.Save();
     }
 
@@ -56,6 +56,7 @@ public static class RRMods
     public static void EnforceRealRules()
     {
         if (UnlockAll || Statistics.Instance() == null || StageManager.Instance == null) return;
+        RepairStageUnlocks();
         int stars = Statistics.Instance().GetStarCount();
         int relocked = 0;
         foreach (var stage in StageManager.Instance.Stages.Values)
@@ -75,6 +76,42 @@ public static class RRMods
             // The world 2 button reads its lock once, when it starts; fix it up once everything has started.
             Runner.Instance.StartCoroutine(Runner.AfterFrames(2, RefreshWorldButtons));
         }
+    }
+
+    // Builds before the Mods page (and re-RETRY) saved every stage as unlocked. With "unlock all" off, such
+    // a save would still show everything open. If every stage is saved as unlocked, rebuild the unlocks the
+    // way the game grants them: the first stage of each world, every stage passed (its record has a
+    // distance, which is only written when a stage is finished) and the stages each passed stage opens.
+    // A save that really finished everything rebuilds to the same result.
+    static void RepairStageUnlocks()
+    {
+        var sm = StageManager.Instance;
+        if (sm.Stages.Count == 0) return;
+        foreach (string key in sm.Stages.Keys)
+            if (HPlayerPrefs.GetInt(string.Format("StageUnlock_{0}", key)) != (int)Hangar.State.Unlocked) return;
+
+        var open = new System.Collections.Generic.HashSet<string> { sm.FirstStage, sm.FirstStage2 };
+        var stats = Statistics.Instance();
+        foreach (string key in sm.Stages.Keys)
+        {
+            if (!stats.StageRecordExists(key) || !(stats.GetStageRecord(key).distance > 0f)) continue;
+            open.Add(key);
+            Hangar h = sm.GetStageHangar(key);
+            if (h == null || h.connectedHangars == null) continue;
+            foreach (Hangar next in h.connectedHangars)
+                if (next != null && next.StageInfo != null) open.Add(next.StageInfo.SceneName);
+        }
+        foreach (string key in sm.Stages.Keys)
+        {
+            var state = open.Contains(key) ? Hangar.State.Unlocked : Hangar.State.Locked;
+            HPlayerPrefs.SetInt(string.Format("StageUnlock_{0}", key), (int)state);
+            Hangar h = sm.GetStageHangar(key);
+            if (h != null) h.LevelState = state;
+        }
+        HPlayerPrefs.Save(true);
+        Debug.Log("RRMods: repaired stage unlocks from progress: " + open.Count + " of " + sm.Stages.Count + " open");
+        sm.SendMessage("LoadUnlocks", SendMessageOptions.DontRequireReceiver);
+        Runner.Instance.StartCoroutine(Runner.AfterFrames(1, RefreshHangars));
     }
 
     static readonly System.Reflection.BindingFlags Private =
